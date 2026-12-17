@@ -12,8 +12,6 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "data/feed-cache.json"
-START = "<!-- internships:start -->"
-END = "<!-- internships:end -->"
 INTERNSHIP = re.compile(
     r"(?<![\w-])intern(?:s|ships?)?(?![\w-])|\bco[- ]?op\b", re.IGNORECASE
 )
@@ -191,7 +189,7 @@ def render(programs, cache):
     under_18 = "\n".join([
         "# Verified under-18 internships",
         "",
-        "[General internships](README.md) · **Under 18**",
+        "[General internships](GENERAL.md) · **Under 18**",
         "",
         "These programs publish age requirements that include students under 18. Check the linked posting for all eligibility rules.",
         "",
@@ -200,7 +198,11 @@ def render(programs, cache):
         "",
     ])
     general_board = "\n".join([
-        "## General internships",
+        "# General internships",
+        "",
+        "**General internships** · [Under 18](UNDER-18.md)",
+        "",
+        "## Featured programs",
         "",
         table(program_columns, general),
         "## Employer feed listings",
@@ -214,28 +216,19 @@ def render(programs, cache):
     return general_board, under_18
 
 
-def replace_board(template, board):
-    before, remainder = template.split(START, 1)
-    _, after = remainder.split(END, 1)
-    return f"{before}{START}\n\n{board}\n{END}{after}"
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--offline", action="store_true", help="Render using the existing employer feed cache.")
     args = parser.parse_args()
     today = (datetime.now(timezone.utc) - timedelta(hours=12)).date()
-    readme = ROOT / "README.md"
-    template = readme.read_text(encoding="utf-8")
     cache = read_json(CACHE)
     programs = list(current_programs(read_json(ROOT / "data/programs.json"), today))
     if not args.offline:
         cache = sync_sources(read_json(ROOT / "data/sources.json"), cache, today)
     general_board, under_18 = render(programs, cache)
-    page = replace_board(template, general_board)
     if not args.offline:
         CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    readme.write_text(page, encoding="utf-8")
+    (ROOT / "GENERAL.md").write_text(general_board, encoding="utf-8")
     (ROOT / "UNDER-18.md").write_text(under_18, encoding="utf-8")
 
 
