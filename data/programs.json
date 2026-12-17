@@ -92,5 +92,47 @@
     "season": "Summer 2027",
     "deadline": "2027-02-15",
     "url": "https://serc.si.edu/internships/opportunities/2027-summer-internships"
+  },
+  {
+    "organization": "Oak Ridge National Laboratory",
+    "title": "Next Generation STEM Internship (NGSI)",
+    "field": "Science & engineering",
+    "location": "Oak Ridge, TN, USA",
+    "season": "Summer 2027",
+    "minimum_age": 16,
+    "details": "Age by start date; juniors or seniors in 2027–28 or recent graduates; school in one of ten listed Tennessee counties; U.S. citizen or permanent resident; 3.0 GPA; $500/week",
+    "deadline": "2027-02-26",
+    "url": "https://www.ornl.gov/next-generation-stem-internship/"
+  },
+  {
+    "organization": "Fred Hutch Cancer Center",
+    "title": "Summer High School Internship Program (SHIP)",
+    "field": "Biomedical research",
+    "location": "Seattle, WA, USA",
+    "season": "Summer 2027",
+    "minimum_age": 16,
+    "details": "Age by program start; entering senior year; Greater Seattle residents only; applications open Jan 11; financial award",
+    "deadline": "2027-03-08",
+    "url": "https://www.fredhutch.org/en/education-training/high-school-students/summer-high-school-internship-program.html"
+  },
+  {
+    "organization": "NASA",
+    "title": "OSTEM Internships",
+    "field": "Space & engineering",
+    "location": "NASA centers, USA",
+    "season": "Summer 2027",
+    "minimum_age": 18,
+    "deadline": "2027-03-01",
+    "url": "https://www.nasa.gov/learning-resources/internship-programs/"
+  },
+  {
+    "organization": "Bank of America",
+    "title": "Student Leaders",
+    "field": "Community & nonprofit",
+    "location": "Eligible U.S. markets",
+    "season": "Summer 2027",
+    "minimum_age": 18,
+    "deadline": "2027-02-15",
+    "url": "https://about.bankofamerica.com/en/making-an-impact/student-leaders"
   }
 ]

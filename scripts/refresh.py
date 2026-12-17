@@ -17,6 +17,18 @@ END = "<!-- internships:end -->"
 INTERNSHIP = re.compile(
     r"(?<![\w-])intern(?:s|ships?)?(?![\w-])|\bco[- ]?op\b", re.IGNORECASE
 )
+NOT_A_ROLE = re.compile(r"\binterested in\b|\btalent (?:pool|community)\b", re.IGNORECASE)
+HIGH_SCHOOL = re.compile(r"\bhigh[- ]school\b", re.IGNORECASE)
+NEW_DAYS = 7
+FIELD_ORDER = [
+    "Technology & AI",
+    "Finance & trading",
+    "Space, hardware & robotics",
+    "Transportation",
+    "Health & biotech",
+    "Energy",
+    "Games & media",
+]
 
 
 def read_json(path):
@@ -78,20 +90,21 @@ def fetch(source, previous, today):
             title, url = posting["text"], posting["hostedUrl"]
             location = (posting.get("categories") or {}).get("location")
 
-        if not INTERNSHIP.search(title):
+        if not INTERNSHIP.search(title) or NOT_A_ROLE.search(title):
             continue
         url = official_link(url)
         identifier = str(posting.get("id") or url)
         jobs[identifier] = {
             "id": identifier,
             "organization": source["organization"],
-            "title": unescape(title),
+            "title": " ".join(unescape(title).split()),
             "field": source["field"],
-            "location": location or "See posting",
+            "location": " ".join((location or "See posting").split()),
             "url": url,
             "first_seen": existing.get(identifier, today.isoformat()),
         }
-    return {"jobs": sorted(jobs.values(), key=lambda job: job["id"])}
+    since = previous.get("since") or min(existing.values(), default=today.isoformat())
+    return {"since": since, "jobs": sorted(jobs.values(), key=lambda job: job["id"])}
 
 
 def sync_sources(sources, cache, today):
@@ -102,9 +115,9 @@ def sync_sources(sources, cache, today):
             return key, fetch(source, previous, today)
         except (OSError, ValueError, KeyError, TypeError) as error:
             print(f"{key}: {error}")
-            return key, {"jobs": previous.get("jobs", []), "unavailable": True}
+            return key, {**previous, "jobs": previous.get("jobs", []), "unavailable": True}
 
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=8) as pool:
         return dict(pool.map(sync, sources))
 
 
@@ -125,91 +138,175 @@ def cell(value):
     return text
 
 
-def table(columns, rows):
+def link(text, url):
+    return f"[{cell(text)}]({official_link(url)})"
+
+
+def anchor(heading):
+    """GitHub's heading anchor for a plain-text heading."""
+    slug = re.sub(r"[^\w\- ]", "", heading.lower()).replace(" ", "-")
+    return "#" + slug
+
+
+def table(columns, rows, empty="No current listings in this section."):
     if not rows:
-        return "No current listings in this section.\n"
+        return empty + "\n"
     lines = ["| " + " | ".join(columns) + " |", "| " + " | ".join(["---"] * len(columns)) + " |"]
     lines.extend("| " + " | ".join(row) + " |" for row in rows)
     return "\n".join(lines) + "\n"
 
 
-def program_row(job, verified):
+def deadline_cell(job, today):
+    deadline = job.get("deadline")
+    if not deadline:
+        return cell(job["application_note"])
+    days = (date.fromisoformat(deadline) - today).days
+    left = "closes today" if days == 0 else "1 day left" if days == 1 else f"{days} days left"
+    when = date.fromisoformat(deadline).strftime("%b %-d, %Y")
+    return f"**{when}**<br>{left}" if days <= 14 else f"{when}<br>{left}"
+
+
+def age_range(job):
     age = job.get("minimum_age")
     if age is None:
-        age_range = "Age not specified"
-    elif job.get("maximum_age") is None:
-        age_range = f"{age}+"
-    else:
-        age_range = f'{age}–{job["maximum_age"]}'
+        return "Not specified"
+    if job.get("maximum_age") is None:
+        return f"{age}+"
+    return f'{age}–{job["maximum_age"]}'
+
+
+def program_row(job, today, verified):
     row = [
         cell(job["organization"]),
-        f'[{cell(job["title"])}]({official_link(job["url"])})',
+        link(job["title"], job["url"]),
         cell(job["field"]),
         cell(job["location"]),
         cell(job["season"]),
-        age_range,
-        cell(job.get("deadline") or job["application_note"]),
+        age_range(job),
+        deadline_cell(job, today),
     ]
     if verified:
         row.append(cell(job["details"]))
     return row
 
 
-def render(programs, cache):
+def feed_roles(cache, fields, today):
+    """Merge feed postings that share an employer and title into one role."""
+    roles = {}
+    for key, feed in cache.items():
+        unavailable = feed.get("unavailable", False)
+        since = feed.get("since", "0000-00-00")
+        for job in feed["jobs"]:
+            title = job["title"]
+            role = roles.setdefault((job["organization"], title.casefold()), {
+                "organization": job["organization"],
+                "title": title,
+                "field": fields.get(key, job["field"]),
+                "postings": [],
+                "first_seen": job["first_seen"],
+                "new": False,
+                "unavailable": unavailable,
+            })
+            if any(posting["url"] == job["url"] for posting in role["postings"]):
+                continue
+            role["postings"].append(job)
+            role["first_seen"] = max(role["first_seen"], job["first_seen"])
+            fresh = job["first_seen"] > since and (today - date.fromisoformat(job["first_seen"])).days < NEW_DAYS
+            role["new"] = role["new"] or fresh
+    return list(roles.values())
+
+
+def role_row(role):
+    postings = sorted(role["postings"], key=lambda job: job["location"])
+    title = link(role["title"], postings[0]["url"])
+    if role["new"]:
+        title += " **New**"
+    if role["unavailable"]:
+        title += " (recheck posting)"
+    if len(postings) == 1:
+        where = cell(postings[0]["location"])
+    else:
+        where = " · ".join(link(job["location"], job["url"]) for job in postings)
+    return [cell(role["organization"]), title, where, cell(role["first_seen"])]
+
+
+def render(programs, cache, sources, today):
+    fields = {f'{source["provider"]}/{source["board"]}': source["field"] for source in sources}
     youth, general = [], []
     for job in sorted(programs, key=lambda program: (program.get("deadline", "9999"), program["organization"])):
         verified = job.get("minimum_age", 18) < 18
-        (youth if verified else general).append(program_row(job, verified))
+        (youth if verified else general).append(program_row(job, today, verified))
 
-    seen = set()
-    live = []
-    for feed in cache.values():
-        for job in feed["jobs"]:
-            if job["url"] not in seen:
-                seen.add(job["url"])
-                live.append((job, feed.get("unavailable", False)))
-    live.sort(key=lambda listing: (-date.fromisoformat(listing[0]["first_seen"]).toordinal(),
-                                   listing[0]["organization"], listing[0]["title"]))
-    columns = ["Organization", "Internship", "Field", "Location"]
-    program_columns = columns + ["Season", "Ages", "Deadline or status"]
-    live_rows = [
-        [
-            cell(job["organization"]),
-            f'[{cell(job["title"])}]({official_link(job["url"])})',
-            cell(job["field"]),
-            cell(job["location"]),
-            cell(job["first_seen"]),
-            "Recheck posting" if unavailable else "Listed",
-        ]
-        for job, unavailable in live
+    roles = feed_roles(cache, fields, today)
+    organizations = {role["organization"] for role in roles}
+    organizations |= {program["organization"] for program in programs if program.get("minimum_age", 18) >= 18}
+    by_field = {}
+    for role in roles:
+        by_field.setdefault(role["field"], []).append(role)
+    order = [field for field in FIELD_ORDER if field in by_field]
+    order += sorted(field for field in by_field if field not in FIELD_ORDER)
+
+    new_count = sum(role["new"] for role in roles)
+    unavailable = sum(feed.get("unavailable", False) for feed in cache.values())
+    summary = (
+        f"**{len(roles) + len(general)} open internships** from {len(organizations)} organizations"
+        f" · updated {today.strftime('%b %-d, %Y')}"
+    )
+    if new_count:
+        summary += f" · {new_count} new this week"
+    if unavailable:
+        summary += f" · {unavailable} employer board{'s' if unavailable != 1 else ''} could not be reached"
+    jump = " · ".join(
+        [f"[Programs with deadlines]({anchor('Programs with deadlines')})"]
+        + [f"[{field}]({anchor(field)}) ({len(by_field[field])})" for field in order]
+    )
+
+    columns = ["Organization", "Internship", "Field", "Location", "Season", "Ages", "Deadline"]
+    sections = [
+        summary,
+        "",
+        jump,
+        "",
+        "## Programs with deadlines",
+        "",
+        table(columns, general),
     ]
-    unavailable_count = sum(feed.get("unavailable", False) for feed in cache.values())
-    status = (
-        f"{len(cache) - unavailable_count} of {len(cache)} enrolled feeds available on the latest refresh."
-        if cache else "The first employer feed refresh is pending."
+    for field in order:
+        group = sorted(by_field[field], key=lambda role: (not role["new"], role["organization"], role["title"]))
+        sections += [
+            f"## {field}",
+            "",
+            f"<details><summary>Show {len(group)} internship{'s' if len(group) != 1 else ''}"
+            f" from {', '.join(sorted({role['organization'] for role in group}))}</summary>",
+            "",
+            table(["Organization", "Internship", "Location", "Added"], [role_row(role) for role in group]),
+            "</details>",
+            "",
+        ]
+    general_board = "\n".join(sections)
+
+    high_school = sorted(
+        (role for role in roles if HIGH_SCHOOL.search(role["title"])),
+        key=lambda role: (role["organization"], role["title"]),
     )
     under_18 = "\n".join([
-        "# Verified under-18 internships",
+        "# Internships for under-18s",
         "",
-        "[**General internships**](README.md) · **Under 18**",
+        "[General internships](README.md) · **Under 18** · [Suggest a listing](../../issues/new/choose)",
         "",
-        "These programs publish age requirements that include students under 18. Check the linked posting for all eligibility rules.",
+        f"Updated {today.strftime('%b %-d, %Y')}. Closed programs drop off automatically after their deadline.",
         "",
-        table(program_columns + ["Eligibility notes"], youth),
-        "[Suggest a listing or a correction](../../issues/new/choose)",
+        "## Verified programs",
         "",
-    ])
-    general_board = "\n".join([
-        "## General internships",
+        "Each program publishes an age requirement that includes students under 18. Most have residency or school rules too, so read the eligibility notes and the official page.",
         "",
-        table(program_columns, general),
-        "## Employer feed listings",
+        table(columns + ["Eligibility notes"], youth),
+        "## High school roles on employer job boards",
         "",
-        "Newest discoveries appear first. See the employer posting for eligibility and closing dates.",
+        "These postings are aimed at high school students. The employer sets the age rules, so check the posting.",
         "",
-        status,
-        "",
-        table(columns + ["First seen", "Status"], live_rows),
+        table(["Organization", "Internship", "Location", "Added"], [role_row(role) for role in high_school],
+              empty="No high school roles are listed on the tracked employer boards right now."),
     ])
     return general_board, under_18
 
@@ -220,10 +317,11 @@ def main():
     args = parser.parse_args()
     today = (datetime.now(timezone.utc) - timedelta(hours=12)).date()
     cache = read_json(CACHE)
+    sources = read_json(ROOT / "data/sources.json")
     programs = list(current_programs(read_json(ROOT / "data/programs.json"), today))
     if not args.offline:
-        cache = sync_sources(read_json(ROOT / "data/sources.json"), cache, today)
-    general_board, under_18 = render(programs, cache)
+        cache = sync_sources(sources, cache, today)
+    general_board, under_18 = render(programs, cache, sources, today)
     if not args.offline:
         CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     readme = ROOT / "README.md"
