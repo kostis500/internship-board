@@ -4,7 +4,7 @@
 
 ## How the board updates
 
-A GitHub Action runs daily at 10:23 UTC (or manually from **Actions → Refresh internships → Run workflow**). It reads the employer boards in [`data/sources.json`](data/sources.json) (public Greenhouse, Lever and Ashby feeds) and the reviewed programs in [`data/programs.json`](data/programs.json), then rewrites `README.md` and `UNDER-18.md`. Roles disappear when the employer delists them; programs disappear after their deadline or review date. If a board can't be reached, its last known roles stay up, marked "recheck posting".
+A GitHub Action runs daily at 10:23 UTC (or manually from **Actions → Refresh internships → Run workflow**). It reads the employer boards in [`data/sources.json`](data/sources.json) (public Greenhouse, Lever and Ashby feeds) and the reviewed programs in [`data/programs.json`](data/programs.json), then rewrites `README.md`, `UNDER-18.md` and `site/data.json` and publishes the [website](https://kostis500.github.io/internship-board/) from `site/` to GitHub Pages. Roles disappear when the employer delists them; programs disappear after their deadline or review date. If a board can't be reached, its last known roles stay up, marked "recheck posting".
 
 ## Editing by pull request
 
@@ -14,5 +14,7 @@ Edit the JSON files, then regenerate with Python 3.10+ (standard library only):
 python3 scripts/refresh.py            # fetch employer boards and rebuild
 python3 scripts/refresh.py --offline  # rebuild from the cached feeds only
 ```
+
+To preview the website, run `python3 -m http.server -d site` and open http://localhost:8000.
 
 GitHub pauses scheduled workflows after 60 days without repository activity. Re-enable it from the Actions tab if that happens.

@@ -12,6 +12,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "data/feed-cache.json"
+SITE_DATA = ROOT / "site/data.json"
 START = "<!-- internships:start -->"
 END = "<!-- internships:end -->"
 INTERNSHIP = re.compile(
@@ -324,7 +325,51 @@ def render(programs, cache, sources, today):
         table(ROLE_COLUMNS, [role_row(role) for role in high_school],
               empty="No high school roles are listed on the tracked employer boards right now."),
     ])
-    return general_board, under_18
+    return general_board, under_18, site_data(programs, roles, organizations, today)
+
+
+def site_data(programs, roles, organizations, today):
+    """Everything the website needs, as plain data. The page builds its own markup from it."""
+    ordered = sorted(roles, key=lambda role: (role["organization"].casefold(), role["title"].casefold()))
+    return {
+        "updated": today.isoformat(),
+        "organizations": len(organizations),
+        "fields": [field for field in FIELD_ORDER if any(role["field"] == field for role in roles)]
+        + sorted({role["field"] for role in roles} - set(FIELD_ORDER)),
+        "roles": [
+            {
+                "org": role["organization"],
+                "title": role["title"],
+                "field": role["field"],
+                "locations": [
+                    {"name": job["location"], "url": job["url"]}
+                    for job in sorted(role["postings"], key=lambda job: job["location"])
+                ],
+                "remote": role["remote"],
+                "new": role["new"],
+                "added": role["first_seen"],
+                "highSchool": bool(HIGH_SCHOOL.search(role["title"])),
+                "recheck": role["unavailable"],
+            }
+            for role in ordered
+        ],
+        "programs": [
+            {
+                "org": program["organization"],
+                "title": program["title"],
+                "url": official_link(program["url"]),
+                "field": program["field"],
+                "location": program["location"],
+                "season": program["season"],
+                "ages": age_range(program),
+                "deadline": program.get("deadline"),
+                "note": program.get("application_note"),
+                "details": program.get("details"),
+                "under18": program.get("minimum_age", 18) < 18,
+            }
+            for program in sorted(programs, key=lambda program: (program.get("deadline") or "9999", program["organization"]))
+        ],
+    }
 
 
 def main():
@@ -337,7 +382,9 @@ def main():
     programs = list(current_programs(read_json(ROOT / "data/programs.json"), today))
     if not args.offline:
         cache = sync_sources(sources, cache, today)
-    general_board, under_18 = render(programs, cache, sources, today)
+    general_board, under_18, site = render(programs, cache, sources, today)
+    SITE_DATA.parent.mkdir(exist_ok=True)
+    SITE_DATA.write_text(json.dumps(site, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     if not args.offline:
         CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     readme = ROOT / "README.md"
