@@ -328,6 +328,169 @@ def render(programs, cache, sources, today):
     return general_board, under_18, site_data(programs, roles, organizations, today)
 
 
+# ---------------------------------------------------------------- website filters
+# Every listing gets role types, regions and study levels from its title and locations, so the
+# website can filter by them. A listing may sit in more than one of each; none is fine too.
+
+def words(*patterns):
+    return re.compile(r"(?<![^\W\d_])(?:" + "|".join(patterns) + r")(?![^\W\d_])", re.IGNORECASE)
+
+
+ROLE_TYPES = [
+    ("software", "Software", words(
+        "software", "swe", "sw", "developer", "programmer", "front[- ]?end", "back[- ]?end", "full[- ]?stack",
+        "mobile", "ios", "android", "web", "platform", "infrastructure", "devops", "site reliability", "sre",
+        "security", r"cyber\w*", "cloud", "autonomy", "simulation", "firmware", "embedded", "computational",
+        "information technology", "it", "help desk", "technical support", "applications?", "systems intern", "corporate systems",
+    )),
+    ("ai", "AI & data", words(
+        "machine learning", "ml", "ai", "artificial intelligence", "deep learning", "computer vision", "data",
+        "analytics", "foundation models?", "llms?", "nlp", "perception", r"applied scien\w+", "insights",
+    )),
+    ("hardware", "Hardware & engineering", words(
+        "hardware", "electrical", "mechanical", "aerospace", "avionics", "propulsion", "manufacturing",
+        r"structur\w+", r"robot\w*", "embedded", "firmware", "fpga", "asic", "silicon", "rf", "gnc", "thermal",
+        "civil", "industrial", "materials?", r"chemical engineer\w*", "power electronics", "harness",
+        "turbomachinery", "additive", "quality", "test", r"systems? engineer\w*", "integration", "vehicle",
+        "battery", "launch", "production", "industrialization", "mechatronics", r"optic\w*", "photonics",
+        "process", "reliability", "supplier", "facilities", "construction", "adas", "fluid", "wireless",
+        "safety", "mission",
+    )),
+    ("science", "Science & research", words(
+        r"research\w*", r"scien\w+", "lab", r"biolog\w*", r"chemist\w*", r"neuro\w*", "clinical", "physics",
+        r"econom\w+", "histopathology", r"bio\w*", r"medic\w*", r"health\w*", r"environment\w*",
+    )),
+    ("product", "Product & design", words(
+        "product", r"design\w*", "ux", "ui", "user experience", "creative", "artist", "art", r"animat\w+",
+        "3d", "brand", r"photograph\w*", "producer", "arts?", "museums?",
+    )),
+    ("finance", "Finance & quant", words(
+        r"quant\w*", "trad(?:er|ing)", "finance", "financial", "fp&a", "tax", r"audit\w*", "treasury",
+        r"invest\w*", "banking", "accounting", "accountant", "capital markets", "mergers", "acquisitions",
+        "m&a", "risk", r"actuar\w*", "corporate access", "economist",
+    )),
+    ("business", "Business & operations", words(
+        "business", "marketing", "sales", "sdr", "operations?", r"strateg\w*", "communications?", "people",
+        "hr", "human resources", r"recruit\w*", "talent", "legal", "policy", "supply chain", "procurement",
+        "partnerships?", "growth", "content", "social media", "customer", r"account manag\w+", "go-to-market",
+        "gtm", r"consult\w*", "mba", "sourcing", "logistics", "planning", r"program manag\w+",
+        r"project manag\w+", "pmo", "enablement", "culture", "events?", "community", "editorial",
+        r"journalis\w+", "writer", "compliance", "affairs", "relations", "rewards", "translation",
+        "implementations?", "deployment", "improvement",
+    )),
+]
+ENGINEERING = words(r"engineer\w*")
+ROLE_OTHER = ("other", "Other roles")
+
+US_STATES = re.compile(
+    r"(?:^|[,\s])(?:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NJ|NM"
+    r"|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b(?!-)"
+)
+REGIONS = [
+    ("us", "United States", words(
+        "united states", "usa", r"u\.s\.a?\.?", "us", "new york", "nyc", "san francisco", "sf", "bay area",
+        "seattle", "bellevue", "boston", "austin", "chicago", "los angeles", "mountain view", "palo alto",
+        "menlo park", "redmond", "sunnyvale", "san jose", "san mateo", "foster city", "somerville", "denver",
+        "atlanta", "miami", "dallas", "houston", "washington", "pittsburgh", "philadelphia", "detroit",
+        "southfield", "long beach", "hawthorne", "starbase", "mcgregor", "cape canaveral", "vandenberg",
+        "california", "texas", "florida", "michigan", "massachusetts", "colorado", "virginia", "illinois",
+        "ohio", "georgia", "arizona", "utah", "oregon", "north carolina", "new jersey", "maryland",
+        "minnesota", "pennsylvania", "spacex site", "irvine", "san diego", "fremont", "reno", "cary",
+        "raleigh", "durham", "nashville", "salt lake", "phoenix", "portland", r"st\.? louis", "kansas city",
+        "columbus", "indianapolis", "ann arbor", "princeton", "stamford", "greenwich", "hoboken",
+        "jersey city", "brooklyn", "middle river", "huntsville", "el segundo", "torrance", "santa clara",
+        "redwood city", "burlingame", "emeryville", "oakland", "berkeley", "culver city", "santa monica",
+        "pasadena", "plano", "charlotte", "tampa", "orlando",
+    )),
+    ("canada", "Canada", words(
+        "canada", "can", "toronto", "vancouver", "montr[eé]al", "waterloo", "ottawa", "calgary", "kitchener",
+        "ontario", "quebec", "british columbia",
+    )),
+    ("europe", "Europe & UK", words(
+        "united kingdom", "uk", "england", "london", "cambridge(?!,? ?ma)", "oxford", "manchester",
+        "edinburgh", "bristol", "ireland", "dublin", "france", "paris", "toulouse", "lyon", "germany", "berlin",
+        "munich", "m[üu]nchen", "hamburg", "frankfurt", "stuttgart", "netherlands", "amsterdam", "rotterdam",
+        "eindhoven", "delft", "belgium", "brussels", "ghent", "leuven", "antwerp", "spain", "madrid",
+        "barcelona", "portugal", "lisbon", "porto", "italy", "milan", "rome", "turin", "switzerland",
+        "z[üu]rich", "geneva", "lausanne", "austria", "vienna", "poland", "warsaw", "pl", "krak[oó]w",
+        "wroc[lł]aw", r"czech\w*", "prague", "hungary", "budapest", "romania", "bucharest", "serbia",
+        "belgrade", "greece", "athens", "sweden", "stockholm", "norway", "oslo", "denmark", "copenhagen",
+        "finland", "fi", "helsinki", "tampere", "iceland", "reykjav[ií]k", "estonia", "tallinn", "lithuania",
+        "vilnius", "latvia", "riga", "ukraine", "kyiv", "bulgaria", "sofia", "croatia", "zagreb",
+        "luxembourg", "europe", "emea", "eu", "cyprus", "malta", "slovakia", "slovenia",
+    )),
+    ("asia", "Asia & Pacific", words(
+        "singapore", "china", "shanghai", "beijing", "shenzhen", "hangzhou", "hong kong", "taiwan", "taipei",
+        "japan", "tokyo", "osaka", "korea", "seoul", "india", "bangalore", "bengaluru", "hyderabad",
+        "mumbai", "pune", "delhi", "gurgaon", "gurugram", "noida", "chennai", "australia", "sydney",
+        "melbourne", "brisbane", "new zealand", "auckland", "philippines", "manila", "vietnam", "hanoi",
+        "thailand", "bangkok", "malaysia", "kuala lumpur", "indonesia", "jakarta", "apac", "asia",
+    )),
+    ("latam", "Latin America", words(
+        "mexico", "m[eé]xico", "cdmx", "guadalajara", "monterrey", "colombia", "bogot[aá]", "medell[ií]n",
+        "brazil", "brasil", "s[aã]o paulo", "rio de janeiro", "per[uú]", "lima", "argentina", "buenos aires",
+        "chile", "santiago", "uruguay", "montevideo", "costa rica", "latam", "latin america", "ecuador",
+    )),
+    ("mea", "Middle East & Africa", words(
+        "israel", "tel aviv", "haifa", "uae", "dubai", "abu dhabi", "saudi", "riyadh", "qatar", "doha",
+        "egypt", "cairo", "south africa", "cape town", "johannesburg", "nigeria", "lagos", "kenya", "nairobi",
+        "morocco", "ghana", "turkey", "istanbul", "africa", "middle east",
+    )),
+]
+
+LEVELS = [
+    ("school", "High school"),
+    ("undergrad", "Undergraduate"),
+    ("masters", "Master's & MBA"),
+    ("phd", "PhD"),
+]
+PHD = words(r"ph\.?d\.?", "doctoral")
+MASTERS = words("masters?", "master's", "ms", "msc", r"m\.s\.", "mba", "m1", "m2", "graduate")
+UNDERGRAD = words("bs", "ba", "bsc", r"b\.s\.", "bachelor'?s?", r"undergrad\w*")
+
+
+def role_types(title):
+    found = [key for key, _, pattern in ROLE_TYPES if pattern.search(title)]
+    if not found and ENGINEERING.search(title):
+        found = ["hardware"]
+    if not found and PHD.search(title):
+        found = ["science"]
+    return found or [ROLE_OTHER[0]]
+
+
+def regions(places):
+    found = []
+    for place in places:
+        canada = REGIONS[1][2].search(place)
+        for key, _, pattern in REGIONS:
+            if key == "us" and not canada and US_STATES.search(place.replace("Amsterdam, NH", "")):
+                found.append(key)
+            elif pattern.search(place):
+                found.append(key)
+    return [key for key, _, _ in REGIONS if key in found]
+
+
+def levels(title, under_18=False):
+    if under_18 or HIGH_SCHOOL.search(title):
+        return ["school"]
+    found = []
+    if UNDERGRAD.search(title) or not (PHD.search(title) or MASTERS.search(title)):
+        found.append("undergrad")
+    if MASTERS.search(title):
+        found.append("masters")
+    if PHD.search(title):
+        found.append("phd")
+    return found
+
+
+def facets():
+    return {
+        "types": [[key, label] for key, label, _ in ROLE_TYPES] + [list(ROLE_OTHER)],
+        "regions": [[key, label] for key, label, _ in REGIONS],
+        "levels": [list(level) for level in LEVELS],
+    }
+
+
 def site_data(programs, roles, organizations, today):
     """Everything the website needs, as plain data. The page builds its own markup from it."""
     ordered = sorted(roles, key=lambda role: (role["organization"].casefold(), role["title"].casefold()))
@@ -336,6 +499,7 @@ def site_data(programs, roles, organizations, today):
         "organizations": len(organizations),
         "fields": [field for field in FIELD_ORDER if any(role["field"] == field for role in roles)]
         + sorted({role["field"] for role in roles} - set(FIELD_ORDER)),
+        "facets": facets(),
         "roles": [
             {
                 "org": role["organization"],
@@ -350,6 +514,9 @@ def site_data(programs, roles, organizations, today):
                 "added": role["first_seen"],
                 "highSchool": bool(HIGH_SCHOOL.search(role["title"])),
                 "recheck": role["unavailable"],
+                "types": role_types(role["title"]),
+                "regions": regions([job["location"] for job in role["postings"]]) or regions([role["title"]]),
+                "levels": levels(role["title"]),
             }
             for role in ordered
         ],
@@ -366,6 +533,9 @@ def site_data(programs, roles, organizations, today):
                 "note": program.get("application_note"),
                 "details": program.get("details"),
                 "under18": program.get("minimum_age", 18) < 18,
+                "types": role_types(program["field"]),
+                "regions": regions([program["location"]]),
+                "levels": levels(program["title"], program.get("minimum_age", 18) < 18),
             }
             for program in sorted(programs, key=lambda program: (program.get("deadline") or "9999", program["organization"]))
         ],

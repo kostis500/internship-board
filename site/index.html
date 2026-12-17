@@ -57,25 +57,36 @@
       <ol class="cards" id="cards"></ol>
     </section>
 
-    <section class="board" aria-labelledby="board-h">
+    <section class="board" aria-labelledby="board-h" id="board">
       <h2 id="board-h" class="sr">All internships</h2>
       <div class="tools">
-        <label class="seek">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-          <span class="sr">Search internships</span>
-          <input id="q" type="search" placeholder="Search a role, company or city" autocomplete="off" spellcheck="false">
-          <kbd aria-hidden="true">/</kbd>
-        </label>
-        <div class="seg" role="group" aria-label="Show" id="modes"></div>
-        <div class="picks">
-          <label><span class="sr">Field</span><select id="field"><option value="">All fields</option></select></label>
-          <label><span class="sr">Company</span><select id="org"><option value="">All companies</option></select></label>
+        <div class="tools__top">
+          <label class="seek">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <span class="sr">Search internships</span>
+            <input id="q" type="search" placeholder="Search a role, company or city" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <button class="btn btn--line filters-btn" type="button" id="filters-btn" aria-controls="panel" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
+            Filters<span class="n"></span>
+          </button>
+        </div>
+        <div class="chips chips--quick" role="group" aria-label="Show only" id="toggles"></div>
+      </div>
+
+      <div class="panel" id="panel" hidden>
+        <div id="groups"></div>
+        <div class="group">
+          <label class="group__label" for="org">Company</label>
+          <select id="org"><option value="">All companies</option></select>
         </div>
       </div>
 
       <div class="count-row">
         <p class="count" id="count" aria-live="polite">Loading internships…</p>
-        <button class="link-btn" type="button" id="clear" hidden>Clear filters</button>
+        <div class="active" id="active" hidden></div>
+        <button class="link-btn" type="button" id="clear" hidden>Clear all</button>
       </div>
       <ul class="rows" id="rows"></ul>
       <p class="empty" id="empty" hidden>Nothing matches that. Try fewer words, or clear the filters.</p>

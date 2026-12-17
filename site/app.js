@@ -2,20 +2,31 @@
 // because titles and locations come from employer feeds.
 
 const PAGE = 60;
-const MODES = [
-  { id: 'all', label: 'All' },
-  { id: 'remote', label: 'Remote' },
-  { id: 'new', label: 'New this week' },
-  { id: 'teen', label: 'Under 18' },
+
+// Quick toggles narrow the list together: Remote + Under 18 shows only listings that are both.
+const TOGGLES = [
+  { id: 'remote', label: 'Remote', test: (item) => item.remote },
+  { id: 'teen', label: 'Under 18', test: (item) => item.teen },
+  { id: 'new', label: 'New this week', test: (item) => item.fresh },
+];
+// Inside one group any picked value may match; across groups every group must match.
+const GROUPS = [
+  { id: 'type', param: 'role', label: 'Role' },
+  { id: 'region', param: 'region', label: 'Region' },
+  { id: 'level', param: 'level', label: 'Level' },
+  { id: 'field', param: 'industry', label: 'Industry' },
 ];
 
 const $ = (selector) => document.querySelector(selector);
 const els = {
-  q: $('#q'), modes: $('#modes'), field: $('#field'), org: $('#org'), stats: $('#stats'),
-  closing: $('#closing'), cards: $('#cards'), count: $('#count'), clear: $('#clear'),
-  rows: $('#rows'), empty: $('#empty'), more: $('#more'), theme: $('#theme'),
+  q: $('#q'), toggles: $('#toggles'), filtersBtn: $('#filters-btn'), panel: $('#panel'), groups: $('#groups'),
+  org: $('#org'), stats: $('#stats'), closing: $('#closing'), cards: $('#cards'), count: $('#count'),
+  active: $('#active'), clear: $('#clear'), rows: $('#rows'), empty: $('#empty'), more: $('#more'),
+  theme: $('#theme'), board: $('#board'),
 };
-const state = { q: '', mode: 'all', field: '', org: '', shown: PAGE };
+const state = { q: '', show: new Set(), type: new Set(), region: new Set(), level: new Set(), field: new Set(), org: '', shown: PAGE };
+const labels = { type: new Map(), region: new Map(), level: new Map(), field: new Map() };
+const buttons = { show: new Map(), type: new Map(), region: new Map(), level: new Map(), field: new Map() };
 let items = [];
 
 function h(tag, props, ...children) {
@@ -48,13 +59,19 @@ function leftText(days) {
 
 // ------------------------------------------------------------------ data
 
+const slug = (text) => fold(text).replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 function toItems(data) {
   const roles = data.roles.map((role) => ({
     kind: 'role',
     org: role.org,
     title: role.title,
     url: role.locations[0].url,
-    field: role.field,
+    field: [slug(role.field)],
+    fieldName: role.field,
+    type: role.types,
+    region: role.regions,
+    level: role.levels,
     locations: role.locations,
     remote: role.remote,
     fresh: role.new,
@@ -69,8 +86,12 @@ function toItems(data) {
       org: program.org,
       title: program.title,
       url: program.url,
-      field: 'Programs',
+      field: ['programs'],
+      fieldName: 'Programs',
       topic: program.field,
+      type: program.types,
+      region: program.regions,
+      level: program.levels,
       locations: [{ name: program.location }],
       remote: false,
       fresh: false,
@@ -83,7 +104,8 @@ function toItems(data) {
     }));
   const all = [...roles, ...programs];
   for (const item of all) {
-    item.haystack = fold([item.org, item.title, item.field, item.topic, item.season, ...item.locations.map((l) => l.name),
+    item.haystack = fold([item.org, item.title, item.fieldName, item.topic, item.season, ...item.locations.map((l) => l.name),
+      ...item.type.map((key) => labels.type.get(key)), ...item.region.map((key) => labels.region.get(key)),
       item.remote ? 'remote' : '', item.teen ? 'high school under 18' : ''].filter(Boolean).join(' '));
   }
   return all.sort((a, b) => Number(b.fresh) - Number(a.fresh)
@@ -91,36 +113,40 @@ function toItems(data) {
     || a.title.localeCompare(b.title, 'en', { sensitivity: 'base' }));
 }
 
-function matches(item, words, ignore) {
-  if (ignore !== 'mode') {
-    if (state.mode === 'remote' && !item.remote) return false;
-    if (state.mode === 'new' && !item.fresh) return false;
-    if (state.mode === 'teen' && !item.teen) return false;
+// `skip` leaves one filter out, so each button can count what picking it would give.
+function matches(item, terms, skip) {
+  for (const toggle of TOGGLES) {
+    if (skip !== toggle.id && state.show.has(toggle.id) && !toggle.test(item)) return false;
   }
-  if (ignore !== 'field' && state.field && item.field !== state.field) return false;
-  if (ignore !== 'org' && state.org && item.org !== state.org) return false;
-  return words.every((word) => item.haystack.includes(word));
+  for (const group of GROUPS) {
+    const picked = state[group.id];
+    if (skip !== group.id && picked.size && !item[group.id].some((key) => picked.has(key))) return false;
+  }
+  if (skip !== 'org' && state.org && item.org !== state.org) return false;
+  return terms.every((word) => item.haystack.includes(word));
 }
 
 const words = () => fold(state.q).split(/\s+/).filter(Boolean);
+const activeCount = () => state.show.size + GROUPS.reduce((sum, group) => sum + state[group.id].size, 0) + (state.org ? 1 : 0);
 
 // ------------------------------------------------------------------ url
 
 function readUrl() {
   const params = new URLSearchParams(location.search);
+  const list = (name, known) => new Set((params.get(name) || '').split(',').filter((key) => known.has(key)));
   state.q = params.get('q') || '';
-  state.mode = MODES.some((mode) => mode.id === params.get('show')) ? params.get('show') : 'all';
-  state.field = params.get('field') || '';
-  state.org = params.get('company') || '';
+  state.show = list('show', new Set(TOGGLES.map((toggle) => toggle.id)));
+  for (const group of GROUPS) state[group.id] = list(group.param, labels[group.id]);
+  state.org = update.orgs.includes(params.get('company')) ? params.get('company') : '';
 }
 
 function writeUrl() {
   const params = new URLSearchParams();
   if (state.q) params.set('q', state.q);
-  if (state.mode !== 'all') params.set('show', state.mode);
-  if (state.field) params.set('field', state.field);
+  if (state.show.size) params.set('show', [...state.show].join(','));
+  for (const group of GROUPS) if (state[group.id].size) params.set(group.param, [...state[group.id]].join(','));
   if (state.org) params.set('company', state.org);
-  const query = params.toString();
+  const query = params.toString().replace(/%2C/g, ',');
   history.replaceState(null, '', query ? `?${query}` : location.pathname);
 }
 
@@ -159,35 +185,86 @@ function renderCards() {
   }));
 }
 
-function renderModes() {
-  const terms = words();
-  const live = MODES.filter((mode) => mode.id !== 'new' || items.some((item) => item.fresh));
-  els.modes.replaceChildren(...live.map((mode) => {
-    const saved = state.mode;
-    state.mode = mode.id;
-    const count = items.filter((item) => matches(item, terms)).length;
-    state.mode = saved;
-    return h('button', {
-      type: 'button',
-      'aria-pressed': String(state.mode === mode.id),
-      onclick: () => { state.mode = mode.id; state.shown = PAGE; update(); },
-    }, mode.label, h('span', null, count.toLocaleString('en-US')));
+function pick(set, key) {
+  if (set.has(key)) set.delete(key); else set.add(key);
+  state.shown = PAGE;
+  update();
+}
+
+function toggleButton(label, onclick) {
+  const count = h('span', { class: 'n' });
+  const button = h('button', { type: 'button', class: 'tog', 'aria-pressed': 'false', onclick },
+    h('i', { class: 'tick', 'aria-hidden': 'true' }), label, count);
+  button.count = count;
+  return button;
+}
+
+// Buttons are made once and only their state changes, so keyboard focus stays put while filtering.
+function buildFilters() {
+  els.toggles.replaceChildren(...TOGGLES.map((toggle) => {
+    const button = toggleButton(toggle.label, () => pick(state.show, toggle.id));
+    buttons.show.set(toggle.id, button);
+    return button;
+  }));
+  els.groups.replaceChildren(...GROUPS.map((group) => {
+    const row = h('div', { class: 'chips', role: 'group', 'aria-labelledby': `g-${group.id}` },
+      [...labels[group.id]].map(([key, label]) => {
+        const button = toggleButton(label, () => pick(state[group.id], key));
+        buttons[group.id].set(key, button);
+        return button;
+      }));
+    return h('div', { class: 'group' }, h('span', { class: 'group__label', id: `g-${group.id}` }, group.label), row);
   }));
 }
 
-function fillSelect(select, values, value, all) {
-  const terms = words();
-  const key = select === els.field ? 'field' : 'org';
-  const counts = new Map();
-  for (const item of items) {
-    if (matches(item, terms, key)) counts.set(item[key], (counts.get(item[key]) || 0) + 1);
+function paintButton(button, on, count) {
+  button.setAttribute('aria-pressed', String(on));
+  button.count.textContent = count.toLocaleString('en-US');
+  button.disabled = !on && count === 0;
+  button.hidden = button.dataset.hideEmpty === 'yes' && count === 0 && !on;
+}
+
+function renderFilters(terms) {
+  for (const toggle of TOGGLES) {
+    const count = items.filter((item) => toggle.test(item) && matches(item, terms, toggle.id)).length;
+    const button = buttons.show.get(toggle.id);
+    if (toggle.id === 'new') button.dataset.hideEmpty = 'yes';
+    paintButton(button, state.show.has(toggle.id), count);
   }
-  select.replaceChildren(
-    h('option', { value: '' }, all),
-    ...values.map((name) => h('option', { value: name, selected: name === value }, `${name} (${counts.get(name) || 0})`)),
+  for (const group of GROUPS) {
+    const counts = new Map();
+    for (const item of items) {
+      if (!matches(item, terms, group.id)) continue;
+      for (const key of item[group.id]) counts.set(key, (counts.get(key) || 0) + 1);
+    }
+    for (const [key, button] of buttons[group.id]) paintButton(button, state[group.id].has(key), counts.get(key) || 0);
+  }
+
+  const orgCounts = new Map();
+  for (const item of items) if (matches(item, terms, 'org')) orgCounts.set(item.org, (orgCounts.get(item.org) || 0) + 1);
+  els.org.replaceChildren(
+    h('option', { value: '' }, 'All companies'),
+    ...update.orgs.map((name) => h('option', { value: name }, `${name} (${orgCounts.get(name) || 0})`)),
   );
-  select.value = value;
-  select.classList.toggle('is-set', Boolean(value));
+  els.org.value = state.org;
+  els.org.classList.toggle('is-set', Boolean(state.org));
+
+  const n = activeCount();
+  els.filtersBtn.querySelector('.n').textContent = n ? String(n) : '';
+}
+
+// What is switched on, as removable chips under the search, so it stays visible with the panel closed.
+function renderActive() {
+  const chip = (label, off) => h('button', { type: 'button', class: 'pill', onclick: off, 'aria-label': `Remove ${label}` },
+    label, h('span', { 'aria-hidden': 'true' }, '×'));
+  const pills = [];
+  for (const toggle of TOGGLES) if (state.show.has(toggle.id)) pills.push(chip(toggle.label, () => pick(state.show, toggle.id)));
+  for (const group of GROUPS) {
+    for (const key of state[group.id]) pills.push(chip(labels[group.id].get(key), () => pick(state[group.id], key)));
+  }
+  if (state.org) pills.push(chip(state.org, () => { state.org = ''; state.shown = PAGE; update(); }));
+  els.active.replaceChildren(...pills);
+  els.active.hidden = pills.length === 0;
 }
 
 function where(item) {
@@ -213,6 +290,7 @@ function row(item) {
     }
   } else {
     if (item.teen) chips.push(h('span', { class: 'chip chip--teen' }, 'High school'));
+    if (item.level.includes('phd') && !item.level.includes('undergrad')) chips.push(h('span', { class: 'chip' }, 'PhD'));
     if (item.recheck) chips.push(h('span', { class: 'chip chip--warn' }, 'Recheck posting'));
   }
   return h('li', { class: 'row' },
@@ -231,16 +309,15 @@ function update() {
   const found = items.filter((item) => matches(item, terms));
   const visible = found.slice(0, state.shown);
 
-  renderModes();
-  fillSelect(els.field, update.fields, state.field, 'All fields');
-  fillSelect(els.org, update.orgs, state.org, 'All companies');
+  renderFilters(terms);
+  renderActive();
 
   els.rows.replaceChildren(...visible.map(row));
   els.empty.hidden = found.length > 0;
   els.more.hidden = found.length <= visible.length;
   els.more.textContent = `Show ${Math.min(PAGE, found.length - visible.length)} more`;
 
-  const filtered = state.q || state.mode !== 'all' || state.field || state.org;
+  const filtered = Boolean(state.q || activeCount());
   els.count.replaceChildren(filtered
     ? h('span', null, h('b', null, plural(found.length, 'internship')), ` match${found.length === 1 ? 'es' : ''}`)
     : h('span', null, h('b', null, plural(found.length, 'internship')), ', newest first, then A to Z by company'));
@@ -250,6 +327,11 @@ function update() {
 
 // ------------------------------------------------------------------ wiring
 
+function setPanel(open) {
+  els.panel.hidden = !open;
+  els.filtersBtn.setAttribute('aria-expanded', String(open));
+}
+
 function wire() {
   let timer;
   els.q.value = state.q;
@@ -257,8 +339,12 @@ function wire() {
     clearTimeout(timer);
     timer = setTimeout(() => { state.q = els.q.value.trim(); state.shown = PAGE; update(); }, 120);
   });
-  els.field.addEventListener('change', () => { state.field = els.field.value; state.shown = PAGE; update(); });
   els.org.addEventListener('change', () => { state.org = els.org.value; state.shown = PAGE; update(); });
+  els.filtersBtn.addEventListener('click', () => {
+    const open = els.panel.hidden;
+    setPanel(open);
+    if (open && els.board.getBoundingClientRect().top < 0) els.board.scrollIntoView({ block: 'start' });
+  });
   els.more.addEventListener('click', () => {
     const first = els.rows.children.length;
     state.shown += PAGE;
@@ -266,7 +352,11 @@ function wire() {
     els.rows.children[first]?.querySelector('a')?.focus({ preventScroll: true });
   });
   els.clear.addEventListener('click', () => {
-    Object.assign(state, { q: '', mode: 'all', field: '', org: '', shown: PAGE });
+    state.q = '';
+    state.org = '';
+    state.shown = PAGE;
+    state.show.clear();
+    for (const group of GROUPS) state[group.id].clear();
     els.q.value = '';
     update();
     els.q.focus();
@@ -305,15 +395,28 @@ fetch('data.json', { cache: 'no-cache' })
     return response.json();
   })
   .then((data) => {
+    for (const [key, label] of data.facets.types) labels.type.set(key, label);
+    for (const [key, label] of data.facets.regions) labels.region.set(key, label);
+    for (const [key, label] of data.facets.levels) labels.level.set(key, label);
+    for (const name of data.fields) labels.field.set(slug(name), name);
     items = toItems(data);
-    update.fields = [...data.fields, ...(items.some((item) => item.kind === 'program') ? ['Programs'] : [])];
+    if (items.some((item) => item.kind === 'program')) labels.field.set('programs', 'Programs');
+    for (const group of GROUPS) {
+      for (const key of labels[group.id].keys()) {
+        if (!items.some((item) => item[group.id].includes(key))) labels[group.id].delete(key);
+      }
+    }
     update.orgs = [...new Set(items.map((item) => item.org))].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
     readUrl();
+    // Filters start open on wide screens, where there is room, and open from a button on phones.
+    setPanel(matchMedia('(min-width: 761px)').matches);
+    buildFilters();
     renderStats(data);
     renderCards();
     wire();
     update();
   })
-  .catch(() => {
+  .catch((error) => {
+    console.error(error);
     els.count.textContent = 'The listings could not be loaded. Refresh the page to try again.';
   });
