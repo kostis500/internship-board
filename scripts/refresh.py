@@ -19,7 +19,9 @@ INTERNSHIP = re.compile(
 )
 NOT_A_ROLE = re.compile(r"\binterested in\b|\btalent (?:pool|community)\b", re.IGNORECASE)
 HIGH_SCHOOL = re.compile(r"\bhigh[- ]school\b", re.IGNORECASE)
+REMOTE = re.compile(r"\bremote\b|\banywhere\b", re.IGNORECASE)
 NEW_DAYS = 7
+PREVIEW = 5
 FIELD_ORDER = [
     "Technology & AI",
     "Finance & trading",
@@ -82,13 +84,16 @@ def fetch(source, previous, today):
         if provider == "greenhouse":
             title, url = posting["title"], posting["absolute_url"]
             location = (posting.get("location") or {}).get("name")
+            remote = False
         elif provider == "ashby":
             if posting.get("isListed") is False:
                 continue
             title, url, location = posting["title"], posting["jobUrl"], posting.get("location")
+            remote = posting.get("isRemote") is True or str(posting.get("workplaceType")).lower() == "remote"
         else:
             title, url = posting["text"], posting["hostedUrl"]
             location = (posting.get("categories") or {}).get("location")
+            remote = str(posting.get("workplaceType")).lower() == "remote"
 
         if not INTERNSHIP.search(title) or NOT_A_ROLE.search(title):
             continue
@@ -100,6 +105,7 @@ def fetch(source, previous, today):
             "title": " ".join(unescape(title).split()),
             "field": source["field"],
             "location": " ".join((location or "See posting").split()),
+            "remote": remote or bool(REMOTE.search(f"{title} {location or ''}")),
             "url": url,
             "first_seen": existing.get(identifier, today.isoformat()),
         }
@@ -161,30 +167,25 @@ def deadline_cell(job, today):
     if not deadline:
         return cell(job["application_note"])
     days = (date.fromisoformat(deadline) - today).days
-    left = "closes today" if days == 0 else "1 day left" if days == 1 else f"{days} days left"
+    left = "today" if days == 0 else "1 day" if days == 1 else f"{days} days"
     when = date.fromisoformat(deadline).strftime("%b %-d, %Y")
-    return f"**{when}**<br>{left}" if days <= 14 else f"{when}<br>{left}"
+    return f"**{when} ({left})**" if days <= 14 else f"{when} ({left})"
 
 
 def age_range(job):
     age = job.get("minimum_age")
     if age is None:
-        return "Not specified"
+        return "—"
     if job.get("maximum_age") is None:
         return f"{age}+"
     return f'{age}–{job["maximum_age"]}'
 
 
 def program_row(job, today, verified):
-    row = [
-        cell(job["organization"]),
-        link(job["title"], job["url"]),
-        cell(job["field"]),
-        cell(job["location"]),
-        cell(job["season"]),
-        age_range(job),
-        deadline_cell(job, today),
-    ]
+    row = [cell(job["organization"]), link(job["title"], job["url"]), cell(job["location"])]
+    if verified:
+        row.append(cell(job["season"]))
+    row += [age_range(job), deadline_cell(job, today)]
     if verified:
         row.append(cell(job["details"]))
     return row
@@ -205,11 +206,13 @@ def feed_roles(cache, fields, today):
                 "postings": [],
                 "first_seen": job["first_seen"],
                 "new": False,
+                "remote": False,
                 "unavailable": unavailable,
             })
             if any(posting["url"] == job["url"] for posting in role["postings"]):
                 continue
             role["postings"].append(job)
+            role["remote"] = role["remote"] or job.get("remote", False) or bool(REMOTE.search(job["location"]))
             role["first_seen"] = max(role["first_seen"], job["first_seen"])
             fresh = job["first_seen"] > since and (today - date.fromisoformat(job["first_seen"])).days < NEW_DAYS
             role["new"] = role["new"] or fresh
@@ -227,7 +230,35 @@ def role_row(role):
         where = cell(postings[0]["location"])
     else:
         where = " · ".join(link(job["location"], job["url"]) for job in postings)
-    return [cell(role["organization"]), title, where, cell(role["first_seen"])]
+    if role["remote"] and not any(REMOTE.search(job["location"]) for job in postings):
+        where += " · Remote"
+    return [cell(role["organization"]), title, where]
+
+
+ROLE_COLUMNS = ["Company", "Internship", "Location"]
+
+
+def role_tables(roles):
+    """A short table of the newest roles, one per company, with the rest folded below it."""
+    ordered = sorted(roles, key=lambda role: (role["organization"], role["title"]))
+    ordered.sort(key=lambda role: role["first_seen"], reverse=True)
+    ordered.sort(key=lambda role: not role["new"])
+    shown, seen = [], set()
+    for role in ordered:
+        if len(shown) < PREVIEW and role["organization"] not in seen:
+            shown.append(role)
+            seen.add(role["organization"])
+    rest = sorted((role for role in roles if role not in shown), key=lambda role: (role["organization"], role["title"]))
+    lines = [table(ROLE_COLUMNS, [role_row(role) for role in shown])]
+    if rest:
+        lines += [
+            f"<details><summary>{len(rest)} more</summary>",
+            "",
+            table(ROLE_COLUMNS, [role_row(role) for role in rest]),
+            "</details>",
+            "",
+        ]
+    return lines
 
 
 def render(programs, cache, sources, today):
@@ -246,43 +277,28 @@ def render(programs, cache, sources, today):
     order = [field for field in FIELD_ORDER if field in by_field]
     order += sorted(field for field in by_field if field not in FIELD_ORDER)
 
+    remote = [role for role in roles if role["remote"]]
     new_count = sum(role["new"] for role in roles)
     unavailable = sum(feed.get("unavailable", False) for feed in cache.values())
     summary = (
         f"**{len(roles) + len(general)} open internships** from {len(organizations)} organizations"
-        f" · updated {today.strftime('%b %-d, %Y')}"
+        f" · {len(remote)} remote"
     )
     if new_count:
         summary += f" · {new_count} new this week"
+    summary += f" · updated {today.strftime('%b %-d, %Y')}"
     if unavailable:
         summary += f" · {unavailable} employer board{'s' if unavailable != 1 else ''} could not be reached"
     jump = " · ".join(
-        [f"[Programs with deadlines]({anchor('Programs with deadlines')})"]
+        [f"[Remote]({anchor('Remote')}) ({len(remote)})", f"[Deadlines]({anchor('Deadlines')}) ({len(general)})"]
         + [f"[{field}]({anchor(field)}) ({len(by_field[field])})" for field in order]
     )
 
-    columns = ["Organization", "Internship", "Field", "Location", "Season", "Ages", "Deadline"]
-    sections = [
-        summary,
-        "",
-        jump,
-        "",
-        "## Programs with deadlines",
-        "",
-        table(columns, general),
-    ]
+    sections = [summary, "", jump, "", "## Remote", ""]
+    sections += role_tables(remote) if remote else ["No remote internships right now.", ""]
+    sections += ["## Deadlines", "", table(["Organization", "Program", "Location", "Ages", "Deadline"], general)]
     for field in order:
-        group = sorted(by_field[field], key=lambda role: (not role["new"], role["organization"], role["title"]))
-        sections += [
-            f"## {field}",
-            "",
-            f"<details><summary>Show {len(group)} internship{'s' if len(group) != 1 else ''}"
-            f" from {', '.join(sorted({role['organization'] for role in group}))}</summary>",
-            "",
-            table(["Organization", "Internship", "Location", "Added"], [role_row(role) for role in group]),
-            "</details>",
-            "",
-        ]
+        sections += [f"## {field}", ""] + role_tables(by_field[field])
     general_board = "\n".join(sections)
 
     high_school = sorted(
@@ -300,12 +316,12 @@ def render(programs, cache, sources, today):
         "",
         "Each program publishes an age requirement that includes students under 18. Most have residency or school rules too, so read the eligibility notes and the official page.",
         "",
-        table(columns + ["Eligibility notes"], youth),
+        table(["Organization", "Program", "Location", "Season", "Ages", "Deadline", "Eligibility notes"], youth),
         "## High school roles on employer job boards",
         "",
         "These postings are aimed at high school students. The employer sets the age rules, so check the posting.",
         "",
-        table(["Organization", "Internship", "Location", "Added"], [role_row(role) for role in high_school],
+        table(ROLE_COLUMNS, [role_row(role) for role in high_school],
               empty="No high school roles are listed on the tracked employer boards right now."),
     ])
     return general_board, under_18
