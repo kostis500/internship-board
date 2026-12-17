@@ -32,6 +32,12 @@ HIGH_SCHOOL = re.compile(r"\bhigh[- ]school\b", re.IGNORECASE)
 REMOTE = re.compile(r"\bremote\b|\banywhere\b", re.IGNORECASE)
 NEW_DAYS = 7
 PREVIEW = 5
+SOFTWARE_DEVELOPMENT = "Software development"
+PROGRAM_FORMATS = {
+    "internship": ("Internship", "Software development internships"),
+    "work-experience": ("Work experience", "Software development work experience"),
+    "apprenticeship": ("Apprenticeship", "Software development apprenticeships"),
+}
 FIELD_ORDER = [
     "Technology & AI",
     "Finance & trading",
@@ -172,12 +178,22 @@ def sync_sources(sources, cache, today):
 
 
 def current_programs(programs, today):
+    software_employers = set()
     for program in programs:
         expires = program.get("deadline") or program.get("review_by")
         if expires is None:
             raise ValueError(f'{program["title"]} needs a deadline or review_by date')
         official_link(program["url"])
         if today <= date.fromisoformat(expires):
+            if program.get("format"):
+                if program["format"] not in PROGRAM_FORMATS or not teen_software(program):
+                    raise ValueError(f'{program["title"]} needs a supported format and under-18 software eligibility')
+                employer = program["organization"].casefold()
+                if employer in software_employers:
+                    raise ValueError(f'{program["organization"]} has multiple under-18 software listings')
+                software_employers.add(employer)
+                if evidence := program.get("eligibility_url"):
+                    official_link(evidence)
             yield program
 
 
@@ -219,17 +235,28 @@ def deadline_cell(job, today):
 def age_range(job):
     age = job.get("minimum_age")
     if age is None:
-        return "—"
+        return job.get("school_eligibility", "—")
     if job.get("maximum_age") is None:
         return f"{age}+"
     return f'{age}–{job["maximum_age"]}'
+
+
+def under_18_eligible(program):
+    return program.get("minimum_age", 18) < 18 or bool(program.get("school_eligibility"))
+
+
+def teen_software(program):
+    return bool(program.get("format")) and program["field"] == SOFTWARE_DEVELOPMENT and under_18_eligible(program)
 
 
 def program_row(job, today, verified):
     row = [cell(job["organization"]), link(job["title"], job["url"]), cell(job["location"])]
     if verified:
         row.append(cell(job["season"]))
-    row += [age_range(job), deadline_cell(job, today)]
+    eligibility = age_range(job)
+    if job.get("eligibility_url"):
+        eligibility = link(eligibility, job["eligibility_url"])
+    row += [eligibility, deadline_cell(job, today)]
     if verified:
         row.append(cell(job["details"]))
     return row
@@ -308,13 +335,15 @@ def role_tables(roles):
 def render(programs, cache, sources, today):
     fields = {f'{source["provider"]}/{source["board"]}': source["field"] for source in sources}
     youth, general = [], []
+    software = {key: [] for key in PROGRAM_FORMATS}
     for job in sorted(programs, key=lambda program: (program.get("deadline", "9999"), program["organization"])):
-        verified = job.get("minimum_age", 18) < 18
-        (youth if verified else general).append(program_row(job, today, verified))
+        verified = under_18_eligible(job)
+        rows = software[job["format"]] if teen_software(job) else youth if verified else general
+        rows.append(program_row(job, today, verified))
 
     roles = feed_roles(cache, fields, today)
     organizations = {role["organization"] for role in roles}
-    organizations |= {program["organization"] for program in programs if program.get("minimum_age", 18) >= 18}
+    organizations |= {program["organization"] for program in programs if not under_18_eligible(program)}
     by_field = {}
     for role in roles:
         by_field.setdefault(role["field"], []).append(role)
@@ -349,14 +378,28 @@ def render(programs, cache, sources, today):
         (role for role in roles if HIGH_SCHOOL.search(role["title"])),
         key=lambda role: (role["organization"], role["title"]),
     )
+    software_count = sum(map(len, software.values()))
+    software_sections = []
+    for key, (_, heading) in PROGRAM_FORMATS.items():
+        if software[key]:
+            software_sections += [
+                f"### {heading}",
+                "",
+                table(["Company", "Program", "Location", "Intake", "Eligibility", "Applications", "Notes"], software[key]),
+            ]
     under_18 = "\n".join([
         "# Internships for under-18s",
         "",
         "[General internships](README.md) · **Under 18** · [Suggest a listing](../../issues/new/choose)",
         "",
-        f"Updated {today.strftime('%b %-d, %Y')}. Closed programs drop off automatically after their deadline.",
+        f"Updated {today.strftime('%b %-d, %Y')}. Listings are removed after the application deadline or their scheduled review.",
         "",
-        "## Verified programs",
+        "## Software development",
+        "",
+        f"**{software_count} companies**, with one placement per company. Check the application column for availability and follow the official link for local language, school and residency requirements.",
+        "",
+        *software_sections,
+        "## Other verified programs",
         "",
         "Each program publishes an age requirement that includes students under 18. Most have residency or school rules too, so read the eligibility notes and the official page.",
         "",
@@ -570,15 +613,21 @@ def site_data(programs, roles, organizations, today):
                 "url": official_link(program["url"]),
                 "field": program["field"],
                 "location": program["location"],
+                "remote": program.get("remote", False),
                 "season": program["season"],
                 "ages": age_range(program),
                 "deadline": program.get("deadline"),
                 "note": program.get("application_note"),
+                "reviewBy": program.get("review_by"),
                 "details": program.get("details"),
-                "under18": program.get("minimum_age", 18) < 18,
+                "eligibility": program.get("school_eligibility"),
+                "eligibilityUrl": program.get("eligibility_url"),
+                "format": PROGRAM_FORMATS[program["format"]][0] if program.get("format") else None,
+                "under18": under_18_eligible(program),
+                "teenSoftware": teen_software(program),
                 "types": role_types(program["field"]),
                 "regions": regions([program["location"]]),
-                "levels": levels(program["title"], program.get("minimum_age", 18) < 18),
+                "levels": levels(program["title"], under_18_eligible(program)),
             }
             for program in sorted(programs, key=lambda program: (program.get("deadline") or "9999", program["organization"]))
         ],

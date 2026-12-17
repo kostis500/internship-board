@@ -1,6 +1,8 @@
 # Contributing
 
-[Suggest a listing or a correction](../../issues/new/choose) with an official link, location and deadline. For the under-18 page, include the published age requirement and when it applies. Programs without an exact deadline need a `review_by` date.
+[Suggest a listing or a correction](../../issues/new/choose) with an official link, location and deadline. For the under-18 page, include the published age or school-year requirement and when it applies. Programs without an exact deadline need an `application_note` describing availability and a `review_by` date.
+
+The under-18 software section lists one program per employer. Look for actual development work on the official page, such as building and testing an app. Set the field to `Software development` and use the applicable `format` value (`internship`, `work-experience` or `apprenticeship`). Use `minimum_age` for a stated age or `school_eligibility` for an explicitly eligible school year or school stage. Link separate eligibility evidence in `eligibility_url` where needed. Confirm the application status on the official page and revisit rolling or recurring programs before their review date.
 
 ## How the board updates
 

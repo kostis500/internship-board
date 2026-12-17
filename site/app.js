@@ -7,6 +7,7 @@ const PAGE = 60;
 const TOGGLES = [
   { id: 'remote', label: 'Remote', test: (item) => item.remote },
   { id: 'teen', label: 'Under 18', test: (item) => item.teen },
+  { id: 'teen-software', label: 'Under-18 software', test: (item) => item.teenSoftware },
   { id: 'new', label: 'New this week', test: (item) => item.fresh },
 ];
 // Inside one group any picked value may match; across groups every group must match.
@@ -80,7 +81,7 @@ function toItems(data) {
     added: role.added,
   }));
   const programs = data.programs
-    .filter((program) => !program.deadline || daysUntil(program.deadline) >= 0)
+    .filter((program) => daysUntil(program.deadline || program.reviewBy) >= 0)
     .map((program) => ({
       kind: 'program',
       org: program.org,
@@ -93,10 +94,14 @@ function toItems(data) {
       region: program.regions,
       level: program.levels,
       locations: [{ name: program.location }],
-      remote: false,
+      remote: program.remote,
       fresh: false,
       teen: program.under18,
+      teenSoftware: program.teenSoftware,
       ages: program.ages,
+      eligibility: program.eligibility,
+      eligibilityUrl: program.eligibilityUrl,
+      format: program.format,
       season: program.season,
       deadline: program.deadline,
       note: program.note,
@@ -104,7 +109,7 @@ function toItems(data) {
     }));
   const all = [...roles, ...programs];
   for (const item of all) {
-    item.haystack = fold([item.org, item.title, item.fieldName, item.topic, item.season, ...item.locations.map((l) => l.name),
+    item.haystack = fold([item.org, item.title, item.fieldName, item.topic, item.format, item.season, ...item.locations.map((l) => l.name),
       ...item.type.map((key) => labels.type.get(key)), ...item.region.map((key) => labels.region.get(key)),
       item.remote ? 'remote' : '', item.teen ? 'high school under 18' : ''].filter(Boolean).join(' '));
   }
@@ -156,8 +161,8 @@ function renderStats(data) {
   const roles = items.filter((item) => item.kind === 'role');
   const stat = (label, value) => h('div', null, h('dt', null, label), h('dd', null, value));
   els.stats.replaceChildren(
-    stat('Open internships', items.length.toLocaleString('en-US')),
-    stat('Organizations', String(data.organizations)),
+    stat('Listings', items.length.toLocaleString('en-US')),
+    stat('Organizations', String(new Set(items.map((item) => item.org)).size)),
     stat('Remote', String(roles.filter((item) => item.remote).length)),
     stat('Updated', shortDate(data.updated)),
   );
@@ -176,7 +181,7 @@ function renderCards() {
       h('span', { class: 'card__org' }, item.org),
       h('a', { href: item.url, target: '_blank', rel: 'noopener' }, item.title),
       h('div', { class: 'card__tags' },
-        item.teen ? h('span', { class: 'chip chip--teen' }, `Ages ${item.ages}`) : null,
+        item.teen ? h('span', { class: 'chip chip--teen' }, item.eligibility || `Ages ${item.ages}`) : null,
         h('span', { class: 'chip' }, item.locations[0].name)),
       h('div', { class: 'card__when' }, h('b', null, longDate(item.deadline)), h('span', { class: 'card__left' }, leftText(days))),
       h('div', { class: 'weeks', 'aria-hidden': 'true' },
@@ -280,7 +285,14 @@ function row(item) {
   if (item.fresh) chips.push(h('span', { class: 'chip chip--new' }, 'New'));
   if (item.remote) chips.push(h('span', { class: 'chip chip--remote' }, 'Remote'));
   if (item.kind === 'program') {
-    if (item.ages !== '—') chips.push(h('span', { class: `chip${item.teen ? ' chip--teen' : ''}` }, `Ages ${item.ages}`));
+    if (item.format) chips.push(h('span', { class: 'chip' }, item.format));
+    if (item.ages !== '—') {
+      const eligibility = item.eligibility || `Ages ${item.ages}`;
+      const props = { class: `chip${item.teen ? ' chip--teen' : ''}` };
+      chips.push(item.eligibilityUrl
+        ? h('a', { ...props, href: item.eligibilityUrl, target: '_blank', rel: 'noopener' }, eligibility)
+        : h('span', props, eligibility));
+    }
     chips.push(h('span', { class: 'chip' }, item.season));
     if (item.deadline) {
       const days = daysUntil(item.deadline);
@@ -319,8 +331,8 @@ function update() {
 
   const filtered = Boolean(state.q || activeCount());
   els.count.replaceChildren(filtered
-    ? h('span', null, h('b', null, plural(found.length, 'internship')), ` match${found.length === 1 ? 'es' : ''}`)
-    : h('span', null, h('b', null, plural(found.length, 'internship')), ', newest first, then A to Z by company'));
+    ? h('span', null, h('b', null, plural(found.length, 'listing')), ` match${found.length === 1 ? 'es' : ''}`)
+    : h('span', null, h('b', null, plural(found.length, 'listing')), ', newest first, then A to Z by company'));
   els.clear.hidden = !filtered;
   writeUrl();
 }

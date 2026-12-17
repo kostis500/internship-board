@@ -4,7 +4,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 **[Search every internship on the website →](https://kostis500.github.io/internship-board/)**
 
-**General internships** · [Under 18 →](UNDER-18.md) · [Suggest a listing](../../issues/new/choose)
+**General internships** · [Under 18 →](UNDER-18.md) · [Under-18 software →](UNDER-18.md#software-development) · [Suggest a listing](../../issues/new/choose)
 
 <!-- internships:start -->
 
