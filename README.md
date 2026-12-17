@@ -8,7 +8,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1499 open internships** from 77 organizations · 43 remote · updated Dec 17, 2026
+**1499 open internships** from 77 organizations · 43 remote · updated Dec 17, 2026 · 1 employer board could not be reached
 
 [Remote](#remote) (43) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (143) · [Space, hardware & robotics](#space-hardware--robotics) (871) · [Transportation](#transportation) (121) · [Health & biotech](#health--biotech) (148) · [Energy](#energy) (31) · [Games & media](#games--media) (33)
 
@@ -823,7 +823,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Pflichtpraktikum in der Logistikplanung - Steuerung und Koordination von globalen Lieferketten](https://jobs.smartrecruiters.com/BoschGroup/744000163472675) | Bühl, BW, Germany |
 | Bosch | [Pflichtpraktikum in der MFC - Fertigungskoordination](https://jobs.smartrecruiters.com/BoschGroup/744000158536170) | Schweinfurt, BY, Germany |
 | Bosch | [Pflichtpraktikum in der Personalabteilung - Gesundheit- und DEI-Management](https://jobs.smartrecruiters.com/BoschGroup/744000162290029) | Stuttgart, BW, Germany |
-| Bosch | [Pflichtpraktikum in der Planungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000166441169) | Waiblingen, BW, Germany |
+| Bosch | [Pflichtpraktikum in der Planungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000167706429) | Waiblingen, BW, Germany |
 | Bosch | [Pflichtpraktikum in der Politik- und Verbandsarbeit für Wasserstoff, Energiemärkte](https://jobs.smartrecruiters.com/BoschGroup/744000165026009) | Berlin, BE, Germany |
 | Bosch | [Pflichtpraktikum in der Produktkommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000158742789) | Plochingen, BW, Germany |
 | Bosch | [Pflichtpraktikum in der Unternehmenskommunikation mit Schwerpunkt Redaktion](https://jobs.smartrecruiters.com/BoschGroup/744000164846190) | Renningen, BW, Germany |
@@ -1571,7 +1571,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) (recheck posting) | Devens, MA |
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
 | ISO New England | [Student Intern - Market Analysis Tool](https://job-boards.greenhouse.io/studentinternships/jobs/4456528009) | Holyoke, Massachusetts, United States |
 | Oklo | [General Internship Application 2027](https://job-boards.greenhouse.io/oklo/jobs/6204291004) | Santa Clara, CA or Any Office Location |
@@ -1581,16 +1581,16 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Cryogenics Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Molten Salt Blanket Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) | Somerville, MA |
-| Commonwealth Fusion Systems | [Intern - R&amp;D Test Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) | Devens, MA &amp; Somerville, MA |
-| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Systems Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Cryogenics Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Molten Salt Blanket Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) (recheck posting) | Somerville, MA |
+| Commonwealth Fusion Systems | [Intern - R&amp;D Test Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) (recheck posting) | Devens, MA &amp; Somerville, MA |
+| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Systems Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707) (recheck posting) | Devens, MA |
 | Energy Solutions | [Solar Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | Remote - US |
 | ISO New England | [Student Internship - AI Assisted Modeling of Energy Storage](https://job-boards.greenhouse.io/studentinternships/jobs/4456494009) | Holyoke, Massachusetts, United States |
 | ISO New England | [Student Internship - Dynamic Dashboard Development &amp; Energy Market Analyst](https://job-boards.greenhouse.io/studentinternships/jobs/4453371009) | Holyoke, Massachusetts, United States |
