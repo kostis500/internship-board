@@ -4,7 +4,11 @@
 
 ## How the board updates
 
-A GitHub Action runs daily at 10:23 UTC (or manually from **Actions → Refresh internships → Run workflow**). It reads the employer boards in [`data/sources.json`](data/sources.json) (public Greenhouse, Lever and Ashby feeds) and the reviewed programs in [`data/programs.json`](data/programs.json), then rewrites `README.md`, `UNDER-18.md` and `site/data.json` and publishes the [website](https://kostis500.github.io/internship-board/) from `site/` to GitHub Pages. Roles disappear when the employer delists them; programs disappear after their deadline or review date. If a board can't be reached, its last known roles stay up, marked "recheck posting".
+A GitHub Action runs daily at 10:23 UTC (or manually from **Actions → Refresh internships → Run workflow**). It reads the employer boards in [`data/sources.json`](data/sources.json) and the reviewed programs in [`data/programs.json`](data/programs.json), then rewrites `README.md`, `UNDER-18.md` and `site/data.json` and publishes the [website](https://kostis500.github.io/internship-board/) from `site/` to GitHub Pages.
+
+The refresh checks public Greenhouse, Lever, Ashby and SmartRecruiters feeds. It matches internship titles in several languages and checks employment type when the feed provides it. Roles disappear when the employer delists them, and programs disappear after their deadline or review date. If a board can't be reached, its last known roles stay up, marked "recheck posting".
+
+When adding an employer, find its board through the official careers site and check that at least one current internship has an active application. Search by sector and location, including local terms such as *Praktikum*, *stagiaire* and *estágio*. Add the employer feed so future openings are picked up automatically.
 
 ## Editing by pull request
 

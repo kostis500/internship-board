@@ -16,9 +16,18 @@ SITE_DATA = ROOT / "site/data.json"
 START = "<!-- internships:start -->"
 END = "<!-- internships:end -->"
 INTERNSHIP = re.compile(
-    r"(?<![\w-])intern(?:s|ships?)?(?![\w-])|\bco[- ]?op\b", re.IGNORECASE
+    r"\bintern(?:s|ships?)?\b|\bco[-‐‑ ]?op\b|\bplacement year\b"
+    r"|\b(?:praktikum|pflichtpraktikum|praktikant(?:in|en)?|stagiaires?"
+    r"|estágios?|estagiári[oa]s?|becari[oa]s?|prácticas profesionales|tirocinio|tirocinante)\b"
+    r"|\bstage\s+(?:de fin d[’']études|conventionné)\b|インターンシップ|实习生|實習生",
+    re.IGNORECASE,
 )
-NOT_A_ROLE = re.compile(r"\binterested in\b|\btalent (?:pool|community)\b", re.IGNORECASE)
+INTERNSHIP_TYPE = re.compile(r"intern(?:s|ships?)?|co[- ]?op", re.IGNORECASE)
+NOT_A_ROLE = re.compile(
+    r"\binterested in\b|\b(?:expression of|register your) interest\b"
+    r"|\btalent (?:pool|community|network)\b",
+    re.IGNORECASE,
+)
 HIGH_SCHOOL = re.compile(r"\bhigh[- ]school\b", re.IGNORECASE)
 REMOTE = re.compile(r"\bremote\b|\banywhere\b", re.IGNORECASE)
 NEW_DAYS = 7
@@ -65,6 +74,21 @@ def lever_postings(board):
         offset += len(page)
 
 
+def smartrecruiters_postings(board):
+    offset = 0
+    while True:
+        url = f"https://api.smartrecruiters.com/v1/companies/{board}/postings"
+        result = get_json(f"{url}?destination=PUBLIC&limit=100&offset={offset}")
+        page = result["content"]
+        total = result["totalFound"]
+        if not isinstance(page, list) or not isinstance(total, int) or (not page and offset < total):
+            raise ValueError("Invalid SmartRecruiters postings page")
+        yield from page
+        offset += len(page)
+        if offset >= total:
+            return
+
+
 def fetch(source, previous, today):
     board = quote(source["board"], safe="")
     provider = source["provider"]
@@ -74,6 +98,8 @@ def fetch(source, previous, today):
         postings = get_json(f"https://api.ashbyhq.com/posting-api/job-board/{board}")["jobs"]
     elif provider == "lever":
         postings = list(lever_postings(board))
+    elif provider == "smartrecruiters":
+        postings = list(smartrecruiters_postings(board))
     else:
         raise ValueError(f"Unknown provider {provider!r}")
     if not isinstance(postings, list):
@@ -82,6 +108,7 @@ def fetch(source, previous, today):
     existing = {job["id"]: job["first_seen"] for job in previous.get("jobs", [])}
     jobs = {}
     for posting in postings:
+        employment = ""
         if provider == "greenhouse":
             title, url = posting["title"], posting["absolute_url"]
             location = (posting.get("location") or {}).get("name")
@@ -91,19 +118,35 @@ def fetch(source, previous, today):
                 continue
             title, url, location = posting["title"], posting["jobUrl"], posting.get("location")
             remote = posting.get("isRemote") is True or str(posting.get("workplaceType")).lower() == "remote"
-        else:
+            employment = posting.get("employmentType") or ""
+        elif provider == "lever":
             title, url = posting["text"], posting["hostedUrl"]
-            location = (posting.get("categories") or {}).get("location")
+            categories = posting.get("categories") or {}
+            location = categories.get("location")
+            employment = categories.get("commitment") or ""
             remote = str(posting.get("workplaceType")).lower() == "remote"
+        else:
+            title = posting["name"]
+            posting_id = quote(str(posting["id"]), safe="")
+            url = f"https://jobs.smartrecruiters.com/{board}/{posting_id}"
+            place = posting.get("location") or {}
+            location = place.get("fullLocation") or ", ".join(
+                place[key] for key in ("city", "region", "country") if place.get(key)
+            )
+            remote = place.get("remote") is True
+            employment = (posting.get("typeOfEmployment") or {}).get("label") or ""
 
-        if not INTERNSHIP.search(title) or NOT_A_ROLE.search(title):
+        title = " ".join(unescape(title).split())
+        if NOT_A_ROLE.search(title) or not (
+            INTERNSHIP.search(title) or INTERNSHIP_TYPE.fullmatch(employment.strip())
+        ):
             continue
         url = official_link(url)
         identifier = str(posting.get("id") or url)
         jobs[identifier] = {
             "id": identifier,
             "organization": source["organization"],
-            "title": " ".join(unescape(title).split()),
+            "title": title,
             "field": source["field"],
             "location": " ".join((location or "See posting").split()),
             "remote": remote or bool(REMOTE.search(f"{title} {location or ''}")),

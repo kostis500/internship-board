@@ -678,6 +678,41 @@
     "jobs": [],
     "since": "2026-12-17"
   },
+  "greenhouse/aon3d": {
+    "jobs": [
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "4504702009",
+        "location": "Montréal, Quebec, Canada",
+        "organization": "AON3D",
+        "remote": false,
+        "title": "Software Developer Intern",
+        "url": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "4504768009",
+        "location": "Montréal, Quebec, Canada",
+        "organization": "AON3D",
+        "remote": false,
+        "title": "Electrical Engineering Intern",
+        "url": "https://job-boards.greenhouse.io/aon3d/jobs/4504768009"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "4504779009",
+        "location": "Montréal, Quebec, Canada",
+        "organization": "AON3D",
+        "remote": false,
+        "title": "Mechanical Designer Intern",
+        "url": "https://job-boards.greenhouse.io/aon3d/jobs/4504779009"
+      }
+    ],
+    "since": "2026-12-17"
+  },
   "greenhouse/asana": {
     "jobs": [
       {
@@ -1058,6 +1093,51 @@
     ],
     "since": "2026-12-17"
   },
+  "greenhouse/bees": {
+    "jobs": [
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-17",
+        "id": "8961903002",
+        "location": "São Paulo, São Paulo, Brazil",
+        "organization": "BEES",
+        "remote": false,
+        "title": "Technical Account Intern",
+        "url": "https://job-boards.greenhouse.io/bees/jobs/8961903002"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-17",
+        "id": "8963693002",
+        "location": "São Paulo, São Paulo, Brazil",
+        "organization": "BEES",
+        "remote": false,
+        "title": "Logistics Intern",
+        "url": "https://job-boards.greenhouse.io/bees/jobs/8963693002"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-17",
+        "id": "8963698002",
+        "location": "São Paulo, São Paulo, Brazil",
+        "organization": "BEES",
+        "remote": false,
+        "title": "Marketplace Intern",
+        "url": "https://job-boards.greenhouse.io/bees/jobs/8963698002"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-17",
+        "id": "8963701002",
+        "location": "São Paulo, São Paulo, Brazil",
+        "organization": "BEES",
+        "remote": false,
+        "title": "Product & Transformation Intern",
+        "url": "https://job-boards.greenhouse.io/bees/jobs/8963701002"
+      }
+    ],
+    "since": "2026-12-17"
+  },
   "greenhouse/brex": {
     "jobs": [
       {
@@ -1104,6 +1184,61 @@
         "remote": false,
         "title": "AMEA Implementations Intern",
         "url": "https://job-boards.greenhouse.io/carta/jobs/8213839003"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "greenhouse/cellsignalingtechnology79": {
+    "jobs": [
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "4730880006",
+        "location": "Danvers, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Lab Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "4731457006",
+        "location": "Danvers, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Commercial Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731457006"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "4731459006",
+        "location": "Danvers, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Data & Information Technology Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731459006"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "4731461006",
+        "location": "Danvers, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Business Development Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731461006"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "4731463006",
+        "location": "Danvers, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Environmental & Social Responsibility / Sustainability Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006"
       }
     ],
     "since": "2026-12-17"
@@ -1453,6 +1588,51 @@
     ],
     "since": "2026-12-17"
   },
+  "greenhouse/crystaldynamics": {
+    "jobs": [
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4746848005",
+        "location": "Remote/Flexible - United States",
+        "organization": "Crystal Dynamics",
+        "remote": true,
+        "title": "Gameplay Engineer Intern [Spring 2027]",
+        "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4746848005"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4746883005",
+        "location": "Remote/Flexible - United States",
+        "organization": "Crystal Dynamics",
+        "remote": true,
+        "title": "Cinematic Presentation Animation Intern [Spring 2027]",
+        "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4746883005"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4747682005",
+        "location": "Remote/Flexible - United States",
+        "organization": "Crystal Dynamics",
+        "remote": true,
+        "title": "Game Design Intern [Spring 2027]",
+        "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4747682005"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4757465005",
+        "location": "Remote/Flexible - United States",
+        "organization": "Crystal Dynamics",
+        "remote": true,
+        "title": "Cinematic Presentation Design Intern [Spring 2027]",
+        "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4757465005"
+      }
+    ],
+    "since": "2026-12-17"
+  },
   "greenhouse/databricks": {
     "jobs": [
       {
@@ -1749,6 +1929,31 @@
         "remote": false,
         "title": "Technical Animator, Thrive Intern",
         "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "greenhouse/energysolutionsinternships": {
+    "jobs": [
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "5229243007",
+        "location": "Remote - US",
+        "organization": "Energy Solutions",
+        "remote": true,
+        "title": "Solar Intern - Remote, US",
+        "url": "https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "5229251007",
+        "location": "Remote - US",
+        "organization": "Energy Solutions",
+        "remote": true,
+        "title": "Clean Transportation Intern - Remote, US",
+        "url": "https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007"
       }
     ],
     "since": "2026-12-17"
@@ -2198,6 +2403,21 @@
     ],
     "since": "2026-12-17"
   },
+  "greenhouse/generalproximity": {
+    "jobs": [
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "6290542004",
+        "location": "San Francisco, CA",
+        "organization": "General Proximity",
+        "remote": false,
+        "title": "Research Associate Intern, Assay Development & Cell Biology",
+        "url": "https://job-boards.greenhouse.io/generalproximity/jobs/6290542004"
+      }
+    ],
+    "since": "2026-12-17"
+  },
   "greenhouse/ginkgobioworks": {
     "jobs": [
       {
@@ -2239,6 +2459,71 @@
         "remote": false,
         "title": "Automation Scientist Graduate Intern, RAC Operations",
         "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "greenhouse/hasbro": {
+    "jobs": [
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4424981009",
+        "location": "Boston, Massachusetts, United States; Renton, Washington, United States",
+        "organization": "Hasbro",
+        "remote": false,
+        "title": "2027 Summer Marketing Internships",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4424981009"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4439483009",
+        "location": "Renton, Washington, United States",
+        "organization": "Hasbro",
+        "remote": false,
+        "title": "2027 Summer IT & Software Internships",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4439483009"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4470038009",
+        "location": "Boston, Massachusetts, United States; Renton, Washington, United States",
+        "organization": "Hasbro",
+        "remote": false,
+        "title": "2027 Summer Finance Internships",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4470038009"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4476505009",
+        "location": "London, England, United Kingdom",
+        "organization": "Hasbro",
+        "remote": false,
+        "title": "2027 Summer Internships - Finance - [LONDON, UK]",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4476505009"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4476558009",
+        "location": "London, England, United Kingdom",
+        "organization": "Hasbro",
+        "remote": false,
+        "title": "2027 Summer Internships - Marketing - [LONDON, UK]",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4476558009"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
+        "id": "4479105009",
+        "location": "London, England, United Kingdom",
+        "organization": "Hasbro",
+        "remote": false,
+        "title": "2027 Summer Internships - Commercial - [LONDON, UK]",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4479105009"
       }
     ],
     "since": "2026-12-17"
@@ -3042,6 +3327,31 @@
     ],
     "since": "2026-12-17"
   },
+  "greenhouse/mavensecuritiesholdingltd": {
+    "jobs": [
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "7806970",
+        "location": "London",
+        "organization": "Maven Securities",
+        "remote": false,
+        "title": "London Trader Summer Internship 2027",
+        "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7806970"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8048591",
+        "location": "Amsterdam",
+        "organization": "Maven Securities",
+        "remote": false,
+        "title": "Amsterdam Trader Summer Internship 2027",
+        "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048591"
+      }
+    ],
+    "since": "2026-12-17"
+  },
   "greenhouse/mongodb": {
     "jobs": [
       {
@@ -3328,6 +3638,71 @@
         "remote": false,
         "title": "Technical Product Manager Intern",
         "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484122"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "greenhouse/peakenergy": {
+    "jobs": [
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4949210007",
+        "location": "Burlingame, California",
+        "organization": "Peak Energy",
+        "remote": false,
+        "title": "Mechanical Design Intern (Winter 2026 - 2027)",
+        "url": "https://job-boards.greenhouse.io/peakenergy/jobs/4949210007"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "5185852007",
+        "location": "Burlingame, California",
+        "organization": "Peak Energy",
+        "remote": false,
+        "title": "Systems Integration and Test Engineer Intern (Winter/Spring - Jan 2027 Start)",
+        "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5185852007"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "5265015007",
+        "location": "Burlingame, CA",
+        "organization": "Peak Energy",
+        "remote": false,
+        "title": "Supplier Industrialization Engineer Intern (Spring 2027)",
+        "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5265015007"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "5272533007",
+        "location": "Burlingame, California",
+        "organization": "Peak Energy",
+        "remote": false,
+        "title": "Electrical Design Engineer Intern (Spring 2027)",
+        "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5272533007"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "5272567007",
+        "location": "Burlingame, California",
+        "organization": "Peak Energy",
+        "remote": false,
+        "title": "Systems Integration and Test Engineer Intern (Summer 2027)",
+        "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5272567007"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "5317339007",
+        "location": "Burlingame, California",
+        "organization": "Peak Energy",
+        "remote": false,
+        "title": "Mechanical Design Intern (Summer 2027)",
+        "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5317339007"
       }
     ],
     "since": "2026-12-17"
@@ -3773,6 +4148,31 @@
         "remote": false,
         "title": "Macro Data Analyst Internship",
         "url": "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "greenhouse/precisionaq": {
+    "jobs": [
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "6205781004",
+        "location": "New York, NY, USA",
+        "organization": "Precision AQ",
+        "remote": false,
+        "title": "Summer 2027 Internship, Market Access Consulting",
+        "url": "https://job-boards.greenhouse.io/precisionaq/jobs/6205781004"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "6236446004",
+        "location": "Remote, United States",
+        "organization": "Precision AQ",
+        "remote": true,
+        "title": "Medical Writing Intern, Medical Communications",
+        "url": "https://job-boards.greenhouse.io/precisionaq/jobs/6236446004"
       }
     ],
     "since": "2026-12-17"
@@ -4621,6 +5021,141 @@
     ],
     "since": "2026-12-17"
   },
+  "greenhouse/schonfeld": {
+    "jobs": [
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8171696",
+        "location": "New York, New York, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Cybersecurity Operations Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8171699",
+        "location": "New York, New York, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Platform Engineering Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171699"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8171703",
+        "location": "New York, New York, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Business Analytics Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171703"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8171705",
+        "location": "New York, New York, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Compensation Accounting Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171705"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8172070",
+        "location": "Miami, Florida, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Core Operations Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8172070"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8238451",
+        "location": "Hong Kong, Hong Kong",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Quantitative C++ Developer Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8238451"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8244307",
+        "location": "Hong Kong, Hong Kong",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Systematic COO Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8244307"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8346891",
+        "location": "Hong Kong, Hong Kong",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Software Engineering Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8346893",
+        "location": "Singapore, Central, Singapore",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Core Operations Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346893"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8346895",
+        "location": "Hong Kong, Hong Kong",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Equity Middle Office Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346895"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8356741",
+        "location": "Singapore, Central, Singapore",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Enterprise Data Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356741"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8356747",
+        "location": "Singapore, Central, Singapore",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Software Engineering Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8485266",
+        "location": "São Paulo, Brazil",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 LATAM Investment Analyst Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8485266"
+      }
+    ],
+    "since": "2026-12-17"
+  },
   "greenhouse/sezzle": {
     "jobs": [
       {
@@ -5216,6 +5751,101 @@
     ],
     "since": "2026-12-17"
   },
+  "greenhouse/studentinternships": {
+    "jobs": [
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4453371009",
+        "location": "Holyoke, Massachusetts, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Internship - Dynamic Dashboard Development & Energy Market Analyst",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4453371009"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4454673009",
+        "location": "Holyoke, Massachusetts, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Internship - Market Data Analyst",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4454673009"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4455577009",
+        "location": "Holyoke, Massachusetts, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Internship - Probabilistic Operation Planning Studies",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455577009"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4455588009",
+        "location": "Windsor, Connecticut, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Internship - Power System Modeling Engineer",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455588009"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4455620009",
+        "location": "Holyoke, Massachusetts, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Internship - Market Analysis Engineer",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455620009"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4455635009",
+        "location": "Windsor, Connecticut, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Internship - Interconnection Services & Resource Qualifications Intern",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455635009"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4455639009",
+        "location": "Holyoke, Massachusetts, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Internship - How Agent Harness and Loop Engineering Helps Grid Planning",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455639009"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4456494009",
+        "location": "Holyoke, Massachusetts, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Internship - AI Assisted Modeling of Energy Storage",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4456494009"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "4456528009",
+        "location": "Holyoke, Massachusetts, United States",
+        "organization": "ISO New England",
+        "remote": false,
+        "title": "Student Intern - Market Analysis Tool",
+        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4456528009"
+      }
+    ],
+    "since": "2026-12-17"
+  },
   "greenhouse/twitch": {
     "jobs": [
       {
@@ -5237,6 +5867,91 @@
         "remote": false,
         "title": "Undergrad Software Engineering Intern (Grad Year: Spring 2028)",
         "url": "https://job-boards.greenhouse.io/twitch/jobs/8886748002"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "greenhouse/veritiongroupllcinternships": {
+    "jobs": [
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "5260165007",
+        "location": "Chicago, Illinois, United States, Greenwich, Connecticut, United States, Houston, Texas, United States, Miami, Florida, United States, New York, NY, USA, Norwalk, CT, Boston, MA",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Investment Internship (US)",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260165007"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "5260449007",
+        "location": "Chicago, Illinois, United States, Greenwich, Connecticut, United States, Houston, Texas, United States, Miami, Florida, United States, New York, NY, USA, Norwalk, CT",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Technology Internship (US)",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260449007"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "5260466007",
+        "location": "Chicago, Illinois, United States, Greenwich, Connecticut, United States, Houston, Texas, United States, Miami, Florida, United States, New York, NY, USA, Norwalk, CT",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Platform Internship, Non-Investment (US)",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260466007"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "5260594007",
+        "location": "London",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Platform Internship, Non-Investment (London)",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260594007"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "5260610007",
+        "location": "London",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Investment Internship (London)",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260610007"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "5260623007",
+        "location": "London",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Technology Internship (London)",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260623007"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "5264435007",
+        "location": "Hong Kong, Singapore",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Investment Internship (APAC)",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5264435007"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "5275320007",
+        "location": "New York, NY; Miami, FL; Greenwich, CT; Norwalk, CT; San Francisco, CA",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Internship - AI Associate: Equity Long/Short",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5275320007"
       }
     ],
     "since": "2026-12-17"
@@ -5877,6 +6592,31 @@
         "remote": false,
         "title": "Internship Program Manager",
         "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8268234"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "lever/cfsenergy": {
+    "jobs": [
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "32987ab7-59ed-4364-a012-91cbece8877a",
+        "location": "Devens, MA",
+        "organization": "Commonwealth Fusion Systems",
+        "remote": false,
+        "title": "Intern - Plasma Physics - Summer 2027",
+        "url": "https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "7d1080e7-395c-41ea-b166-641094725747",
+        "location": "Devens, MA",
+        "organization": "Commonwealth Fusion Systems",
+        "remote": false,
+        "title": "Intern - Electrical Engineer - Spring 2027",
+        "url": "https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747"
       }
     ],
     "since": "2026-12-17"
@@ -6777,6 +7517,81 @@
         "remote": false,
         "title": "Process Improvement Intern [Summer 2027]",
         "url": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "smartrecruiters/BoschGroup": {
+    "jobs": [
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "744000162282030",
+        "location": "Tranås, Sweden",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Internship in Software Engineering",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162282030"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "744000166154499",
+        "location": "Taguig, Metro Manila, Philippines",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Internship for Batch 2027 (Open for Voluntary Internships)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166154499"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "744000166911832",
+        "location": "Brussels, Belgium",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Internship Opportunities at Bosch Belgium | Brussels",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166911832"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "744000167207569",
+        "location": "Lisbon, Portugal",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167207569"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "smartrecruiters/Eurofins": {
+    "jobs": [
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "744000163707863",
+        "location": "Brazil",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Estágio Laboratório",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000163707863"
+      }
+    ],
+    "since": "2026-12-17"
+  },
+  "smartrecruiters/Statkraft1": {
+    "jobs": [
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "744000166292964",
+        "location": "Düsseldorf, Germany",
+        "organization": "Statkraft",
+        "remote": false,
+        "title": "Internship as Quantitative Analyst (m/f/d) in Intraday Trading",
+        "url": "https://jobs.smartrecruiters.com/Statkraft1/744000166292964"
       }
     ],
     "since": "2026-12-17"
