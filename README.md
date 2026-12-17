@@ -31,9 +31,52 @@ These programs publish age requirements that include students under 18. Check th
 
 Newest discoveries appear first. See the employer posting for eligibility and closing dates.
 
-The first employer feed refresh is pending.
+9 of 11 enrolled feeds available on the latest refresh.
 
-No current listings in this section.
+| Organization | Internship | Field | Location | First seen | Status |
+| --- | --- | --- | --- | --- | --- |
+| Datadog | [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | Technology | Paris, France | 2026-12-17 | Listed |
+| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) | Technology | New York, New York, USA; Pittsburgh, Pennsylvania, USA | 2026-12-17 | Listed |
+| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | Technology | New York, New York, USA | 2026-12-17 | Listed |
+| Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | Technology | Madrid, Spain | 2026-12-17 | Listed |
+| Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) | Technology | Paris, France | 2026-12-17 | Listed |
+| Figma | [PhD Intern, AI Applied Scientist (2027)](https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004) | Design &amp; technology | San Francisco, CA • New York, NY | 2026-12-17 | Listed |
+| Figma | [PhD Intern, Data Science (2027)](https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004) | Design &amp; technology | San Francisco, CA • New York, NY | 2026-12-17 | Listed |
+| Figma | [PhD Intern, Security Engineer (2027)](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | Design &amp; technology | San Francisco, CA • New York, NY | 2026-12-17 | Listed |
+| Figma | [PhD Intern, Software Engineer - Interaction Design (2027)](https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004) | Design &amp; technology | San Francisco, CA • New York, NY | 2026-12-17 | Listed |
+| Figma | [Product Design Intern (2027)](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) | Design &amp; technology | San Francisco, CA • New York, NY | 2026-12-17 | Listed |
+| Figma | [Software Engineer Intern (London, United Kingdom) (Summer 2027)](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) | Design &amp; technology | London, England | 2026-12-17 | Listed |
+| Figma | [Software Engineer Intern (Summer 2027)](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) | Design &amp; technology | San Francisco, CA • New York, NY | 2026-12-17 | Listed |
+| Ginkgo Bioworks | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Biotechnology | Boston, Massachusetts | 2026-12-17 | Listed |
+| Ginkgo Bioworks | [Automation Scientist Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5022683007) | Biotechnology | Boston, Massachusetts | 2026-12-17 | Listed |
+| Ginkgo Bioworks | [Software Graduate Intern, Autonomous Lab](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033171007) | Biotechnology | Emeryville, California | 2026-12-17 | Listed |
+| Ginkgo Bioworks | [Software Intern, Autonomous Lab](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033167007) | Biotechnology | Emeryville, California | 2026-12-17 | Listed |
+| Notion | [Product Design Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | Technology | New York, New York | 2026-12-17 | Listed |
+| Notion | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) | Technology | San Francisco, California | 2026-12-17 | Listed |
+| Notion | [Software Engineering Intern, Frontend (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | Technology | New York, New York | 2026-12-17 | Listed |
+| Notion | [Software Engineering Intern, iOS (Summer 2027)](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) | Technology | New York, New York | 2026-12-17 | Listed |
+| Oklo | [General Internship Application 2027](https://job-boards.greenhouse.io/oklo/jobs/6204291004) | Energy | Santa Clara, CA or Any Office Location | 2026-12-17 | Listed |
+| Roblox | [&#91;2027&#93; Applied Scientist - PhD Intern](https://careers.roblox.com/jobs/8242621?gh_jid=8242621) | Games &amp; technology | San Mateo, CA, United States | 2026-12-17 | Listed |
+| Roblox | [&#91;2027&#93; Data Scientist - PhD Intern](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) | Games &amp; technology | San Mateo, CA, United States | 2026-12-17 | Listed |
+| Roblox | [&#91;Summer 2027 Canada&#93; Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Games &amp; technology | Vancouver, British Columbia, Canada | 2026-12-17 | Listed |
+| Stripe | [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287) | Finance &amp; technology | Toronto | 2026-12-17 | Listed |
+| Stripe | [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291) | Finance &amp; technology | New York, Seattle, South San Francisco HQ | 2026-12-17 | Listed |
+| Stripe | [Financial Data Analyst Intern, Technical Operations](https://stripe.com/jobs/search?gh_jid=8186442) | Finance &amp; technology | Singapore | 2026-12-17 | Listed |
+| Stripe | [High School Internship, Software Engineering (Summer 2027)](https://stripe.com/jobs/search?gh_jid=8241260) | Finance &amp; technology | Seattle, San Francisco | 2026-12-17 | Listed |
+| Stripe | [Master&#x27;s Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074) | Finance &amp; technology | San Francisco, New York City, Seattle | 2026-12-17 | Listed |
+| Stripe | [Master&#x27;s Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122) | Finance &amp; technology | Toronto | 2026-12-17 | Listed |
+| Stripe | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283) | Finance &amp; technology | New York, Seattle, South San Francisco HQ | 2026-12-17 | Listed |
+| Stripe | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285) | Finance &amp; technology | Toronto | 2026-12-17 | Listed |
+| Stripe | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662) | Finance &amp; technology | San Francisco, New York City, Seattle | 2026-12-17 | Listed |
+| Stripe | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664) | Finance &amp; technology | Toronto | 2026-12-17 | Listed |
+| Stripe | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681) | Finance &amp; technology | San Francisco, Seattle, New York City | 2026-12-17 | Listed |
+| Stripe | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683) | Finance &amp; technology | Toronto | 2026-12-17 | Listed |
+| Stripe | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130867) | Finance &amp; technology | London | 2026-12-17 | Listed |
+| Stripe | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130883) | Finance &amp; technology | Singapore | 2026-12-17 | Listed |
+| Stripe | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130807) | Finance &amp; technology | Bucharest | 2026-12-17 | Listed |
+| Stripe | [Software Engineer, Intern (Summer or Winter)](https://stripe.com/jobs/search?gh_jid=8097801) | Finance &amp; technology | Dublin | 2026-12-17 | Listed |
+| Stripe | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745) | Finance &amp; technology | San Francisco, Seattle, New York City | 2026-12-17 | Listed |
+| Stripe | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805) | Finance &amp; technology | Toronto | 2026-12-17 | Listed |
 
 <!-- internships:end -->
 

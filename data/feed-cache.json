@@ -1,1 +1,422 @@
-{}
+{
+  "ashby/anthropic": {
+    "jobs": [],
+    "unavailable": true
+  },
+  "ashby/notion": {
+    "jobs": [
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "27090d0f-07d3-419b-adaa-837b5e22f947",
+        "location": "New York, New York",
+        "organization": "Notion",
+        "title": "Software Engineering Intern, iOS (Summer 2027)",
+        "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947"
+      },
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
+        "location": "San Francisco, California",
+        "organization": "Notion",
+        "title": "Software Engineer Intern (Summer 2027)",
+        "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c"
+      },
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "43ffba97-b64a-4c6a-ac13-c803253c9413",
+        "location": "New York, New York",
+        "organization": "Notion",
+        "title": "Software Engineering Intern, Frontend (Summer 2027)",
+        "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413"
+      },
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
+        "location": "New York, New York",
+        "organization": "Notion",
+        "title": "Product Design Intern (Summer 2027)",
+        "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9"
+      }
+    ]
+  },
+  "greenhouse/datadog": {
+    "jobs": [
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "8114161",
+        "location": "Madrid, Spain",
+        "organization": "Datadog",
+        "title": "Software Engineering Intern",
+        "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"
+      },
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "8114186",
+        "location": "Paris, France",
+        "organization": "Datadog",
+        "title": "Software Engineering Intern",
+        "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
+      },
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "8181440",
+        "location": "Paris, France",
+        "organization": "Datadog",
+        "title": "Applied Science Intern",
+        "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440"
+      },
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "8203657",
+        "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+        "organization": "Datadog",
+        "title": "Research Science Intern (PhD)",
+        "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
+      },
+      {
+        "field": "Technology",
+        "first_seen": "2026-12-17",
+        "id": "8288916",
+        "location": "New York, New York, USA",
+        "organization": "Datadog",
+        "title": "Research Science Intern (PhD)",
+        "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+      }
+    ]
+  },
+  "greenhouse/figma": {
+    "jobs": [
+      {
+        "field": "Design & technology",
+        "first_seen": "2026-12-17",
+        "id": "6143238004",
+        "location": "San Francisco, CA • New York, NY",
+        "organization": "Figma",
+        "title": "Software Engineer Intern (Summer 2027)",
+        "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004"
+      },
+      {
+        "field": "Design & technology",
+        "first_seen": "2026-12-17",
+        "id": "6152695004",
+        "location": "London, England",
+        "organization": "Figma",
+        "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027) ",
+        "url": "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004"
+      },
+      {
+        "field": "Design & technology",
+        "first_seen": "2026-12-17",
+        "id": "6180005004",
+        "location": "San Francisco, CA • New York, NY",
+        "organization": "Figma",
+        "title": "Product Design Intern (2027)",
+        "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004"
+      },
+      {
+        "field": "Design & technology",
+        "first_seen": "2026-12-17",
+        "id": "6200626004",
+        "location": "San Francisco, CA • New York, NY",
+        "organization": "Figma",
+        "title": "PhD Intern, Data Science (2027)",
+        "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004"
+      },
+      {
+        "field": "Design & technology",
+        "first_seen": "2026-12-17",
+        "id": "6207801004",
+        "location": "San Francisco, CA • New York, NY",
+        "organization": "Figma",
+        "title": "PhD Intern, AI Applied Scientist (2027)",
+        "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004"
+      },
+      {
+        "field": "Design & technology",
+        "first_seen": "2026-12-17",
+        "id": "6238015004",
+        "location": "San Francisco, CA • New York, NY",
+        "organization": "Figma",
+        "title": "PhD Intern, Security Engineer (2027)",
+        "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004"
+      },
+      {
+        "field": "Design & technology",
+        "first_seen": "2026-12-17",
+        "id": "6241542004",
+        "location": "San Francisco, CA • New York, NY",
+        "organization": "Figma",
+        "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
+        "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004"
+      }
+    ]
+  },
+  "greenhouse/ginkgobioworks": {
+    "jobs": [
+      {
+        "field": "Biotechnology",
+        "first_seen": "2026-12-17",
+        "id": "5022683007",
+        "location": "Boston, Massachusetts",
+        "organization": "Ginkgo Bioworks",
+        "title": "Automation Scientist Intern, RAC Operations",
+        "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5022683007"
+      },
+      {
+        "field": "Biotechnology",
+        "first_seen": "2026-12-17",
+        "id": "5033167007",
+        "location": "Emeryville, California",
+        "organization": "Ginkgo Bioworks",
+        "title": "Software Intern, Autonomous Lab",
+        "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033167007"
+      },
+      {
+        "field": "Biotechnology",
+        "first_seen": "2026-12-17",
+        "id": "5033171007",
+        "location": "Emeryville, California",
+        "organization": "Ginkgo Bioworks",
+        "title": "Software Graduate Intern, Autonomous Lab",
+        "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033171007"
+      },
+      {
+        "field": "Biotechnology",
+        "first_seen": "2026-12-17",
+        "id": "5249264007",
+        "location": "Boston, Massachusetts",
+        "organization": "Ginkgo Bioworks",
+        "title": "Automation Scientist Graduate Intern, RAC Operations",
+        "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007"
+      }
+    ]
+  },
+  "greenhouse/janestreet": {
+    "jobs": []
+  },
+  "greenhouse/oklo": {
+    "jobs": [
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-17",
+        "id": "6204291004",
+        "location": "Santa Clara, CA or Any Office Location",
+        "organization": "Oklo",
+        "title": "General Internship Application 2027",
+        "url": "https://job-boards.greenhouse.io/oklo/jobs/6204291004"
+      }
+    ]
+  },
+  "greenhouse/relativity": {
+    "jobs": []
+  },
+  "greenhouse/roblox": {
+    "jobs": [
+      {
+        "field": "Games & technology",
+        "first_seen": "2026-12-17",
+        "id": "8242619",
+        "location": "San Mateo, CA, United States",
+        "organization": "Roblox",
+        "title": "[2027] Data Scientist - PhD Intern",
+        "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619"
+      },
+      {
+        "field": "Games & technology",
+        "first_seen": "2026-12-17",
+        "id": "8242621",
+        "location": "San Mateo, CA, United States",
+        "organization": "Roblox",
+        "title": "[2027] Applied Scientist - PhD Intern",
+        "url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621"
+      },
+      {
+        "field": "Games & technology",
+        "first_seen": "2026-12-17",
+        "id": "8386080",
+        "location": "Vancouver, British Columbia, Canada",
+        "organization": "Roblox",
+        "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+        "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080"
+      }
+    ]
+  },
+  "greenhouse/stripe": {
+    "jobs": [
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8097801",
+        "location": "Dublin",
+        "organization": "Stripe",
+        "title": "Software Engineer, Intern (Summer or Winter)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8097801"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8128745",
+        "location": "San Francisco, Seattle, New York City",
+        "organization": "Stripe",
+        "title": "Software Engineer, Intern (Summer)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8130805",
+        "location": "Toronto",
+        "organization": "Stripe",
+        "title": "Software Engineer, Intern (Summer)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8130805"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8130807",
+        "location": "Bucharest",
+        "organization": "Stripe",
+        "title": "Software Engineer, Intern ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8130807"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8130867",
+        "location": "London",
+        "organization": "Stripe",
+        "title": "Software Engineer, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8130883",
+        "location": "Singapore",
+        "organization": "Stripe",
+        "title": "Software Engineer, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8130883"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8186442",
+        "location": "Singapore",
+        "organization": "Stripe",
+        "title": "Financial Data Analyst Intern, Technical Operations",
+        "url": "https://stripe.com/jobs/search?gh_jid=8186442"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8194283",
+        "location": "New York, Seattle, South San Francisco HQ",
+        "organization": "Stripe",
+        "title": "PhD Data Scientist, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8194283"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8194285",
+        "location": "Toronto",
+        "organization": "Stripe",
+        "title": "PhD Data Scientist, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8194285"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8194287",
+        "location": "Toronto",
+        "organization": "Stripe",
+        "title": "Data Analyst, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8194287"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8194291",
+        "location": "New York, Seattle, South San Francisco HQ",
+        "organization": "Stripe",
+        "title": "Data Analyst, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8194291"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8241260",
+        "location": "Seattle, San Francisco",
+        "organization": "Stripe",
+        "title": "High School Internship, Software Engineering (Summer 2027)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8241260"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8328662",
+        "location": "San Francisco, New York City, Seattle",
+        "organization": "Stripe",
+        "title": "PhD Machine Learning Engineer, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8328664",
+        "location": "Toronto",
+        "organization": "Stripe",
+        "title": "PhD Machine Learning Engineer, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8328664"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8332681",
+        "location": "San Francisco, Seattle, New York City",
+        "organization": "Stripe",
+        "title": "Product Design Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8332681"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8332683",
+        "location": "Toronto",
+        "organization": "Stripe",
+        "title": "Product Design Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8332683"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8333074",
+        "location": "San Francisco, New York City, Seattle",
+        "organization": "Stripe",
+        "title": "Master's Machine Learning Engineer, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+      },
+      {
+        "field": "Finance & technology",
+        "first_seen": "2026-12-17",
+        "id": "8333122",
+        "location": "Toronto",
+        "organization": "Stripe",
+        "title": "Master's Machine Learning Engineer, Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+      }
+    ]
+  },
+  "lever/zoox": {
+    "jobs": [],
+    "unavailable": true
+  }
+}
