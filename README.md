@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1499 open internships** from 77 organizations · 43 remote · updated Dec 17, 2026 · 1 employer board could not be reached
+**1501 open internships** from 77 organizations · 43 remote · updated Dec 17, 2026
 
-[Remote](#remote) (43) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (143) · [Space, hardware & robotics](#space-hardware--robotics) (871) · [Transportation](#transportation) (121) · [Health & biotech](#health--biotech) (148) · [Energy](#energy) (31) · [Games & media](#games--media) (33)
+[Remote](#remote) (43) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (143) · [Space, hardware & robotics](#space-hardware--robotics) (873) · [Transportation](#transportation) (121) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (31) · [Games & media](#games--media) (33)
 
 ## Remote
 
@@ -88,7 +88,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Celonis | [Graduated Internship Global Customer Transformation (12 months)](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003) | Madrid, Spain |
 | Cloudflare | [People Team Intern, EMEA Employment Compliance &amp; Manager Enablement (Spring 2027)](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) | In-Office |
 
-<details><summary>141 more</summary>
+<details><summary>142 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -164,6 +164,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Match Group | [iOS Engineer Intern](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef) | Los Angeles, California |
 | MongoDB | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940) | New York City |
 | MongoDB | [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8462946) | San Francisco |
+| MongoDB | [2027 - Legal Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8313416) | Dublin |
 | MongoDB | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Dublin |
 | MongoDB | [2027 - Tax Intern, New York City](https://www.mongodb.com/careers/job/?gh_jid=8462947) | New York City |
 | Notion | [Product Design Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | New York, New York · Remote |
@@ -401,7 +402,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Formlabs | [Business Systems Engineer Intern (Summer 2027)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | Somerville, MA |
 | Planet | [Intern, Communications](https://job-boards.greenhouse.io/planetlabs/jobs/8458370) | San Francisco, CA |
 
-<details><summary>866 more</summary>
+<details><summary>868 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -459,6 +460,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Administrative &amp; Front Desk Intern, Facility Management](https://jobs.smartrecruiters.com/BoschGroup/744000167118779) | Klong Toei, Bangkok, Thailand |
 | Bosch | [Administrativní podpora servisního oddělení - STUDENT](https://jobs.smartrecruiters.com/BoschGroup/744000159655699) | Praha-Štěrboholy, Hlavní město Praha, Czechia |
 | Bosch | [Agentic AI R&amp;D Intern](https://jobs.smartrecruiters.com/BoschGroup/744000157483412) | Sunnyvale, CA, United States |
+| Bosch | [Analízis Gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000167707669) | Budapest, , Hungary |
 | Bosch | [Apprenti(e) chef(fe) de projet H/F/N](https://jobs.smartrecruiters.com/BoschGroup/744000146731277) | Saint-Ouen-sur-Seine, IDF, France |
 | Bosch | [Artificial Intelligence / Machine Learning: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000154759734) | Sunnyvale, CA, United States |
 | Bosch | [BBM UK Marketing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000155920144) | Denham, England, United Kingdom |
@@ -969,7 +971,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum in Transfer Pricing und Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000162056235) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum in der Arbeits- und Fertigungsplanung im digitalen Umfeld](https://jobs.smartrecruiters.com/BoschGroup/744000155447237) | Lohr am Main, BY, Germany |
 | Bosch | [Praktikum in der Bremsregelsystemapplikation](https://jobs.smartrecruiters.com/BoschGroup/744000161731569) | Abstatt, BW, Germany |
-| Bosch | [Praktikum in der Digitalisierung und Fertigungsplanung - Intralogistik](https://jobs.smartrecruiters.com/BoschGroup/744000166204549) | Immenstadt im Allgäu, BY, Germany |
+| Bosch | [Praktikum in der Digitalisierung und Fertigungsplanung - Intralogistik](https://jobs.smartrecruiters.com/BoschGroup/744000167722669) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum in der Entwicklung - Aufbau einer Wirkungsgraddatenbank](https://jobs.smartrecruiters.com/BoschGroup/744000166218109) | Horb am Neckar, BW, Germany |
 | Bosch | [Praktikum in der Entwicklung mechanischer Fertigungstechnologien](https://jobs.smartrecruiters.com/BoschGroup/744000152135689) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum in der Entwicklung und Erprobung](https://jobs.smartrecruiters.com/BoschGroup/744000167417610) | Stuttgart, BW, Germany |
@@ -1028,6 +1030,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Research Intern: Multimodal Sensor Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000161841434) | Pittsburgh, PA, United States |
 | Bosch | [Robot Learning Research Intern](https://jobs.smartrecruiters.com/BoschGroup/744000162212029) | Pittsburgh, PA, United States |
 | Bosch | [Robotics Research Intern](https://jobs.smartrecruiters.com/BoschGroup/744000154911489) | Sunnyvale, CA, United States |
+| Bosch | [Sales &amp; Project Management Internship](https://jobs.smartrecruiters.com/BoschGroup/744000167716649) | Torino, Piemonte, Italy |
 | Bosch | [Sales Account Management Intern](https://jobs.smartrecruiters.com/BoschGroup/743999836682599) | Denham, England, United Kingdom |
 | Bosch | [Sales Data Analyst Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167364609) | South Jakarta, DKI Jakarta, Indonesia |
 | Bosch | [Sales Engineer (Distribution) Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148250171) | Vernon Hills, IL, United States |
@@ -1417,7 +1420,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | General Proximity | [Research Associate Intern, Assay Development &amp; Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | San Francisco, CA |
 | Ginkgo Bioworks | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts |
 
-<details><summary>143 more</summary>
+<details><summary>142 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1425,7 +1428,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Cell Signaling Technology | [Data &amp; Information Technology Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731459006) | DANVERS, MA |
 | Cell Signaling Technology | [Environmental &amp; Social Responsibility / Sustainability Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006) | Danvers, MA |
 | Cell Signaling Technology | [Lab Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) | DANVERS, MA |
-| Eurofins Scientific | [6-month Internship - Compensation &amp; Benefits](https://jobs.smartrecruiters.com/Eurofins/744000165694379) | Brussels, Brussels, Belgium |
 | Eurofins Scientific | [6-month internship - AI &amp; Software Engineering](https://jobs.smartrecruiters.com/Eurofins/744000165971955) | Nantes, Pays de la Loire, France |
 | Eurofins Scientific | [Abschlussarbeit (Bachelor- oder Master) ab Februar 2027 - analytische Chemie](https://jobs.smartrecruiters.com/Eurofins/744000159111359) | Hamburg, HH, Germany |
 | Eurofins Scientific | [Administrativo con Inglés](https://jobs.smartrecruiters.com/Eurofins/743999860342551) | Elche, VC, Spain |
@@ -1571,7 +1573,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
 | ISO New England | [Student Intern - Market Analysis Tool](https://job-boards.greenhouse.io/studentinternships/jobs/4456528009) | Holyoke, Massachusetts, United States |
 | Oklo | [General Internship Application 2027](https://job-boards.greenhouse.io/oklo/jobs/6204291004) | Santa Clara, CA or Any Office Location |
@@ -1581,16 +1583,16 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Cryogenics Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Molten Salt Blanket Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) (recheck posting) | Somerville, MA |
-| Commonwealth Fusion Systems | [Intern - R&amp;D Test Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) (recheck posting) | Devens, MA &amp; Somerville, MA |
-| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Systems Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Cryogenics Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Molten Salt Blanket Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) | Somerville, MA |
+| Commonwealth Fusion Systems | [Intern - R&amp;D Test Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) | Devens, MA &amp; Somerville, MA |
+| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Systems Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707) | Devens, MA |
 | Energy Solutions | [Solar Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | Remote - US |
 | ISO New England | [Student Internship - AI Assisted Modeling of Energy Storage](https://job-boards.greenhouse.io/studentinternships/jobs/4456494009) | Holyoke, Massachusetts, United States |
 | ISO New England | [Student Internship - Dynamic Dashboard Development &amp; Energy Market Analyst](https://job-boards.greenhouse.io/studentinternships/jobs/4453371009) | Holyoke, Massachusetts, United States |
