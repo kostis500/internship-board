@@ -1,0 +1,96 @@
+[
+  {
+    "organization": "YMCA of San Francisco",
+    "title": "Paid Spring Internships",
+    "field": "Recreation & community",
+    "location": "San Francisco, CA, USA",
+    "season": "Spring 2027",
+    "minimum_age": 16,
+    "details": "High school students; paid",
+    "deadline": "2027-01-03",
+    "url": "https://www.sfusd.edu/announcements/2026-11-28-application-open-paid-spring-internships"
+  },
+  {
+    "organization": "Kaiser Permanente",
+    "title": "KP LAUNCH High School Internship",
+    "field": "Healthcare administration",
+    "location": "Northern California, USA",
+    "season": "Summer 2027",
+    "minimum_age": 16,
+    "maximum_age": 19,
+    "details": "Age by June 1; Northern California service-area residency required; paid",
+    "deadline": "2027-01-08",
+    "url": "https://kplaunch.kaiserpermanente.org/high-school-program/"
+  },
+  {
+    "organization": "Georgia Tech Research Institute",
+    "title": "STEM@GTRI High School Summer Internship",
+    "field": "Science & engineering",
+    "location": "Georgia, USA",
+    "season": "Summer 2027",
+    "minimum_age": 16,
+    "details": "Georgia high school students; see age cutoff dates and pre-application instructions; paid",
+    "deadline": "2027-01-24",
+    "url": "https://gtri.gatech.edu/stem/high-school-summer-internship"
+  },
+  {
+    "organization": "Stanford Compression Forum",
+    "title": "SHTEM High School Internship",
+    "field": "Research & engineering",
+    "location": "Stanford, CA, USA",
+    "season": "Summer 2027",
+    "minimum_age": 14,
+    "details": "Age by June 20; current grades 11–12; application fee and tuition with aid available",
+    "deadline": "2027-02-21",
+    "url": "https://compression.stanford.edu/outreach/shtem-summer-internships-high-schoolers"
+  },
+  {
+    "organization": "Smithsonian National Museum of Natural History",
+    "title": "Summer High School Internship",
+    "field": "Museums & science",
+    "location": "Washington, DC, USA",
+    "season": "Summer 2027",
+    "minimum_age": 14,
+    "maximum_age": 18,
+    "details": "Grades 9–11; DC-area commute required; stipend",
+    "application_note": "Opens mid-January; check official page",
+    "review_by": "2027-02-01",
+    "url": "https://naturalhistory.si.edu/education/youth-programs/high-school-internship-program"
+  },
+  {
+    "organization": "CERN",
+    "title": "Summer Student Programme",
+    "field": "Science & engineering",
+    "location": "Geneva, Switzerland",
+    "season": "Summer 2027",
+    "deadline": "2027-01-21",
+    "url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state"
+  },
+  {
+    "organization": "Whitney Museum of American Art",
+    "title": "Communications Internship",
+    "field": "Communications",
+    "location": "New York, NY, USA",
+    "season": "Summer 2027",
+    "deadline": "2027-02-01",
+    "url": "https://whitneymuseumofamericanart.applytojob.com/apply/2YGkJMSxH5"
+  },
+  {
+    "organization": "National Gallery of Art",
+    "title": "Summer Internship Program",
+    "field": "Arts & museums",
+    "location": "Washington, DC, USA",
+    "season": "Summer 2027",
+    "deadline": "2027-02-12",
+    "url": "https://www.nga.gov/employment-opportunities/summer-internships"
+  },
+  {
+    "organization": "Smithsonian Environmental Research Center",
+    "title": "Summer Research Internships",
+    "field": "Environmental science",
+    "location": "Edgewater, MD / San Francisco, CA, USA",
+    "season": "Summer 2027",
+    "deadline": "2027-02-15",
+    "url": "https://serc.si.edu/internships/opportunities/2027-summer-internships"
+  }
+]
