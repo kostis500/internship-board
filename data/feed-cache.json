@@ -1,8 +1,4 @@
 {
-  "ashby/anthropic": {
-    "jobs": [],
-    "unavailable": true
-  },
   "ashby/notion": {
     "jobs": [
       {
@@ -42,6 +38,9 @@
         "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9"
       }
     ]
+  },
+  "greenhouse/anthropic": {
+    "jobs": []
   },
   "greenhouse/datadog": {
     "jobs": [

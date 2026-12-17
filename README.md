@@ -31,7 +31,7 @@ These programs publish age requirements that include students under 18. Check th
 
 Newest discoveries appear first. See the employer posting for eligibility and closing dates.
 
-9 of 11 enrolled feeds available on the latest refresh.
+10 of 11 enrolled feeds available on the latest refresh.
 
 | Organization | Internship | Field | Location | First seen | Status |
 | --- | --- | --- | --- | --- | --- |
