@@ -415,7 +415,196 @@
     ]
   },
   "lever/zoox": {
-    "jobs": [],
-    "unavailable": true
+    "jobs": [
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "AI Engineering Intern, Operational Safety [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "0accbf9e-9b09-4733-b495-fb6dce13ba62",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "UX Researcher Intern, Rider Experience [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "0f42ac76-3821-4805-8b59-446477d1e1db",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Data Scientist Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Supply Chain AI Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "PhD Data Scientist Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "23867c45-d2df-4f87-86ff-244c864614cd",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Industrial Design Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "2e4e91c3-f127-4c5b-9291-b93b8a340a2f",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Feature Integration Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/2e4e91c3-f127-4c5b-9291-b93b8a340a2f"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "442845d1-33b0-4801-a553-7fd9b806e46f",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Systems & Safety Engineering Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Hardware Engineer Intern, Manufacturing Operations [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "614f35d6-a415-4f44-be38-cb38877df1db",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Safety Reporting Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "6a2a0d85-f466-4177-8236-eac6e2df2e93",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "UX Designer Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "7b20b929-d9a4-4995-a472-16cd4925a877",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "7ff6f68a-52bd-48ab-87d4-029bcc43fa9f",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Process Improvement Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "85c6aec7-8da2-445d-9c4d-812365dbce97",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Data Science Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "88f6cb68-1534-44af-80db-10e43c203520",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "8b32157b-ab44-4078-85ea-1d8d7b747a20",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Software Engineer Intern, Software Systems [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "9fdd6600-099c-45e3-beab-f0ec7dbc296a",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Service Designer Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "f35b2447-360f-4945-8ae8-16870e8d7558",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Information Technology & Applications Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-17",
+        "id": "fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+        "location": "Foster City, CA",
+        "organization": "Zoox",
+        "title": "Process Improvement Intern [Summer 2027]",
+        "url": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852"
+      }
+    ]
   }
 }
