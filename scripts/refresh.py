@@ -188,12 +188,18 @@ def render(programs, cache):
         f"{len(cache) - unavailable_count} of {len(cache)} enrolled feeds available on the latest refresh."
         if cache else "The first employer feed refresh is pending."
     )
-    return "\n".join([
-        "## Verified under-18 internships",
+    under_18 = "\n".join([
+        "# Verified under-18 internships",
+        "",
+        "[General internships](README.md) · **Under 18**",
         "",
         "These programs publish age requirements that include students under 18. Check the linked posting for all eligibility rules.",
         "",
         table(program_columns + ["Eligibility notes"], youth),
+        "[Suggest a listing or a correction](../../issues/new/choose)",
+        "",
+    ])
+    general_board = "\n".join([
         "## General internships",
         "",
         table(program_columns, general),
@@ -205,6 +211,7 @@ def render(programs, cache):
         "",
         table(columns + ["First seen", "Status"], live_rows),
     ])
+    return general_board, under_18
 
 
 def replace_board(template, board):
@@ -224,10 +231,12 @@ def main():
     programs = list(current_programs(read_json(ROOT / "data/programs.json"), today))
     if not args.offline:
         cache = sync_sources(read_json(ROOT / "data/sources.json"), cache, today)
-    page = replace_board(template, render(programs, cache))
+    general_board, under_18 = render(programs, cache)
+    page = replace_board(template, general_board)
     if not args.offline:
         CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     readme.write_text(page, encoding="utf-8")
+    (ROOT / "UNDER-18.md").write_text(under_18, encoding="utf-8")
 
 
 if __name__ == "__main__":
