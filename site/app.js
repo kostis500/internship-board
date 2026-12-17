@@ -77,6 +77,7 @@ function toItems(data) {
     remote: role.remote,
     fresh: role.new,
     teen: role.highSchool,
+    teenSoftware: role.highSchool && role.types.includes('software'),
     recheck: role.recheck,
     added: role.added,
   }));

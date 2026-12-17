@@ -563,5 +563,44 @@
     "school_eligibility": "Years 10 or 12",
     "application_note": "Enquire for a placement",
     "review_by": "2027-03-17"
+  },
+  {
+    "organization": "NIST",
+    "title": "Summer High School Intern Program (SHIP)",
+    "field": "Software development",
+    "format": "internship",
+    "location": "Gaithersburg, MD or Boulder, CO, USA",
+    "season": "Jun 21–Aug 6, 2027",
+    "details": "Unpaid, seven weeks. Choose the Information Technology Laboratory for programming, AI and web development projects. U.S. citizens with a 3.0 unweighted GPA who live within 50 miles of the campus.",
+    "url": "https://www.nist.gov/iaao/academic-affairs-office/high-school-students-ship",
+    "school_eligibility": "High school juniors and seniors",
+    "deadline": "2027-02-09"
+  },
+  {
+    "organization": "Johns Hopkins APL",
+    "title": "ASPIRE High School Internship",
+    "field": "Software development",
+    "format": "internship",
+    "location": "Laurel, MD, USA",
+    "season": "Jun 22–Aug 20, 2027",
+    "details": "Unpaid, 30–40 hours a week on site. Placements include Programming and Computer Science projects, such as building a Python map app. U.S. citizens with a 2.8 GPA in the listed Maryland, DC and Virginia areas.",
+    "url": "https://www.jhuapl.edu/education/stem-outreach/aspire/areas-of-placement",
+    "eligibility_url": "https://www.jhuapl.edu/education/stem-outreach/aspire/eligibility-requirements",
+    "minimum_age": 15,
+    "application_note": "Opens January 1, 2027",
+    "deadline": "2027-02-15"
+  },
+  {
+    "organization": "Los Alamos National Laboratory",
+    "title": "High School Internship Program",
+    "field": "Software development",
+    "format": "internship",
+    "location": "Los Alamos, NM, USA",
+    "season": "Summer 2027",
+    "details": "Pick projects from the project book. Several involve Python coding and simulations. New Mexico high school students with senior status during the internship and a 2.75 GPA.",
+    "url": "https://www.lanl.gov/engage/collaboration/student-programs/high-school",
+    "minimum_age": 16,
+    "application_note": "Summer applications Feb 1–Apr 5",
+    "review_by": "2027-04-05"
   }
 ]
