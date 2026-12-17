@@ -37,7 +37,9 @@ PROGRAM_FORMATS = {
     "internship": ("Internship", "Software development internships"),
     "work-experience": ("Work experience", "Software development work experience"),
     "apprenticeship": ("Apprenticeship", "Software development apprenticeships"),
+    "simulation": ("Job simulation", "Free online job simulations"),
 }
+SIMULATION = "simulation"
 FIELD_ORDER = [
     "Technology & AI",
     "Finance & trading",
@@ -178,7 +180,7 @@ def sync_sources(sources, cache, today):
 
 
 def current_programs(programs, today):
-    software_employers = set()
+    software_employers = set()  # one listing per employer, counted separately for simulations
     for program in programs:
         expires = program.get("deadline") or program.get("review_by")
         if expires is None:
@@ -186,9 +188,9 @@ def current_programs(programs, today):
         official_link(program["url"])
         if today <= date.fromisoformat(expires):
             if program.get("format"):
-                if program["format"] not in PROGRAM_FORMATS or not teen_software(program):
+                if program["format"] not in PROGRAM_FORMATS or not software_program(program):
                     raise ValueError(f'{program["title"]} needs a supported format and under-18 software eligibility')
-                employer = program["organization"].casefold()
+                employer = (program["organization"].casefold(), program["format"] == SIMULATION)
                 if employer in software_employers:
                     raise ValueError(f'{program["organization"]} has multiple under-18 software listings')
                 software_employers.add(employer)
@@ -245,8 +247,17 @@ def under_18_eligible(program):
     return program.get("minimum_age", 18) < 18 or bool(program.get("school_eligibility"))
 
 
-def teen_software(program):
+def software_program(program):
     return bool(program.get("format")) and program["field"] == SOFTWARE_DEVELOPMENT and under_18_eligible(program)
+
+
+def simulation(program):
+    return program.get("format") == SIMULATION
+
+
+def teen_software(program):
+    """A real under-18 software placement. Job simulations are listed apart from these."""
+    return software_program(program) and not simulation(program)
 
 
 def program_row(job, today, verified):
@@ -338,7 +349,7 @@ def render(programs, cache, sources, today):
     software = {key: [] for key in PROGRAM_FORMATS}
     for job in sorted(programs, key=lambda program: (program.get("deadline", "9999"), program["organization"])):
         verified = under_18_eligible(job)
-        rows = software[job["format"]] if teen_software(job) else youth if verified else general
+        rows = software[job["format"]] if software_program(job) else youth if verified else general
         rows.append(program_row(job, today, verified))
 
     roles = feed_roles(cache, fields, today)
@@ -378,10 +389,11 @@ def render(programs, cache, sources, today):
         (role for role in roles if HIGH_SCHOOL.search(role["title"])),
         key=lambda role: (role["organization"], role["title"]),
     )
+    simulations = software.pop(SIMULATION)
     software_count = sum(map(len, software.values()))
     software_sections = []
     for key, (_, heading) in PROGRAM_FORMATS.items():
-        if software[key]:
+        if software.get(key):
             software_sections += [
                 f"### {heading}",
                 "",
@@ -399,6 +411,12 @@ def render(programs, cache, sources, today):
         f"**{software_count} companies**, with one placement per company. Check the application column for availability and follow the official link for local language, school and residency requirements.",
         "",
         *software_sections,
+        "## Free online job simulations",
+        "",
+        f"**{len(simulations)} companies.** These are not jobs or placements: they are free, self-paced software tasks set by the company, done online whenever you like, with a certificate at the end. Useful practice and something to put on a CV while you look for a real placement.",
+        "",
+        table(["Company", "Program", "Location", "Intake", "Eligibility", "Availability", "Notes"], simulations,
+              empty="No job simulations are listed right now."),
         "## Other verified programs",
         "",
         "Each program publishes an age requirement that includes students under 18. Most have residency or school rules too, so read the eligibility notes and the official page.",
@@ -625,6 +643,7 @@ def site_data(programs, roles, organizations, today):
                 "format": PROGRAM_FORMATS[program["format"]][0] if program.get("format") else None,
                 "under18": under_18_eligible(program),
                 "teenSoftware": teen_software(program),
+                "simulation": simulation(program),
                 "types": role_types(program["field"]),
                 "regions": regions([program["location"]]),
                 "levels": levels(program["title"], under_18_eligible(program)),

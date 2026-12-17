@@ -8,6 +8,7 @@ const TOGGLES = [
   { id: 'remote', label: 'Remote', test: (item) => item.remote },
   { id: 'teen', label: 'Under 18', test: (item) => item.teen },
   { id: 'teen-software', label: 'Under-18 software', test: (item) => item.teenSoftware },
+  { id: 'simulations', label: 'Job simulations', test: (item) => item.simulation },
   { id: 'new', label: 'New this week', test: (item) => item.fresh },
 ];
 // Inside one group any picked value may match; across groups every group must match.
@@ -99,6 +100,7 @@ function toItems(data) {
       fresh: false,
       teen: program.under18,
       teenSoftware: program.teenSoftware,
+      simulation: program.simulation,
       ages: program.ages,
       eligibility: program.eligibility,
       eligibilityUrl: program.eligibilityUrl,
@@ -160,10 +162,11 @@ function writeUrl() {
 
 function renderStats(data) {
   const roles = items.filter((item) => item.kind === 'role');
+  const real = items.filter((item) => !item.simulation); // job simulations are practice, not openings
   const stat = (label, value) => h('div', null, h('dt', null, label), h('dd', null, value));
   els.stats.replaceChildren(
-    stat('Listings', items.length.toLocaleString('en-US')),
-    stat('Organizations', String(new Set(items.map((item) => item.org)).size)),
+    stat('Listings', real.length.toLocaleString('en-US')),
+    stat('Organizations', String(new Set(real.map((item) => item.org)).size)),
     stat('Remote', String(roles.filter((item) => item.remote).length)),
     stat('Updated', shortDate(data.updated)),
   );
