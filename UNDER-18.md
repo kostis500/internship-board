@@ -1,6 +1,6 @@
 # Verified under-18 internships
 
-[General internships](GENERAL.md) · **Under 18**
+[**General internships**](README.md) · **Under 18**
 
 These programs publish age requirements that include students under 18. Check the linked posting for all eligibility rules.
 

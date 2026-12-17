@@ -30,7 +30,7 @@ jobs:
         run: python3 scripts/refresh.py
       - name: Publish changes
         run: |
-          git add GENERAL.md UNDER-18.md data/feed-cache.json
+          git add README.md UNDER-18.md data/feed-cache.json
           if git diff --cached --quiet; then
             exit 0
           fi
