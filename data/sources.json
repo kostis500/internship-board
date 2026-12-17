@@ -8,6 +8,6 @@
   {"provider": "greenhouse", "board": "oklo", "organization": "Oklo", "field": "Energy"},
   {"provider": "greenhouse", "board": "ginkgobioworks", "organization": "Ginkgo Bioworks", "field": "Biotechnology"},
   {"provider": "ashby", "board": "notion", "organization": "Notion", "field": "Technology"},
-  {"provider": "ashby", "board": "anthropic", "organization": "Anthropic", "field": "Technology"},
+  {"provider": "greenhouse", "board": "anthropic", "organization": "Anthropic", "field": "Technology"},
   {"provider": "lever", "board": "zoox", "organization": "Zoox", "field": "Transportation"}
 ]
