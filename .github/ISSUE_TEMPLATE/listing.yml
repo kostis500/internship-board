@@ -1,0 +1,17 @@
+name: Suggest or correct a listing
+description: Share an official internship posting or report a change.
+title: "[Listing] "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Official posting URL
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Listing details
+      description: Include the organization, role, location, deadline, and any published age requirements. For a correction, describe what changed.
+    validations:
+      required: true
