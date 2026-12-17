@@ -1,0 +1,13 @@
+[
+  {"provider": "greenhouse", "board": "figma", "organization": "Figma", "field": "Design & technology"},
+  {"provider": "greenhouse", "board": "roblox", "organization": "Roblox", "field": "Games & technology"},
+  {"provider": "greenhouse", "board": "datadog", "organization": "Datadog", "field": "Technology"},
+  {"provider": "greenhouse", "board": "stripe", "organization": "Stripe", "field": "Finance & technology"},
+  {"provider": "greenhouse", "board": "janestreet", "organization": "Jane Street", "field": "Finance & technology"},
+  {"provider": "greenhouse", "board": "relativity", "organization": "Relativity Space", "field": "Aerospace"},
+  {"provider": "greenhouse", "board": "oklo", "organization": "Oklo", "field": "Energy"},
+  {"provider": "greenhouse", "board": "ginkgobioworks", "organization": "Ginkgo Bioworks", "field": "Biotechnology"},
+  {"provider": "ashby", "board": "notion", "organization": "Notion", "field": "Technology"},
+  {"provider": "ashby", "board": "anthropic", "organization": "Anthropic", "field": "Technology"},
+  {"provider": "lever", "board": "zoox", "organization": "Zoox", "field": "Transportation"}
+]
