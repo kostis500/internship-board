@@ -1208,16 +1208,6 @@
       {
         "field": "Technology & AI",
         "first_seen": "2026-12-17",
-        "id": "8156996003",
-        "location": "Madrid, Spain",
-        "organization": "Celonis",
-        "remote": false,
-        "title": "Intern Strategic Program Management",
-        "url": "https://job-boards.greenhouse.io/celonis/jobs/8156996003?gh_jid=8156996003"
-      },
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
         "id": "8198760003",
         "location": "Raleigh, US, North Carolina",
         "organization": "Celonis",
@@ -7524,7 +7514,8 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/zoox": {
     "jobs": [
@@ -8646,16 +8637,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000135674088",
-        "location": "Tienen, Vlaanderen, Belgium",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship AI Lighthouse & Data engineering",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135674088"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000136452010",
         "location": "Ho Chi Minh City, , Vietnam",
         "organization": "Bosch",
@@ -9526,16 +9507,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000153162465",
-        "location": "Tienen, Vlaanderen, Belgium",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship in Human Resources",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153162465"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000153189200",
         "location": "Florence, KY, United States",
         "organization": "Bosch",
@@ -10396,16 +10367,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000159117341",
-        "location": "Bühl, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Pflichtpraktikum Wertstrom- und Fertigungsplanung von Komfortantrieben",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159117341"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000159149190",
         "location": "Lohr am Main, BY, Germany",
         "organization": "Bosch",
@@ -10766,32 +10727,12 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000159925795",
-        "location": "Dresden, SACHSEN, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum im Bereich Brandschutz und Gefahrenabwehr",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159925795"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000160125134",
         "location": "Tranås, Jönköpings län, Sweden",
         "organization": "Bosch",
         "remote": false,
         "title": "Internship in Quality Management",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160125134"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000160170024",
-        "location": "München, BY, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Pflichtpraktikum HR Administration / Personalbetreuung",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160170024"
       },
       {
         "field": "Space, hardware & robotics",
@@ -10956,16 +10897,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000160891971",
-        "location": "Tranås, Jönköpings län, Sweden",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship in Health, Safety & Environment Department",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160891971"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000160893632",
         "location": "Braga, Braga, Portugal",
         "organization": "Bosch",
@@ -11122,16 +11053,6 @@
         "remote": false,
         "title": "Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161286319"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000161294079",
-        "location": "Stuttgart, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum im Bereich Digital Learning und SAP S/4HANA Training",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161294079"
       },
       {
         "field": "Space, hardware & robotics",
@@ -11336,16 +11257,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000161846829",
-        "location": "Budapest, , Hungary",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Projekt- és folyamatfelelős gyakornok",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161846829"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000161849899",
         "location": "Cernusco sul Naviglio, Lombardia, Italy",
         "organization": "Bosch",
@@ -11422,16 +11333,6 @@
         "remote": false,
         "title": "Pflichtpraktikum im Bereich Logistik und Supply Chain",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162064208"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000162066149",
-        "location": "Budapest, , Hungary",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Szimulációs mérnök gyakornok",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162066149"
       },
       {
         "field": "Space, hardware & robotics",
@@ -11592,16 +11493,6 @@
         "remote": false,
         "title": "Projektmenedzsment gyakornok",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162458724"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000162473999",
-        "location": "Stuttgart, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum im Projektmanagement - Sondermaschinenbau",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162473999"
       },
       {
         "field": "Space, hardware & robotics",
@@ -12036,26 +11927,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000163673129",
-        "location": "Reutlingen, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Mandatory Internship Development of Manufacturing Processes for MEMS Environmental Sensors",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163673129"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000163673289",
-        "location": "Reutlingen, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Pflichtpraktikum: Entwicklung von Fertigungsprozessen für MEMS-Umweltsensoren (w/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163673289"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000163687219",
         "location": "Warszawa, Województwo mazowieckie, Poland",
         "organization": "Bosch",
@@ -12262,16 +12133,6 @@
         "remote": false,
         "title": "Internship Global Portfolio and Strategy – Outdoor Garden",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163876010"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000163893351",
-        "location": "Breda, NB, Netherlands",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Digital Marketing Internship (1 Year)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163893351"
       },
       {
         "field": "Space, hardware & robotics",
@@ -12492,16 +12353,6 @@
         "remote": false,
         "title": "Pflichtpraktikum in der Entwicklung und Konstruktion",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164260893"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000164265054",
-        "location": "Eisenach, TH, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum in der Fertigungsplanung von Wasserstoffsensoren",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164265054"
       },
       {
         "field": "Space, hardware & robotics",
@@ -13176,16 +13027,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000165075879",
-        "location": "Budapest, , Hungary",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "IT infrastruktúra gyakornok",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165075879"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000165091479",
         "location": "Budapest, , Hungary",
         "organization": "Bosch",
@@ -13202,26 +13043,6 @@
         "remote": false,
         "title": "Internship 2027 (International), Engineering in Manufacturing, Power Solutions (HmjP/PJM1)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165159099"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000165165199",
-        "location": "Stuttgart, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165165199"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000165165269",
-        "location": "Stuttgart, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Pflichtpraktikum in der Datenanalyse im Qualitätsmanagement Einkauf – Mobility Solutions (w/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165165269"
       },
       {
         "field": "Space, hardware & robotics",
@@ -13916,16 +13737,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000166258252",
-        "location": "Düsseldorf, NRW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Pflichtpraktikum im Projekteinkauf",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166258252"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000166268159",
         "location": "Pittsburgh, PA, United States",
         "organization": "Bosch",
@@ -14032,16 +13843,6 @@
         "remote": false,
         "title": "Praktikum im Gebäude- und Energiemanagement",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166405879"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000166422634",
-        "location": "Stuttgart, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum im Bereich Manufacturing IT / AI",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166422634"
       },
       {
         "field": "Space, hardware & robotics",
@@ -15202,6 +15003,146 @@
         "remote": false,
         "title": "Praktikum im Bereich Konstruktion und Versuch im Umfeld Lenkung",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167811369"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167816541",
+        "location": "Ho Chi Minh City, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[Bosch R&D – Internship] Mechanical Design Engineering Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167816541"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167821565",
+        "location": "Budapest, , Hungary",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Linux Szerver gyakornok",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167821565"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167837645",
+        "location": "Düsseldorf, NRW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im Projekteinkauf",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167837645"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167843212",
+        "location": "Ovar, , Portugal",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Extracurricular Internship: Hardware Test Intern (f/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167843212"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167857200",
+        "location": "Ovar, , Portugal",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Extracurricular Internship: Mechanical Design Engineer – eBike (f/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167857200"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167867061",
+        "location": "Aveiro, , Portugal",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Extracurricular Internship: Lab Engineer within Heat Pump development - Operations (f/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167867061"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167870889",
+        "location": "Schwieberdingen, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Pflichtpraktikum Kommunikation für Elektromobilität",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167870889"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167874819",
+        "location": "Stuttgart, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Mandatory Internship in Purchasing of Logistics Transport Services",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167874819"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167874939",
+        "location": "Stuttgart, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Pflichtpraktikum im Einkauf von Logistik-Transportdienstleistungen (w/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167874939"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167881219",
+        "location": "Bühl, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Pflichtpraktikum im Bereich Projektmanagement – Digitalisierung und Automatisierung in der Logistik",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167881219"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167887890",
+        "location": "Ulm, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im Bereich Marketing, Content Creation und Administration für Kundentrainings",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167887890"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167889799",
+        "location": "Pomerode, SANTA CATARINA, Brazil",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "ESTÁGIO EM ENG. QUALIDADE DE COMPRAS",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167889799"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167892142",
+        "location": "Stuttgart, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im Bereich Manufacturing IT / AI",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167892142"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167893865",
+        "location": "Vecsés, , Hungary",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Osztályos asszisztens gyakornok",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167893865"
       }
     ],
     "since": "2026-12-17"
@@ -15961,46 +15902,6 @@
       {
         "field": "Health & biotech",
         "first_seen": "2026-12-17",
-        "id": "744000161818320",
-        "location": "Wageningen, GE, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MBO Stage Mechatronica",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000161818320"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000161818952",
-        "location": "Amsterdam, NH, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MBO Stage Chemie - Bodem Fysische Analyses (BFA)",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000161818952"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000161821241",
-        "location": "Amersfoort, UT, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MLO Stage Chemisch Fysisch Analist",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000161821241"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000161821937",
-        "location": "Amersfoort, UT, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MBO Stagiair(e) Allround Laborant",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000161821937"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
         "id": "744000161822069",
         "location": "Amsterdam, NH, Netherlands",
         "organization": "Eurofins Scientific",
@@ -16011,42 +15912,12 @@
       {
         "field": "Health & biotech",
         "first_seen": "2026-12-17",
-        "id": "744000161822256",
-        "location": "Amsterdam, NH, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MBO Stagiair(e) Allround Laborant",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000161822256"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000161822659",
-        "location": "Amsterdam, NH, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MBO Stage Chemie - Asfalt & Uitloog",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000161822659"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
         "id": "744000161823929",
         "location": "Wageningen, GE, Netherlands",
         "organization": "Eurofins Scientific",
         "remote": false,
         "title": "MLO/MBO Stagiair(e) Chemische analyses",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000161823929"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000162465684",
-        "location": "Amsterdam, NH, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MBO Stage Analytische Chemie",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000162465684"
       },
       {
         "field": "Health & biotech",
@@ -16081,26 +15952,6 @@
       {
         "field": "Health & biotech",
         "first_seen": "2026-12-17",
-        "id": "744000164313565",
-        "location": "Amersfoort, UT, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "HBO Meewerkstage Chemische Analyse Metalen",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000164313565"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000164321649",
-        "location": "Amersfoort, UT, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MBO Stage Fysisch Laboratorium",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000164321649"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
         "id": "744000164558703",
         "location": "Douai, Hauts-de-France, France",
         "organization": "Eurofins Scientific",
@@ -16117,16 +15968,6 @@
         "remote": false,
         "title": "Stagiaire en expérimentation ou production semences H/F Stage de 3 à 6 mois | Garlin (64)",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000164584839"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000164810309",
-        "location": "Amersfoort, UT, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Hbo Stage Chemisch Analist Metalen",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000164810309"
       },
       {
         "field": "Health & biotech",
@@ -16167,16 +16008,6 @@
         "remote": false,
         "title": "6-month internship - AI & Software Engineering",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000165971955"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000165992840",
-        "location": "Amersfoort, UT, Netherlands",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "MBO 4 Stage Chemisch Analist Metalen",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000165992840"
       },
       {
         "field": "Health & biotech",
@@ -16377,6 +16208,116 @@
         "remote": false,
         "title": "Design & Construction Intern",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000167760689"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167890755",
+        "location": "Amsterdam, NH, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MBO Stage Chemie - Asfalt & Uitloog",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167890755"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167891629",
+        "location": "Amersfoort, UT, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MBO Stage Fysisch Laboratorium",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167891629"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167892035",
+        "location": "Amersfoort, UT, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MBO 4 Stage Chemisch Analist Metalen",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167892035"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167892130",
+        "location": "Amersfoort, UT, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Hbo Stage Chemisch Analist Metalen",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167892130"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167892189",
+        "location": "Amsterdam, NH, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MBO Stage Analytische Chemie",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167892189"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167892494",
+        "location": "Amersfoort, UT, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MLO Stage Chemisch Fysisch Analist",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167892494"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167892579",
+        "location": "Amersfoort, UT, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "HBO Meewerkstage Chemische Analyse Metalen",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167892579"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167892999",
+        "location": "Amsterdam, NH, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MBO Stage Chemie - Bodem Fysische Analyses (BFA)",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167892999"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167893429",
+        "location": "Amsterdam, NH, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MBO Stagiair(e) Allround Laborant",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167893429"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167893479",
+        "location": "Amersfoort, UT, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MBO Stagiair(e) Allround Laborant",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167893479"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167893609",
+        "location": "Wageningen, GE, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "MBO Stage Mechatronica",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167893609"
       }
     ],
     "since": "2026-12-17"
