@@ -1358,16 +1358,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8168315",
-        "location": "Hybrid - San Francisco, CA",
-        "organization": "Coinbase",
-        "remote": false,
-        "title": "Software Engineer Intern",
-        "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8168322",
         "location": "Hybrid - San Francisco, CA",
         "organization": "Coinbase",
@@ -1532,33 +1522,13 @@
       },
       {
         "field": "Games & media",
-        "first_seen": "2026-12-17",
-        "id": "4746883005",
+        "first_seen": "2026-12-18",
+        "id": "4765932005",
         "location": "Remote/Flexible - United States",
         "organization": "Crystal Dynamics",
         "remote": true,
-        "title": "Cinematic Presentation Animation Intern [Spring 2027]",
-        "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4746883005"
-      },
-      {
-        "field": "Games & media",
-        "first_seen": "2026-12-17",
-        "id": "4747682005",
-        "location": "Remote/Flexible - United States",
-        "organization": "Crystal Dynamics",
-        "remote": true,
-        "title": "Game Design Intern [Spring 2027]",
-        "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4747682005"
-      },
-      {
-        "field": "Games & media",
-        "first_seen": "2026-12-17",
-        "id": "4757465005",
-        "location": "Remote/Flexible - United States",
-        "organization": "Crystal Dynamics",
-        "remote": true,
-        "title": "Cinematic Presentation Design Intern [Spring 2027]",
-        "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4757465005"
+        "title": "Production Intern [Summer 2027]",
+        "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4765932005"
       }
     ],
     "since": "2026-12-17"
@@ -2004,16 +1974,6 @@
         "remote": false,
         "title": "PhD Intern, Security Engineer (2027)",
         "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004"
-      },
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
-        "id": "6241542004",
-        "location": "San Francisco, CA • New York, NY",
-        "organization": "Figma",
-        "remote": false,
-        "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
-        "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004"
       }
     ],
     "since": "2026-12-17"
@@ -2159,16 +2119,6 @@
         "remote": false,
         "title": "Legal Intern (Summer 2027)",
         "url": "https://careers.formlabs.com/job/8319490/apply/?gh_jid=8319490"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "8360209",
-        "location": "Somerville, MA",
-        "organization": "Formlabs",
-        "remote": false,
-        "title": "Social Media Engineering Intern (Winter/Spring 2027)",
-        "url": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209"
       },
       {
         "field": "Space, hardware & robotics",
@@ -2848,16 +2798,6 @@
         "remote": false,
         "title": "Intern, Exterior Design, Summer 2027",
         "url": "https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
-        "id": "5290872007",
-        "location": "Southfield, MI",
-        "organization": "Lucid Motors",
-        "remote": false,
-        "title": "Supply Chain Intern - Business Operations, Summer 2027",
-        "url": "https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007"
       },
       {
         "field": "Transportation",
@@ -3703,6 +3643,16 @@
         "remote": false,
         "title": "Mechanical Design Intern (Summer 2027)",
         "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5317339007"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-18",
+        "id": "5331353007",
+        "location": "Broomfield, Colorado",
+        "organization": "Peak Energy",
+        "remote": false,
+        "title": "Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)",
+        "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5331353007"
       }
     ],
     "since": "2026-12-17"
@@ -3886,6 +3836,16 @@
       },
       {
         "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "8458221",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, RF Engineer",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458221"
+      },
+      {
+        "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
         "id": "8458225",
         "location": "San Francisco, CA",
@@ -3963,6 +3923,16 @@
         "remote": false,
         "title": "Intern, Finance & Accounting",
         "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "8458771",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Engineering Program Management",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458771"
       },
       {
         "field": "Space, hardware & robotics",
@@ -6135,6 +6105,16 @@
       },
       {
         "field": "Finance & trading",
+        "first_seen": "2026-12-18",
+        "id": "6440066002",
+        "location": "New York",
+        "organization": "Virtu Financial",
+        "remote": false,
+        "title": "Internship – Site Reliability Engineer",
+        "url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002"
+      },
+      {
+        "field": "Finance & trading",
         "first_seen": "2026-12-17",
         "id": "7617953002",
         "location": "Singapore",
@@ -7595,7 +7575,7 @@
         "location": "Foster City, CA",
         "organization": "Zoox",
         "remote": false,
-        "title": "Process Improvement Intern [Summer 2027]",
+        "title": "Process Improvement Intern Automation [Summer 2027]",
         "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f"
       },
       {
@@ -12366,16 +12346,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000164350259",
-        "location": "Atlanta, GA, United States",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164350259"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000164352207",
         "location": "Leinfelden-Echterdingen, BW, Germany",
         "organization": "Bosch",
@@ -15052,6 +15022,16 @@
         "remote": false,
         "title": "Praktikum in der Video- und Livestreamproduktion",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167923629"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167960469",
+        "location": "Atlanta, GA, United States",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Video Production Intern - Summer 2027 - Diablo Tools",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167960469"
       }
     ],
     "since": "2026-12-17"
