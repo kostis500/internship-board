@@ -1003,16 +1003,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "4715989006",
-        "location": "San Francisco",
-        "organization": "Astranis",
-        "remote": false,
-        "title": "Supplier Quality Engineer Intern (Winter 2027)",
-        "url": "https://job-boards.greenhouse.io/astranis/jobs/4715989006"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "4718203006",
         "location": "San Francisco",
         "organization": "Astranis",
@@ -1719,16 +1709,6 @@
         "remote": false,
         "title": "Software Engineering Intern",
         "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
-      },
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
-        "id": "8181440",
-        "location": "Paris, France",
-        "organization": "Datadog",
-        "remote": false,
-        "title": "Applied Science Intern",
-        "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440"
       },
       {
         "field": "Technology & AI",
@@ -2818,6 +2798,36 @@
         "remote": false,
         "title": "Intern, AI Strategy and Value Realization, Summer 2027",
         "url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-18",
+        "id": "5290815007",
+        "location": "Phoenix, AZ",
+        "organization": "Lucid Motors",
+        "remote": false,
+        "title": "AME Intern - Tech Developmnent",
+        "url": "https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-18",
+        "id": "5290820007",
+        "location": "Phoenix, AZ",
+        "organization": "Lucid Motors",
+        "remote": false,
+        "title": "AME Intern - Vehicle ExT",
+        "url": "https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-18",
+        "id": "5290822007",
+        "location": "Phoenix, AZ",
+        "organization": "Lucid Motors",
+        "remote": false,
+        "title": "AME Intern - Powertrain",
+        "url": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007"
       },
       {
         "field": "Transportation",
@@ -5136,16 +5146,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8172068",
-        "location": "New York, New York, United States",
-        "organization": "Schonfeld",
-        "remote": false,
-        "title": "2027 Equity Middle Office Intern",
-        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8172068"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8172070",
         "location": "Miami, Florida, United States",
         "organization": "Schonfeld",
@@ -5311,26 +5311,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "7537957003",
-        "location": "Colombia, Remote",
-        "organization": "Sezzle",
-        "remote": true,
-        "title": "Product Management Intern",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/7537957003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "7695762003",
-        "location": "Bogota, Colombia",
-        "organization": "Sezzle",
-        "remote": false,
-        "title": "Product Intern",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/7695762003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "7712139003",
         "location": "Colombia, Remote",
         "organization": "Sezzle",
@@ -5381,16 +5361,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "7998740003",
-        "location": "Peru",
-        "organization": "Sezzle",
-        "remote": false,
-        "title": "Product Management Intern",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/7998740003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8000825003",
         "location": "Peru",
         "organization": "Sezzle",
@@ -5407,36 +5377,6 @@
         "remote": false,
         "title": "Graphic Design Intern",
         "url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8003948003",
-        "location": "Brazil, Remote",
-        "organization": "Sezzle",
-        "remote": true,
-        "title": "Product Management Intern",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8003948003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8003977003",
-        "location": "Mexico, Remote",
-        "organization": "Sezzle",
-        "remote": true,
-        "title": "Product Management Intern",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8003977003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8004009003",
-        "location": "Argentina, Remote",
-        "organization": "Sezzle",
-        "remote": true,
-        "title": "Product Management Intern",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8004009003"
       },
       {
         "field": "Finance & trading",
@@ -6137,6 +6077,16 @@
         "remote": false,
         "title": "Mobile Software Engineering Intern 2027",
         "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-18",
+        "id": "5326620007",
+        "location": "San Mateo, CA United States",
+        "organization": "Verkada",
+        "remote": false,
+        "title": "Product Design Mechanical Engineer (Summer Co-op)",
+        "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007"
       }
     ],
     "since": "2026-12-17"
@@ -6816,16 +6766,6 @@
       {
         "field": "Technology & AI",
         "first_seen": "2026-12-17",
-        "id": "107da1ee-5b8a-4a1b-9d75-5ba3d597116c",
-        "location": "Los Angeles, California",
-        "organization": "Match Group",
-        "remote": false,
-        "title": "Technical Program Management Intern",
-        "url": "https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c"
-      },
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
         "id": "54a814d1-9a73-43d7-a266-c933ffd99ce3",
         "location": "Palo Alto, California",
         "organization": "Match Group",
@@ -6975,7 +6915,7 @@
         "location": "New York, NY",
         "organization": "Palantir",
         "remote": false,
-        "title": "Privacy and Civil Liberties Software Engineer, Internship",
+        "title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
         "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b"
       },
       {
@@ -7514,8 +7454,7 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/zoox": {
     "jobs": [
@@ -11697,16 +11636,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000162721813",
-        "location": "Bamberg, BY, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum - Digitalisierung und Automatisierung in der Logistik",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162721813"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000162734564",
         "location": "Wernau (Neckar), BW, Germany",
         "organization": "Bosch",
@@ -11813,16 +11742,6 @@
         "remote": false,
         "title": "Praktikum im Recruiting und Personalmanagement",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163408479"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000163410519",
-        "location": "Braga, Braga, Portugal",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Academic Internship in Computer Science (f/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163410519"
       },
       {
         "field": "Space, hardware & robotics",
@@ -13577,16 +13496,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000166045809",
-        "location": "Atlanta, GA, United States",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166045809"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000166046894",
         "location": "Fort Lauderdale, FL, United States",
         "organization": "Bosch",
@@ -13663,16 +13572,6 @@
         "remote": false,
         "title": "Praktikum in der Entwicklung - Aufbau einer Wirkungsgraddatenbank",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166218109"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000166221709",
-        "location": "Leinfelden-Echterdingen, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum in der Video- und Livestreamproduktion",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166221709"
       },
       {
         "field": "Space, hardware & robotics",
@@ -15143,6 +15042,16 @@
         "remote": false,
         "title": "Osztályos asszisztens gyakornok",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167893865"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-18",
+        "id": "744000167923629",
+        "location": "Leinfelden-Echterdingen, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum in der Video- und Livestreamproduktion",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167923629"
       }
     ],
     "since": "2026-12-17"
@@ -16318,6 +16227,16 @@
         "remote": false,
         "title": "MBO Stage Mechatronica",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000167893609"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-18",
+        "id": "744000167939819",
+        "location": "Oegstgeest, ZH, Netherlands",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "HR-stagiair(e)",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167939819"
       }
     ],
     "since": "2026-12-17"

@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1495 open internships** from 77 organizations · 43 remote · 24 new this week · updated Dec 18, 2026 · 1 employer board could not be reached
+**1492 open internships** from 77 organizations · 42 remote · 30 new this week · updated Dec 18, 2026
 
-[Remote](#remote) (43) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (143) · [Space, hardware & robotics](#space-hardware--robotics) (866) · [Transportation](#transportation) (119) · [Health & biotech](#health--biotech) (150) · [Energy](#energy) (31) · [Games & media](#games--media) (34)
+[Remote](#remote) (42) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (145) · [Finance & trading](#finance--trading) (141) · [Space, hardware & robotics](#space-hardware--robotics) (862) · [Transportation](#transportation) (122) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (31) · [Games & media](#games--media) (34)
 
 ## Remote
 
@@ -22,7 +22,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
 | Instacart | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | United States - Remote |
 
-<details><summary>38 more</summary>
+<details><summary>37 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -46,7 +46,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Sezzle | [Human Resources Intern (Colombia)](https://job-boards.greenhouse.io/sezzle/jobs/6229823003) | Colombia, Remote |
 | Sezzle | [Legal Intern (Practicante / Becario de Derecho)](https://job-boards.greenhouse.io/sezzle/jobs/7996053003) | Mexico, Remote |
 | Sezzle | [Product Data Intern](https://job-boards.greenhouse.io/sezzle/jobs/6685976003) | [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/6685976003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/8000825003) |
-| Sezzle | [Product Management Intern](https://job-boards.greenhouse.io/sezzle/jobs/8004009003) | [Argentina, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8004009003) · [Brazil, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8003948003) · [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/7537957003) · [Mexico, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8003977003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/7998740003) |
 | Sezzle | [Product Manager Intern, ShopX(Rewards)](https://job-boards.greenhouse.io/sezzle/jobs/8044476003) | [Argentina, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044476003) · [Brazil, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044474003) · [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044470003) · [Mexico, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044475003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/8044473003) |
 | Sezzle | [Software Engineer Intern](https://job-boards.greenhouse.io/sezzle/jobs/6233081003) | [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/6233081003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/7906408003) |
 | Sezzle | [Talent Acquisition Intern (Practicante de Talento Humano)](https://job-boards.greenhouse.io/sezzle/jobs/7712139003) | Colombia, Remote |
@@ -63,7 +62,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States · Remote |
-| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) (recheck posting) | Hungary - Budapest · Remote |
+| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) | Hungary - Budapest · Remote |
 
 </details>
 
@@ -82,13 +81,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Verkada | [Product Design Mechanical Engineer (Summer Co-op)](https://job-boards.greenhouse.io/verkada/jobs/5326620007) **New** | San Mateo, CA United States |
 | Airbnb | [Brand Marketing Intern, France](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) | Paris, France |
 | Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) | [Reykjavík](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) · [Vancouver, BC](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) · [Warsaw](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | BEES | [Logistics Intern](https://job-boards.greenhouse.io/bees/jobs/8963693002) | São Paulo, São Paulo, Brazil |
 | Celonis | [Graduated Internship Global Customer Transformation (12 months)](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003) | Madrid, Spain |
-| Cloudflare | [People Team Intern, EMEA Employment Compliance &amp; Manager Enablement (Spring 2027)](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) | In-Office |
 
-<details><summary>141 more</summary>
+<details><summary>140 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -110,6 +109,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Celonis | [Intern Online Training Translation (Spanish &amp; French speaking)](https://job-boards.greenhouse.io/celonis/jobs/8209111003?gh_jid=8209111003) | Madrid, Spain |
 | Celonis | [Summernaut Program - AI &amp; Management Consulting (Value Engineering) Summer Intern](https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003) | [New York, US, New York](https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003) · [Raleigh, US, North Carolina](https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003) |
 | Celonis | [Talent Acquisition Coordinator Graduated Internship (12 months)](https://job-boards.greenhouse.io/celonis/jobs/8221058003?gh_jid=8221058003) | Madrid, Spain |
+| Cloudflare | [People Team Intern, EMEA Employment Compliance &amp; Manager Enablement (Spring 2027)](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) | In-Office |
 | Cloudflare | [Product Manager Intern (2027) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) | In-Office |
 | Cloudflare | [Product Manager Intern (2027) - Lisbon, PT](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008) | In-Office |
 | Cloudflare | [Product Manager Intern (2027) - London, UK](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) | In-Office |
@@ -128,7 +128,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Databricks | [Software Engineering Intern (2027 Start) - Berlin](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) | Berlin, Germany |
 | Databricks | [Software Engineering Intern (2027 Start) - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) | London, United Kingdom |
 | Databricks | [Software Engineering Intern (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada |
-| Datadog | [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | Paris, France |
 | Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | [New York, New York, USA](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) · [New York, New York, USA; Pittsburgh, Pennsylvania, USA](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) |
 | Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | [Madrid, Spain](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) · [Paris, France](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
 | Duolingo | [AI Research Intern (PhD)](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002) | New York, NY; Pittsburgh, PA |
@@ -158,7 +157,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Match Group | [Product Marketing Intern](https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724) | Los Angeles, California |
 | Match Group | [Social Marketing Intern](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002) | Los Angeles, California |
 | Match Group | [Social Media Marketing Intern - EMEA](https://jobs.lever.co/matchgroup/babf2275-665c-4a65-9bd6-b096befb9d2a) | Dublin, Ireland |
-| Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) | Los Angeles, California |
 | Match Group | [User Experience Research Intern](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) | Los Angeles, California |
 | Match Group | [iOS Engineer Intern](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef) | Los Angeles, California |
 | MongoDB | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940) | New York City |
@@ -181,7 +179,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Palantir | [Forward Deployed Software Engineer, Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) | New York, NY |
 | Palantir | [Information Security Engineer, Internship](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) | New York, NY |
 | Palantir | [Meritocracy Fellowship](https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3) | New York, NY |
-| Palantir | [Privacy and Civil Liberties Software Engineer, Internship](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b) | New York, NY |
 | Palantir | [Product Designer, Internship](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) | [London, United Kingdom](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) · [New York, NY](https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6) |
 | Palantir | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) | [New York, NY](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) · [Palo Alto, CA](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) · [Washington, D.C.](https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5) |
 | Palantir | [Software Engineer, Internship](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) | [Denver, CO](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) · [London, United Kingdom](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602) · [New York, NY](https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d) · [Palo Alto, CA](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) · [Singapore, Singapore](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) · [Washington, D.C.](https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0) |
@@ -189,6 +186,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Palantir | [Software Engineer, Internship - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) | New York, NY |
 | Palantir | [Software Engineer, Internship - Defense Tech](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) | [New York, NY](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) · [Palo Alto, CA](https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d) · [Washington, D.C.](https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7) |
 | Palantir | [Software Engineer, Internship - Infrastructure](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) | [London, United Kingdom](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) · [New York, NY](https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3) · [Palo Alto, CA](https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4) |
+| Palantir | [Software Engineer, Internship - Privacy &amp; Civil Liberties Engineering](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b) | New York, NY |
 | Palantir | [Software Engineer, Internship - Production Infrastructure](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) | [New York, NY](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) · [Seattle, WA](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) · [Washington, D.C.](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
 | Palantir | [Software Engineer, Internship - Query Engines](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) | [London, United Kingdom](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) · [New York, NY](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) |
 | Palantir | [Software Engineer, Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) | [London, United Kingdom](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) · [New York, NY](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
@@ -246,7 +244,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) | Hybrid - New York, NY |
 | DRW | [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7818540) | [Chicago, New York City](https://job-boards.greenhouse.io/drweng/jobs/7818540) · [London](https://job-boards.greenhouse.io/drweng/jobs/7957756) |
 
-<details><summary>138 more</summary>
+<details><summary>136 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -345,7 +343,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Schonfeld | [2027 Core Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8172070) | [Miami, Florida, United States](https://job-boards.greenhouse.io/schonfeld/jobs/8172070) · [Singapore, Central, Singapore](https://job-boards.greenhouse.io/schonfeld/jobs/8346893) |
 | Schonfeld | [2027 Cybersecurity Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) | New York, New York, United States |
 | Schonfeld | [2027 Enterprise Data Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356741) | Singapore, Central, Singapore |
-| Schonfeld | [2027 Equity Middle Office Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346895) | [Hong Kong, Hong Kong](https://job-boards.greenhouse.io/schonfeld/jobs/8346895) · [New York, New York, United States](https://job-boards.greenhouse.io/schonfeld/jobs/8172068) |
+| Schonfeld | [2027 Equity Middle Office Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346895) | Hong Kong, Hong Kong |
 | Schonfeld | [2027 Equity Middle Office Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) | Greenwich, Connecticut, United States |
 | Schonfeld | [2027 LATAM Investment Analyst Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8485266) | São Paulo, Brazil |
 | Schonfeld | [2027 Quantitative C++ Developer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) | Hong Kong, Hong Kong |
@@ -358,8 +356,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Sezzle | [Legal Intern (Practicante / Becario de Derecho)](https://job-boards.greenhouse.io/sezzle/jobs/7996053003) | Mexico, Remote |
 | Sezzle | [Legal Intern (Practicante de Derecho)](https://job-boards.greenhouse.io/sezzle/jobs/7996052003) | [Bogota, Colombia](https://job-boards.greenhouse.io/sezzle/jobs/7996052003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/8010488003) |
 | Sezzle | [Product Data Intern](https://job-boards.greenhouse.io/sezzle/jobs/6685976003) | [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/6685976003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/8000825003) |
-| Sezzle | [Product Intern](https://job-boards.greenhouse.io/sezzle/jobs/7695762003) | Bogota, Colombia |
-| Sezzle | [Product Management Intern](https://job-boards.greenhouse.io/sezzle/jobs/8004009003) | [Argentina, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8004009003) · [Brazil, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8003948003) · [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/7537957003) · [Mexico, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8003977003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/7998740003) |
 | Sezzle | [Product Manager Intern, ShopX(Rewards)](https://job-boards.greenhouse.io/sezzle/jobs/8044476003) | [Argentina, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044476003) · [Brazil, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044474003) · [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044470003) · [Mexico, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044475003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/8044473003) |
 | Sezzle | [Software Engineer Intern](https://job-boards.greenhouse.io/sezzle/jobs/6233081003) | [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/6233081003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/7906408003) |
 | Sezzle | [Talent Acquisition Intern (Practicante de Talento Humano)](https://job-boards.greenhouse.io/sezzle/jobs/7712139003) | Colombia, Remote |
@@ -401,7 +397,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Formlabs | [Business Systems Engineer Intern (Summer 2027)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | Somerville, MA |
 | Planet | [Intern, Communications](https://job-boards.greenhouse.io/planetlabs/jobs/8458370) | San Francisco, CA |
 
-<details><summary>861 more</summary>
+<details><summary>857 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -435,7 +431,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Astranis | [Radiation Effects Engineer Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704335006) | San Francisco |
 | Astranis | [Software Engineer - Enterprise Systems Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705610006) | San Francisco, CA |
 | Astranis | [Software Engineer Backend Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705214006) | San Francisco, CA |
-| Astranis | [Supplier Quality Engineer Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4715989006) | San Francisco |
 | Bosch | [2025 Internship - Technical Engineering responsibility (RBTY/TER)](https://jobs.smartrecruiters.com/BoschGroup/744000046811555) | Amata City Rayong Industrial Estate, RAYONG, Thailand |
 | Bosch | [2026 Internship, SAP S/4HANA Transformation Project Coordinator (AmaP/ICO)](https://jobs.smartrecruiters.com/BoschGroup/744000142837878) | Amata City Rayong Industrial Estate, Amata City Rayong Industrial Estate, Thailand |
 | Bosch | [A.I. Integration Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) | Albion, IN, United States |
@@ -447,7 +442,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [AI Research Intern: Wireless Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000156323136) | Pittsburgh, PA, United States |
 | Bosch | [AI for Embedded System Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) | Pittsburgh, PA, United States |
 | Bosch | [AI-Native Software Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167596321) | Tranås, Jönköpings län, Sweden |
-| Bosch | [Academic Internship in Computer Science (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163410519) | Braga, Braga, Portugal |
 | Bosch | [Academic Internship in Economics/International Relations (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163274446) | Braga, Braga, Portugal |
 | Bosch | [Academic Internship in Industrial Engineering and Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160893632) | Braga, Braga, Portugal |
 | Bosch | [Academic Internship in Management systems or Computing (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160895139) | Braga, Braga, Portugal |
@@ -834,7 +828,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Practicante de Ingeniería Industrial - Postventa HVAC y Residencial Bogotá](https://jobs.smartrecruiters.com/BoschGroup/744000165250699) | Bogotá, Cundinamarca, Colombia |
 | Bosch | [Praktikant/-ka v oblasti automatizace (RBCB/TEF31)](https://jobs.smartrecruiters.com/BoschGroup/744000156293090) | České Budějovice, , Czechia |
 | Bosch | [Praktikant/ka - Kalkulant hydraulických agregátů](https://jobs.smartrecruiters.com/BoschGroup/744000161487102) | Ostrava 3, Moravskoslezský kraj, Czechia |
-| Bosch | [Praktikum - Digitalisierung und Automatisierung in der Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000162721813) | Bamberg, BY, Germany |
 | Bosch | [Praktikum - Fertigung internationaler Fertigungsverbund Düse](https://jobs.smartrecruiters.com/BoschGroup/744000167197772) | Bamberg, BY, Germany |
 | Bosch | [Praktikum - IT-Projektmanagement im Automobilbereich](https://jobs.smartrecruiters.com/BoschGroup/744000164258749) | Bamberg, BY, Germany |
 | Bosch | [Praktikum - Projekt- &amp; Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000166426329) | Bamberg, BY, Germany |
@@ -986,7 +979,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum in der Technologieentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000167638538) | Elchingen, BY, Germany |
 | Bosch | [Praktikum in der Technologieentwicklung – Laserschweißen von Kunststoffen](https://jobs.smartrecruiters.com/BoschGroup/744000166693021) | Reutlingen, BW, Germany |
 | Bosch | [Praktikum in der Verpackungsentwicklung für die Automobilindustrie](https://jobs.smartrecruiters.com/BoschGroup/744000163970819) | Immenstadt im Allgäu, BY, Germany |
-| Bosch | [Praktikum in der Video- und Livestreamproduktion](https://jobs.smartrecruiters.com/BoschGroup/744000166221709) | Leinfelden-Echterdingen, BW, Germany |
+| Bosch | [Praktikum in der Video- und Livestreamproduktion](https://jobs.smartrecruiters.com/BoschGroup/744000167923629) **New** | Leinfelden-Echterdingen, BW, Germany |
 | Bosch | [Praktikum in der Wärmepumpenentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000167652539) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum in der automatisierten Erprobung von Wärmepumpen-Steuergeräten](https://jobs.smartrecruiters.com/BoschGroup/744000165924799) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung](https://jobs.smartrecruiters.com/BoschGroup/744000167218499) | Reutlingen, BW, Germany |
@@ -1051,7 +1044,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Szoftverfejlesztő gyakornok - Modell-alapú rendszertervezéshez (MBSE)](https://jobs.smartrecruiters.com/BoschGroup/744000152332169) | Budapest, , Hungary |
 | Bosch | [Tax Admin Intern (VAT)](https://jobs.smartrecruiters.com/BoschGroup/744000167369139) | South Jakarta, DKI Jakarta, Indonesia |
 | Bosch | [Technical Functions/Maintenance Intern / Co-op - Spring 2027](https://jobs.smartrecruiters.com/BoschGroup/744000153189200) | Florence, KY, United States |
-| Bosch | [Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000166045809) | Atlanta, GA, United States |
 | Bosch | [Technical Sales Internship](https://jobs.smartrecruiters.com/BoschGroup/744000164525060) | Torino, Piemonte, Italy |
 | Bosch | [Technical Support &amp; Sales Operations Internship](https://jobs.smartrecruiters.com/BoschGroup/744000164767360) | Beograd, , Serbia |
 | Bosch | [Technická podpora oddělení průmyslových kotlů – STUDENT](https://jobs.smartrecruiters.com/BoschGroup/744000145901569) | Praha-Štěrboholy, Hlavní město Praha, Czechia |
@@ -1273,15 +1265,18 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Lucid Motors | [Accounting Intern](https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007) | Amsterdam, NH |
+| Lucid Motors | [AME Intern - Powertrain](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) **New** | Phoenix, AZ |
 | Lyft | [Applied Scientist Intern, PhD (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | San Francisco, CA |
 | Waymo | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Mountain View, California, United States |
 | Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA |
 
-<details><summary>115 more</summary>
+<details><summary>118 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Lucid Motors | [AME Intern - Tech Developmnent](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) **New** | Phoenix, AZ |
+| Lucid Motors | [AME Intern - Vehicle ExT](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) **New** | Phoenix, AZ |
+| Lucid Motors | [Accounting Intern](https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007) | Amsterdam, NH |
 | Lucid Motors | [Business Analyst Intern](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) | Amsterdam, NH |
 | Lucid Motors | [Financial Planning &amp; Analysis Intern](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) | Amsterdam, NH |
 | Lucid Motors | [Financial Services Operations Intern](https://lucidmotors.com/careers/search/5306670007?gh_jid=5306670007) | Amsterdam, NH |
@@ -1410,7 +1405,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | General Proximity | [Research Associate Intern, Assay Development &amp; Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | San Francisco, CA |
 | Ginkgo Bioworks | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts |
 
-<details><summary>145 more</summary>
+<details><summary>146 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1441,6 +1436,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Eurofins Scientific | [Facilities Intern (Mechanical Systems &amp; Preventive Maintenance)](https://jobs.smartrecruiters.com/Eurofins/744000167759530) | Lancaster, PA, United States |
 | Eurofins Scientific | [HLO Stagiair(e) Chemie](https://jobs.smartrecruiters.com/Eurofins/744000157085194) | Amersfoort, UT, Netherlands |
 | Eurofins Scientific | [HR Intern (Focus Recruitment &amp; Engagement)](https://jobs.smartrecruiters.com/Eurofins/744000165150386) | Ho Chi Minh, Tan Phu, Vietnam |
+| Eurofins Scientific | [HR-stagiair(e)](https://jobs.smartrecruiters.com/Eurofins/744000167939819) **New** | Oegstgeest, ZH, Netherlands |
 | Eurofins Scientific | [Hbo Stage Chemisch Analist Metalen](https://jobs.smartrecruiters.com/Eurofins/744000167892130) **New** | Amersfoort, UT, Netherlands |
 | Eurofins Scientific | [Human Resources Intern](https://jobs.smartrecruiters.com/Eurofins/744000056630815) | Faridabad, HR, India |
 | Eurofins Scientific | [Ingénieur.e Amélioration Continue en stage](https://jobs.smartrecruiters.com/Eurofins/744000155464508) | Nantes, Pays de la Loire, France |
@@ -1552,13 +1548,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States |
 | Precision AQ | [Medical Writing Intern, Medical Communications](https://job-boards.greenhouse.io/precisionaq/jobs/6236446004) | Remote, United States |
 | Precision AQ | [Summer 2027 Internship, Market Access Consulting](https://job-boards.greenhouse.io/precisionaq/jobs/6205781004) | New York, NY, USA |
-| Veeva Systems | [Associate Consultant (R&amp;D)](https://jobs.lever.co/veeva/e7540220-4364-4ca1-9ce1-f1c68b7c50ff) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Implementation Consultant Intern](https://jobs.lever.co/veeva/bd55ddbb-577f-4961-aeeb-c3736af0b110) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Intern Business Consulting](https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) (recheck posting) | [California - Pleasanton](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · [Massachusetts - Boston](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
-| Veeva Systems | [Intern Technical Consultant](https://jobs.lever.co/veeva/87ae81ed-831f-4bc3-b12b-bf9a77f954c0) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Sales Intern - China Commercial](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) (recheck posting) | Hungary - Budapest · Remote |
+| Veeva Systems | [Associate Consultant (R&amp;D)](https://jobs.lever.co/veeva/e7540220-4364-4ca1-9ce1-f1c68b7c50ff) | China - Shanghai |
+| Veeva Systems | [Implementation Consultant Intern](https://jobs.lever.co/veeva/bd55ddbb-577f-4961-aeeb-c3736af0b110) | China - Shanghai |
+| Veeva Systems | [Intern Business Consulting](https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281) | China - Shanghai |
+| Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) | [California - Pleasanton](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · [Massachusetts - Boston](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
+| Veeva Systems | [Intern Technical Consultant](https://jobs.lever.co/veeva/87ae81ed-831f-4bc3-b12b-bf9a77f954c0) | China - Shanghai |
+| Veeva Systems | [Sales Intern - China Commercial](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) | China - Shanghai |
+| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) | Hungary - Budapest · Remote |
 
 </details>
 
