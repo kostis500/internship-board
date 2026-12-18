@@ -2,7 +2,7 @@ name: Refresh internships
 
 on:
   schedule:
-    - cron: '23 10 * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
