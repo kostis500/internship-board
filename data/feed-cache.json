@@ -40,10 +40,10 @@
         "field": "Technology & AI",
         "first_seen": "2026-12-17",
         "id": "43ffba97-b64a-4c6a-ac13-c803253c9413",
-        "location": "New York, New York",
+        "location": "San Francisco, California",
         "organization": "Notion",
         "remote": true,
-        "title": "Software Engineering Intern, Frontend (Summer 2027)",
+        "title": "Software Engineering Intern, Full Stack (Summer 2027)",
         "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413"
       },
       {
@@ -549,16 +549,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8008645003",
-        "location": "San Francisco, California, United States",
-        "organization": "Affirm",
-        "remote": false,
-        "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
-        "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8011375003",
         "location": "San Francisco, California, United States",
         "organization": "Affirm",
@@ -913,26 +903,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "4704818006",
-        "location": "San Francisco",
-        "organization": "Astranis",
-        "remote": false,
-        "title": "Thermal Intern (Winter 2027)",
-        "url": "https://job-boards.greenhouse.io/astranis/jobs/4704818006"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "4704820006",
-        "location": "San Francisco",
-        "organization": "Astranis",
-        "remote": false,
-        "title": "Thermal Intern (Summer 2027)",
-        "url": "https://job-boards.greenhouse.io/astranis/jobs/4704820006"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "4705214006",
         "location": "San Francisco, CA",
         "organization": "Astranis",
@@ -993,16 +963,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "4705649006",
-        "location": "San Francisco",
-        "organization": "Astranis",
-        "remote": false,
-        "title": "Propulsion Manufacturing Intern (Winter 2027)",
-        "url": "https://job-boards.greenhouse.io/astranis/jobs/4705649006"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "4706025006",
         "location": "San Francisco",
         "organization": "Astranis",
@@ -1029,16 +989,6 @@
         "remote": false,
         "title": "Hardware Test Intern (Winter 2027)",
         "url": "https://job-boards.greenhouse.io/astranis/jobs/4707012006"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "4708417006",
-        "location": "San Francisco",
-        "organization": "Astranis",
-        "remote": false,
-        "title": "RF Hardware Intern (Winter 2027)",
-        "url": "https://job-boards.greenhouse.io/astranis/jobs/4708417006"
       },
       {
         "field": "Space, hardware & robotics",
@@ -3907,12 +3857,32 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
+        "id": "8448331",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, GTM Business Systems & Automation",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448331"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
         "id": "8448489",
         "location": "San Francisco, CA",
         "organization": "Planet",
         "remote": false,
         "title": "Intern, Software Engineer - Enterprise AI",
         "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "8458174",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Electrical Engineer",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174"
       },
       {
         "field": "Space, hardware & robotics",
@@ -3957,6 +3927,26 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
+        "id": "8458485",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Geometric Software Engineer",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "8458605",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Employee Experience",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458605"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
         "id": "8458657",
         "location": "San Francisco, CA",
         "organization": "Planet",
@@ -3977,6 +3967,16 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
+        "id": "8458821",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Edge AI",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
         "id": "8460727",
         "location": "San Francisco, CA",
         "organization": "Planet",
@@ -3993,6 +3993,46 @@
         "remote": false,
         "title": "Intern, Financial Planning & Analysis",
         "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460730"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "8460762",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Human Resources & Tech Enablement",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460762"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "8460869",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Talent Management & Career Growth",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460869"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "8460944",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Total Rewards",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460944"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "8496900",
+        "location": "San Francisco, CA",
+        "organization": "Planet",
+        "remote": false,
+        "title": "Intern, Radiometry Software Engineering - Calibration & Validation",
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900"
       }
     ],
     "since": "2026-12-17"
@@ -4646,6 +4686,16 @@
       {
         "field": "Games & media",
         "first_seen": "2026-12-17",
+        "id": "8347779",
+        "location": "San Mateo, CA, United States",
+        "organization": "Roblox",
+        "remote": false,
+        "title": "[2027] Analytics Data Product Intern",
+        "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779"
+      },
+      {
+        "field": "Games & media",
+        "first_seen": "2026-12-17",
         "id": "8386080",
         "location": "Vancouver, British Columbia, Canada",
         "organization": "Roblox",
@@ -5051,16 +5101,6 @@
       {
         "field": "Technology & AI",
         "first_seen": "2026-12-17",
-        "id": "4730845005",
-        "location": "San Francisco, CA",
-        "organization": "Scale AI",
-        "remote": false,
-        "title": "Software Engineering Intern (Summer 2027)",
-        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
-      },
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
         "id": "4735665005",
         "location": "New York, NY; San Francisco, CA",
         "organization": "Scale AI",
@@ -5086,16 +5126,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8171699",
-        "location": "New York, New York, United States",
-        "organization": "Schonfeld",
-        "remote": false,
-        "title": "2027 Platform Engineering Intern",
-        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171699"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8171703",
         "location": "New York, New York, United States",
         "organization": "Schonfeld",
@@ -5112,6 +5142,16 @@
         "remote": false,
         "title": "2027 Compensation Accounting Intern",
         "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171705"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8172068",
+        "location": "New York, New York, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Equity Middle Office Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8172068"
       },
       {
         "field": "Finance & trading",
@@ -5202,6 +5242,36 @@
         "remote": false,
         "title": "2027 LATAM Investment Analyst Intern",
         "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8485266"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8498226",
+        "location": "Greenwich, Connecticut, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Equity Middle Office Operations Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8498386",
+        "location": "Greenwich, Connecticut, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Quantitative Research Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8498389",
+        "location": "Greenwich, Connecticut, United States",
+        "organization": "Schonfeld",
+        "remote": false,
+        "title": "2027 Software Engineering Intern",
+        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389"
       }
     ],
     "since": "2026-12-17"
@@ -5797,6 +5867,16 @@
         "remote": false,
         "title": "Master's Machine Learning Engineer, Intern",
         "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-17",
+        "id": "8496305",
+        "location": "San Francisco, New York",
+        "organization": "Stripe",
+        "remote": false,
+        "title": "Finance & Strategy Intern",
+        "url": "https://stripe.com/jobs/search?gh_jid=8496305"
       }
     ],
     "since": "2026-12-17"
@@ -6221,16 +6301,6 @@
       {
         "field": "Transportation",
         "first_seen": "2026-12-17",
-        "id": "8223735",
-        "location": "San Francisco, CA, USA",
-        "organization": "Waymo",
-        "remote": false,
-        "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-        "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
         "id": "8227640",
         "location": "Mountain View, CA, USA",
         "organization": "Waymo",
@@ -6465,7 +6535,7 @@
         "location": "Mountain View, CA, USA",
         "organization": "Waymo",
         "remote": false,
-        "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern",
+        "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171"
       },
       {
@@ -6475,7 +6545,7 @@
         "location": "Mountain View, CA, USA",
         "organization": "Waymo",
         "remote": false,
-        "title": "2027 Summer Intern, PhD, Research Scientist Intern",
+        "title": "2027 Summer Intern, PhD, Research Scientist",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719"
       },
       {
@@ -6505,7 +6575,7 @@
         "location": "Mountain View, California, United States",
         "organization": "Waymo",
         "remote": false,
-        "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
+        "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262"
       },
       {
@@ -6632,16 +6702,6 @@
         "remote": false,
         "title": "Data Scientist Intern - 2027",
         "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8268234",
-        "location": "New York, NY, United States",
-        "organization": "Hudson River Trading",
-        "remote": false,
-        "title": "Internship Program Manager",
-        "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8268234"
       }
     ],
     "since": "2026-12-17"
@@ -7547,16 +7607,6 @@
         "remote": false,
         "title": "Industrial Design Intern [Summer 2027]",
         "url": "https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
-        "id": "2e4e91c3-f127-4c5b-9291-b93b8a340a2f",
-        "location": "Foster City, CA",
-        "organization": "Zoox",
-        "remote": false,
-        "title": "Feature Integration Intern [Summer 2027]",
-        "url": "https://jobs.lever.co/zoox/2e4e91c3-f127-4c5b-9291-b93b8a340a2f"
       },
       {
         "field": "Transportation",
@@ -10846,16 +10896,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000160791919",
-        "location": "An Phuoc Commune, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[Bosch HcP – Internship] Digital Quality Management System Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160791919"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000160796760",
         "location": "Elchingen, BY, Germany",
         "organization": "Bosch",
@@ -10942,26 +10982,6 @@
         "remote": false,
         "title": "Academic Internship in Management systems or Computing (f/m/div.)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160895139"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000160938210",
-        "location": "Dallas, TX, United States",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Sales Operations Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160938210"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000160939779",
-        "location": "Watertown, MA, United States",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Sales Operations Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160939779"
       },
       {
         "field": "Space, hardware & robotics",
@@ -12856,16 +12876,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000164741149",
-        "location": "Hallein, Salzburg, Austria",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum in der technischen Projektleitung (w/m/div.) ab Februar 2027",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164741149"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000164766526",
         "location": "Hildesheim, NDS, Germany",
         "organization": "Bosch",
@@ -12976,16 +12986,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000164942159",
-        "location": "Ho Chi Minh, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[EBS] Embedded Engineer Intern (Matlab/Simulink)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164942159"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000164946129",
         "location": "An Phuoc Commune, Dong Nai, Vietnam",
         "organization": "Bosch",
@@ -13012,26 +13012,6 @@
         "remote": false,
         "title": "Praktikum in der Logistik mit Schwerpunkt Inventory Planning Spare Parts",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164961731"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000164965819",
-        "location": "Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[SO] IT Security Governance Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164965819"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000164983569",
-        "location": "Ho Chi Minh, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[BSV] Embedded Test Engineer Intern (Matlab/Simulink)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164983569"
       },
       {
         "field": "Space, hardware & robotics",
@@ -14336,16 +14316,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000166852041",
-        "location": "An Phuoc Commune, Dong Nai, Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[Bosch HcP - Internship] Digitization and Quality Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166852041"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000166875548",
         "location": "Bursa, , Türkiye",
         "organization": "Bosch",
@@ -14562,16 +14532,6 @@
         "remote": false,
         "title": "ESTÁGIO SUPERIOR ENGENHARIA - SOROCABA (36480)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167033129"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000167066028",
-        "location": "Ho Chi Minh, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[QMM] Admin Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167066028"
       },
       {
         "field": "Space, hardware & robotics",
@@ -15016,16 +14976,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000167622126",
-        "location": "Taguig, Metro Manila, Philippines",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship for Batch 2027 (Open for Voluntary Internships)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167622126"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000167624239",
         "location": "Worcester, England, United Kingdom",
         "organization": "Bosch",
@@ -15222,6 +15172,36 @@
         "remote": false,
         "title": "Praktikum in der Digitalisierung und Fertigungsplanung - Intralogistik",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167722669"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "744000167796300",
+        "location": "Marsden Park, NSW, Australia",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Intern - Assistant Accountant",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167796300"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "744000167796589",
+        "location": "An Phuoc Commune, Dong Nai, Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[Bosch HcP - Internship] Digitization and Quality Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167796589"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-17",
+        "id": "744000167811369",
+        "location": "Holzkirchen, BY, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im Bereich Konstruktion und Versuch im Umfeld Lenkung",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167811369"
       }
     ],
     "since": "2026-12-17"
@@ -16367,6 +16347,36 @@
         "remote": false,
         "title": "Internship in Group Internal Audit (IT & Automation)",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000167388599"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "744000167759530",
+        "location": "Lancaster, PA, United States",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Facilities Intern (Mechanical Systems & Preventive Maintenance)",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167759530"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "744000167760234",
+        "location": "Lancaster, PA, United States",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Facilities Intern (Internal Construction & Renovation)",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167760234"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-17",
+        "id": "744000167760689",
+        "location": "Lancaster, PA, United States",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Design & Construction Intern",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167760689"
       }
     ],
     "since": "2026-12-17"

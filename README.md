@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1501 open internships** from 77 organizations · 43 remote · updated Dec 17, 2026
+**1502 open internships** from 77 organizations · 43 remote · updated Dec 17, 2026
 
-[Remote](#remote) (43) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (143) · [Space, hardware & robotics](#space-hardware--robotics) (873) · [Transportation](#transportation) (121) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (31) · [Games & media](#games--media) (33)
+[Remote](#remote) (43) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (143) · [Space, hardware & robotics](#space-hardware--robotics) (872) · [Transportation](#transportation) (119) · [Health & biotech](#health--biotech) (150) · [Energy](#energy) (31) · [Games & media](#games--media) (34)
 
 ## Remote
 
@@ -34,7 +34,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Instacart | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) | United States - Remote |
 | Notion | [Product Design Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | New York, New York · Remote |
 | Notion | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) | San Francisco, California · Remote |
-| Notion | [Software Engineering Intern, Frontend (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | New York, New York · Remote |
+| Notion | [Software Engineering Intern, Full Stack (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | San Francisco, California · Remote |
 | Perplexity | [Internship - Search Backend Infra Engineer](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) | Belgrade · Remote |
 | Pinterest | [Sales Analytics Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8214783) | San Francisco, CA, US; Remote, US |
 | Pinterest | [Solutions Engineer Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8214788) | San Francisco, CA, US; Remote, US |
@@ -169,7 +169,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | MongoDB | [2027 - Tax Intern, New York City](https://www.mongodb.com/careers/job/?gh_jid=8462947) | New York City |
 | Notion | [Product Design Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | New York, New York · Remote |
 | Notion | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) | San Francisco, California · Remote |
-| Notion | [Software Engineering Intern, Frontend (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | New York, New York · Remote |
+| Notion | [Software Engineering Intern, Full Stack (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | San Francisco, California · Remote |
 | Notion | [Software Engineering Intern, iOS (Summer 2027)](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) | New York, New York |
 | Palantir | [Deployment Strategist, Internship](https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0) | Paris, France |
 | Palantir | [Deployment Strategist, Internship - US Government](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e) | Honolulu, HI |
@@ -215,7 +215,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Samsara | [Electrical Engineering Co-Op](https://www.samsara.com/company/careers/roles/8226608?gh_jid=8226608) | San Francisco - SF9 |
 | Samsara | [Software Engineering Internship - London](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) | London - UK2 |
 | Scale AI | [Machine Learning Research Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) | New York, NY; San Francisco, CA |
-| Scale AI | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | [Doha, Qatar](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) · [San Francisco, CA](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) |
+| Scale AI | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | Doha, Qatar |
 | Sierra | [Research Intern](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) | San Francisco, CA |
 | Sierra | [Software Engineer Intern, Agent (London 2027)](https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff) | London |
 | Sierra | [Software Engineer Intern, Agent (Summer 2027)](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) | [San Francisco, CA](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) · [Singapore](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
@@ -252,7 +252,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Company | Internship | Location |
 | --- | --- | --- |
 | Affirm | [Software Engineer Intern (Summer 2027), Early Career](https://job-boards.greenhouse.io/affirm/jobs/8011590003) | San Francisco, California, United States |
-| Affirm | [Software Engineer Intern - Machine Learning (Summer 2027), Early Career](https://job-boards.greenhouse.io/affirm/jobs/8008645003) | San Francisco, California, United States |
 | Brex | [Software Engineer, Internship - 2027](https://www.brex.com/careers/8935242002?gh_jid=8935242002) | São Paulo, São Paulo, Brazil |
 | Carta | [Marketing Intern](https://job-boards.greenhouse.io/carta/jobs/8154341003) | Singapore |
 | Coinbase | [Analytics Engineer Intern](https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471) | Hybrid - New York, NY |
@@ -276,7 +275,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Hudson River Trading | [Algorithm Development (Quant Research &amp; Trading) PhD Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837) | London, United Kingdom; New York, NY, United States; Singapore |
 | Hudson River Trading | [Data Scientist Intern - 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369) | London, United Kingdom; New York, NY, United States |
 | Hudson River Trading | [Hardware Engineer Internship - Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7899574) | New York, NY, United States |
-| Hudson River Trading | [Internship Program Manager](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8268234) | New York, NY, United States |
 | Hudson River Trading | [Software Engineering Internship (C++ or Python) – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore |
 | IMC Trading | [Deep Learning Research Intern - 2027 - Sydney](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101) | Sydney, Australia |
 | IMC Trading | [Deep Learning Research Intern - Summer 2027 - Amsterdam](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) | Amsterdam, Netherlands |
@@ -348,11 +346,12 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Schonfeld | [2027 Core Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8172070) | [Miami, Florida, United States](https://job-boards.greenhouse.io/schonfeld/jobs/8172070) · [Singapore, Central, Singapore](https://job-boards.greenhouse.io/schonfeld/jobs/8346893) |
 | Schonfeld | [2027 Cybersecurity Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) | New York, New York, United States |
 | Schonfeld | [2027 Enterprise Data Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356741) | Singapore, Central, Singapore |
-| Schonfeld | [2027 Equity Middle Office Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346895) | Hong Kong, Hong Kong |
+| Schonfeld | [2027 Equity Middle Office Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346895) | [Hong Kong, Hong Kong](https://job-boards.greenhouse.io/schonfeld/jobs/8346895) · [New York, New York, United States](https://job-boards.greenhouse.io/schonfeld/jobs/8172068) |
+| Schonfeld | [2027 Equity Middle Office Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) | Greenwich, Connecticut, United States |
 | Schonfeld | [2027 LATAM Investment Analyst Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8485266) | São Paulo, Brazil |
-| Schonfeld | [2027 Platform Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171699) | New York, New York, United States |
 | Schonfeld | [2027 Quantitative C++ Developer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) | Hong Kong, Hong Kong |
-| Schonfeld | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) | [Hong Kong, Hong Kong](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) · [Singapore, Central, Singapore](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) |
+| Schonfeld | [2027 Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | Greenwich, Connecticut, United States |
+| Schonfeld | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) | [Greenwich, Connecticut, United States](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) · [Hong Kong, Hong Kong](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) · [Singapore, Central, Singapore](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) |
 | Schonfeld | [2027 Systematic COO Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8244307) | Hong Kong, Hong Kong |
 | Sezzle | [Graphic Design Intern](https://job-boards.greenhouse.io/sezzle/jobs/8195954003) | [Argentina](https://job-boards.greenhouse.io/sezzle/jobs/8195954003) · [Bogota, Colombia](https://job-boards.greenhouse.io/sezzle/jobs/8003784003) · [Brazil](https://job-boards.greenhouse.io/sezzle/jobs/8195951003) · [Mexico](https://job-boards.greenhouse.io/sezzle/jobs/8195952003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/8040652003) |
 | Sezzle | [Human Resources Intern (Colombia)](https://job-boards.greenhouse.io/sezzle/jobs/6229823003) | Colombia, Remote |
@@ -366,6 +365,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Sezzle | [Software Engineer Intern](https://job-boards.greenhouse.io/sezzle/jobs/6233081003) | [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/6233081003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/7906408003) |
 | Sezzle | [Talent Acquisition Intern (Practicante de Talento Humano)](https://job-boards.greenhouse.io/sezzle/jobs/7712139003) | Colombia, Remote |
 | Stripe | [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291) | [New York, Seattle, South San Francisco HQ](https://stripe.com/jobs/search?gh_jid=8194291) · [Toronto](https://stripe.com/jobs/search?gh_jid=8194287) |
+| Stripe | [Finance &amp; Strategy Intern](https://stripe.com/jobs/search?gh_jid=8496305) | San Francisco, New York |
 | Stripe | [Financial Data Analyst Intern, Technical Operations](https://stripe.com/jobs/search?gh_jid=8186442) | Singapore |
 | Stripe | [High School Internship, Software Engineering (Summer 2027)](https://stripe.com/jobs/search?gh_jid=8241260) | Seattle, San Francisco |
 | Stripe | [Master&#x27;s Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074) | [San Francisco, New York City, Seattle](https://stripe.com/jobs/search?gh_jid=8333074) · [Toronto](https://stripe.com/jobs/search?gh_jid=8333122) |
@@ -402,7 +402,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Formlabs | [Business Systems Engineer Intern (Summer 2027)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | Somerville, MA |
 | Planet | [Intern, Communications](https://job-boards.greenhouse.io/planetlabs/jobs/8458370) | San Francisco, CA |
 
-<details><summary>868 more</summary>
+<details><summary>867 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -432,15 +432,11 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Astranis | [Power Electronics Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706427006) | San Francisco |
 | Astranis | [Procurement Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4725805006) | San Francisco |
 | Astranis | [Propulsion Manufacturing Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705648006) | San Francisco |
-| Astranis | [Propulsion Manufacturing Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705649006) | San Francisco |
 | Astranis | [Propulsion Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705640006) | San Francisco |
-| Astranis | [RF Hardware Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4708417006) | San Francisco |
 | Astranis | [Radiation Effects Engineer Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704335006) | San Francisco |
 | Astranis | [Software Engineer - Enterprise Systems Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705610006) | San Francisco, CA |
 | Astranis | [Software Engineer Backend Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705214006) | San Francisco, CA |
 | Astranis | [Supplier Quality Engineer Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4715989006) | San Francisco |
-| Astranis | [Thermal Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704820006) | San Francisco |
-| Astranis | [Thermal Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704818006) | San Francisco |
 | Bosch | [2026 Internship, SAP S/4HANA Transformation Project Coordinator (AmaP/ICO)](https://jobs.smartrecruiters.com/BoschGroup/744000142837878) | Amata City Rayong Industrial Estate, Amata City Rayong Industrial Estate, Thailand |
 | Bosch | [A.I. Integration Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) | Albion, IN, United States |
 | Bosch | [AI &amp; Cloud Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159889329) | Sofia, Bosch Digital, Sofia City Province, Bulgaria |
@@ -540,6 +536,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [IT infrastruktúra gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000165075879) | Budapest, , Hungary |
 | Bosch | [Industrial Engineering Internship 2027 (AmaP/BPS)](https://jobs.smartrecruiters.com/BoschGroup/744000161018189) | Amata City Rayong Industrial Estate, RAYONG, Thailand |
 | Bosch | [Industrial Trainees for Industrial Engineering and Lean Function](https://jobs.smartrecruiters.com/BoschGroup/743999780507266) | PULAU PINANG, Pulau Pinang, Malaysia |
+| Bosch | [Intern - Assistant Accountant](https://jobs.smartrecruiters.com/BoschGroup/744000167796300) | Marsden Park, NSW, Australia |
 | Bosch | [Intern - Logistics (local to Lincolnton NC area)](https://jobs.smartrecruiters.com/BoschGroup/744000162379832) | Lincolnton, NC, United States |
 | Bosch | [Intern in Logistics Department](https://jobs.smartrecruiters.com/BoschGroup/743999802403760) | Šimanovci, Vojvodina, Serbia |
 | Bosch | [Intern – Control Systems Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166550129) | Clayton, VIC, Australia |
@@ -625,7 +622,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Internship Plant Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000097253380) | Tienen, Vlaams Gewest, Belgium |
 | Bosch | [Internship Product Management Chassis](https://jobs.smartrecruiters.com/BoschGroup/744000166930595) | Karlsruhe, BW, Germany |
 | Bosch | [Internship Venture Capital Investment Analysis – Deep Tech](https://jobs.smartrecruiters.com/BoschGroup/744000166474942) | Frankfurt am Main, HE, Germany |
-| Bosch | [Internship for Batch 2027 (Open for Voluntary Internships)](https://jobs.smartrecruiters.com/BoschGroup/744000167622126) | Taguig, Metro Manila, Philippines |
 | Bosch | [Internship for Computer/IT/Software/Data Science](https://jobs.smartrecruiters.com/BoschGroup/743999863202281) | Bayan Lepas, Penang, Malaysia |
 | Bosch | [Internship for Mechanical / Manufacturing / Electronic Engineering](https://jobs.smartrecruiters.com/BoschGroup/743999918633583) | Bayan Lepas, Pulau Pinang, Malaysia |
 | Bosch | [Internship for Mobility Solutions, Purchasing - Technology &amp; AI (M/BDO4-PU) - (6 months)](https://jobs.smartrecruiters.com/BoschGroup/744000165931574) | Hong Kong, Hong Kong, China |
@@ -916,6 +912,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum im Bereich Industrial Design](https://jobs.smartrecruiters.com/BoschGroup/744000161450859) | Leinfelden-Echterdingen, BW, Germany |
 | Bosch | [Praktikum im Bereich Interne Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000163501454) | Reutlingen, BW, Germany |
 | Bosch | [Praktikum im Bereich IoT, Software &amp; GenAI (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167176000) | München, BY, Germany |
+| Bosch | [Praktikum im Bereich Konstruktion und Versuch im Umfeld Lenkung](https://jobs.smartrecruiters.com/BoschGroup/744000167811369) | Holzkirchen, BY, Germany |
 | Bosch | [Praktikum im Bereich Logistik und Supply Chain – Packmittelmanagement, Prozessoptimierung](https://jobs.smartrecruiters.com/BoschGroup/744000159854909) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum im Bereich Logistik-Qualität](https://jobs.smartrecruiters.com/BoschGroup/744000155729010) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum im Bereich Manufacturing IT / AI](https://jobs.smartrecruiters.com/BoschGroup/744000166422634) | Stuttgart, BW, Germany |
@@ -1000,7 +997,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum in der automatisierten Erprobung von Wärmepumpen-Steuergeräten](https://jobs.smartrecruiters.com/BoschGroup/744000165924799) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung](https://jobs.smartrecruiters.com/BoschGroup/744000167218499) | Reutlingen, BW, Germany |
 | Bosch | [Praktikum in der internationalen Fertigungskoordination im Bereich der Bosch Bremssysteme](https://jobs.smartrecruiters.com/BoschGroup/744000148923429) | Immenstadt im Allgäu, BY, Germany |
-| Bosch | [Praktikum in der technischen Projektleitung (w/m/div.) ab Februar 2027](https://jobs.smartrecruiters.com/BoschGroup/744000164741149) | Hallein, Salzburg, Austria |
 | Bosch | [Praktikum oder Masterarbeit im Bereich NVH und Strukturdynamik-Simulation von Axialkolbenpumpen](https://jobs.smartrecruiters.com/BoschGroup/744000163160304) | Horb am Neckar, BW, Germany |
 | Bosch | [Praktikum – Produkt- und Projektmanagement REF295388E](https://jobs.smartrecruiters.com/BoschGroup/744000146901714) | Solothurn/Zuchwil, SO, Switzerland |
 | Bosch | [Praktikum – Projektmanagement Einkauf Power Tools Accessories REF297531B](https://jobs.smartrecruiters.com/BoschGroup/744000152921319) | Solothurn/Zuchwil, , Switzerland |
@@ -1037,7 +1033,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Sales Engineer (OEM) Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148251949) | Vernon Hills, IL, United States |
 | Bosch | [Sales Engineer/Commercial Management Intern](https://jobs.smartrecruiters.com/BoschGroup/744000155206909) | [Denham, England, United Kingdom](https://jobs.smartrecruiters.com/BoschGroup/744000155206909) · [Denham, England, United Kingdom](https://jobs.smartrecruiters.com/BoschGroup/744000155221154) |
 | Bosch | [Sales Intern](https://jobs.smartrecruiters.com/BoschGroup/744000162130342) | [Plymouth, MI, United States](https://jobs.smartrecruiters.com/BoschGroup/744000162130342) · [Vernon Hills, IL, United States](https://jobs.smartrecruiters.com/BoschGroup/744000148250504) |
-| Bosch | [Sales Operations Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160938210) | [Dallas, TX, United States](https://jobs.smartrecruiters.com/BoschGroup/744000160938210) · [Watertown, MA, United States](https://jobs.smartrecruiters.com/BoschGroup/744000160939779) |
 | Bosch | [Sales Support Internship](https://jobs.smartrecruiters.com/BoschGroup/744000166448719) | Torino, Piemonte, Italy |
 | Bosch | [Scalable Firmware Update Systems Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166268159) | Pittsburgh, PA, United States |
 | Bosch | [Service Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148246120) | Lincolnshire, IL, United States |
@@ -1098,8 +1093,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;BGSV/PJ-TE&#93; Project Management Assistant Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164494669) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;BST&#93; Embedded Software Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165018169) | Hanoi, , Vietnam |
 | Bosch | [&#91;BSV&#93; Embedded Software Intern (C/C++, Modeling Language)](https://jobs.smartrecruiters.com/BoschGroup/744000163812900) | Hanoi, , Vietnam |
-| Bosch | [&#91;BSV&#93; Embedded Test Engineer Intern (Matlab/Simulink)](https://jobs.smartrecruiters.com/BoschGroup/744000164983569) | Ho Chi Minh, , Vietnam |
-| Bosch | [&#91;Bosch HcP - Internship&#93; Digitization and Quality Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166852041) | An Phuoc Commune, Dong Nai, Vietnam |
+| Bosch | [&#91;Bosch HcP - Internship&#93; Digitization and Quality Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167796589) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; General Affairs Intern](https://jobs.smartrecruiters.com/BoschGroup/744000161409674) | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Preventive Maintenance Planning Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160528589) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Problem Solving Admin Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164946129) | An Phuoc Commune, Dong Nai, Vietnam |
@@ -1113,7 +1107,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch HcP - Internship&#93; Talent Acquisition Intern](https://jobs.smartrecruiters.com/BoschGroup/744000158655699) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Administrative Support Intern](https://jobs.smartrecruiters.com/BoschGroup/744000162228021) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Civil Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000157952619) | An Phuoc Commune, Dong Nai, Vietnam |
-| Bosch | [&#91;Bosch HcP – Internship&#93; Digital Quality Management System Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160791919) | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Facility Management Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165899390) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Health – Safety – Environment Intern](https://jobs.smartrecruiters.com/BoschGroup/744000158218399) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Production Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159777230) | An Phuoc Commune, , Vietnam |
@@ -1122,7 +1115,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Simulation Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159548369) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Technical Documentation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148380925) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;CTG&#93; Financial Data Analyst Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163802249) | Hồ Chí Minh, Tân Binh, Vietnam |
-| Bosch | [&#91;EBS&#93; Embedded Engineer Intern (Matlab/Simulink)](https://jobs.smartrecruiters.com/BoschGroup/744000164942159) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;EDA&#93; Intern for Embedded Software](https://jobs.smartrecruiters.com/BoschGroup/744000143758952) | Hanoi, , Vietnam |
 | Bosch | [&#91;EET&#93; Digital Marketing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000136452010) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;EMN&#93; Internship – Automotive Hardware Penetration Testing](https://jobs.smartrecruiters.com/BoschGroup/744000144233170) | Ho Chi Minh, , Vietnam |
@@ -1148,9 +1140,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Internship&#93; Sales Intern](https://jobs.smartrecruiters.com/BoschGroup/744000149764269) | Hà Nội, , Vietnam |
 | Bosch | [&#91;Internship&#93; Sales Planning Support Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900529) | Thu Duc City, , Vietnam |
 | Bosch | [&#91;Internship&#93; Sales Planning Support Intern (Japanese speaking)](https://jobs.smartrecruiters.com/BoschGroup/744000159340712) | Thu Duc City, , Vietnam |
-| Bosch | [&#91;QMM&#93; Admin Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167066028) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;QMM&#93; Quality Assurance Admin Intern (Power BI)](https://jobs.smartrecruiters.com/BoschGroup/744000165912789) | Ho Chi Minh, , Vietnam |
-| Bosch | [&#91;SO&#93; IT Security Governance Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164965819) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
 | Bosch | [&#91;SO&#93; Intern Software Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000129654279) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
 | Bosch | [&#91;SO&#93; Product Legal Analysis Intern](https://jobs.smartrecruiters.com/BoschGroup/744000152062849) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
 | Bosch | [&#91;SO&#93; Project Management Intern (EN)](https://jobs.smartrecruiters.com/BoschGroup/744000163810359) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
@@ -1206,12 +1196,21 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Formlabs | [Technology Operations Intern (Summer 2027)](https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614) | Somerville, MA |
 | Formlabs | [Video Content Creator Intern (Summer 2027)](https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549) | Somerville, MA |
 | Planet | [Intern, Content Marketing (Customer Storytelling)](https://job-boards.greenhouse.io/planetlabs/jobs/8460727) | San Francisco, CA |
+| Planet | [Intern, Edge AI](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA |
+| Planet | [Intern, Electrical Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | San Francisco, CA |
+| Planet | [Intern, Employee Experience](https://job-boards.greenhouse.io/planetlabs/jobs/8458605) | San Francisco, CA |
 | Planet | [Intern, Finance &amp; Accounting](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) | [San Francisco, CA](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) · [San Francisco, CA](https://job-boards.greenhouse.io/planetlabs/jobs/8458747) |
 | Planet | [Intern, Financial Planning &amp; Analysis](https://job-boards.greenhouse.io/planetlabs/jobs/8460730) | San Francisco, CA |
+| Planet | [Intern, GTM Business Systems &amp; Automation](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) | San Francisco, CA |
+| Planet | [Intern, Geometric Software Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) | San Francisco, CA |
+| Planet | [Intern, Human Resources &amp; Tech Enablement](https://job-boards.greenhouse.io/planetlabs/jobs/8460762) | San Francisco, CA |
 | Planet | [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) | San Francisco, CA |
 | Planet | [Intern, Machine Learning &amp; AI](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) | San Francisco, CA |
+| Planet | [Intern, Radiometry Software Engineering - Calibration &amp; Validation](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | San Francisco, CA |
 | Planet | [Intern, Software Engineer - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | San Francisco, CA |
 | Planet | [Intern, Space Operations - Collection Planning](https://job-boards.greenhouse.io/planetlabs/jobs/8458225) | San Francisco, CA |
+| Planet | [Intern, Talent Management &amp; Career Growth](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) | San Francisco, CA |
+| Planet | [Intern, Total Rewards](https://job-boards.greenhouse.io/planetlabs/jobs/8460944) | San Francisco, CA |
 | Rocket Lab | [Additive Manufacturing Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) | Long Beach, CA |
 | Rocket Lab | [Business Development Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) | Toronto, CAN |
 | Rocket Lab | [Electrical Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) | [Long Beach, CA](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) · [Pasadena, CA](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) · [Toronto, CAN](https://job-boards.greenhouse.io/rocketlab/jobs/7990043003) |
@@ -1286,7 +1285,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Mountain View, California, United States |
 | Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA |
 
-<details><summary>117 more</summary>
+<details><summary>115 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1354,12 +1353,12 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, MBA, Salesforce Product Owner](https://careers.withwaymo.com/jobs?gh_jid=8198582) | Los Angeles, California, United States |
 | Waymo | [2027 Summer Intern, MBA, Strategic Finance](https://careers.withwaymo.com/jobs?gh_jid=8197014) | San Francisco, California, United States |
 | Waymo | [2027 Summer Intern, MS/PhD, Conflict Behavior](https://careers.withwaymo.com/jobs?gh_jid=8210138) | Mountain View, California |
-| Waymo | [2027 Summer Intern, MS/PhD, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8223735) | San Francisco, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations](https://careers.withwaymo.com/jobs?gh_jid=8243556) | [Mountain View, CA, USA](https://careers.withwaymo.com/jobs?gh_jid=8243556) · [San Francisco, CA, USA](https://careers.withwaymo.com/jobs?gh_jid=8304574) |
 | Waymo | [2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction](https://careers.withwaymo.com/jobs?gh_jid=8279620) | Mountain View, CA, USA |
+| Waymo | [2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)](https://careers.withwaymo.com/jobs?gh_jid=8358262) | Mountain View, California, United States |
 | Waymo | [2027 Summer Intern, MS/PhD, Research, Perception Foundation Models](https://careers.withwaymo.com/jobs?gh_jid=8257801) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Semantics](https://careers.withwaymo.com/jobs?gh_jid=8244128) | Mountain View, California, USA |
-| Waymo | [2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern](https://careers.withwaymo.com/jobs?gh_jid=8319171) | Mountain View, CA, USA |
+| Waymo | [2027 Summer Intern, MS/PhD, Sensor Performance Engineer](https://careers.withwaymo.com/jobs?gh_jid=8319171) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency](https://careers.withwaymo.com/jobs?gh_jid=8287385) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform](https://careers.withwaymo.com/jobs?gh_jid=8240198) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel &amp; Machine Learning](https://careers.withwaymo.com/jobs?gh_jid=8233746) | Mountain View, CA, USA |
@@ -1367,7 +1366,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8221851) | Mountain View, California, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation](https://careers.withwaymo.com/jobs?gh_jid=8471060) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8458009) | Mountain View, California |
-| Waymo | [2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)](https://careers.withwaymo.com/jobs?gh_jid=8358262) | Mountain View, California, United States |
 | Waymo | [2027 Summer Intern, PhD, AI Foundations - Recipes](https://careers.withwaymo.com/jobs?gh_jid=8306841) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Data Science](https://careers.withwaymo.com/jobs?gh_jid=8221956) | Mountain View, CA, USA; San Francisco, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223) | Mountain View, California, USA |
@@ -1376,7 +1374,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training](https://careers.withwaymo.com/jobs?gh_jid=8283558) | Mountain View, California, United States |
 | Waymo | [2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction](https://careers.withwaymo.com/jobs?gh_jid=8237997) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Machine Learning, Planning/Prediction](https://careers.withwaymo.com/jobs?gh_jid=8262154) | Mountain View, CA, USA |
-| Waymo | [2027 Summer Intern, PhD, Research Scientist Intern](https://careers.withwaymo.com/jobs?gh_jid=8337719) | Mountain View, CA, USA |
+| Waymo | [2027 Summer Intern, PhD, Research Scientist](https://careers.withwaymo.com/jobs?gh_jid=8337719) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research Scientist, Foundation Models](https://careers.withwaymo.com/jobs?gh_jid=8227640) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research Scientist, Visual Reasoning](https://careers.withwaymo.com/jobs?gh_jid=8292367) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research, Behavior Post-training](https://careers.withwaymo.com/jobs?gh_jid=8289816) | Mountain View, CA, USA; San Francisco, CA, USA |
@@ -1390,7 +1388,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics](https://careers.withwaymo.com/jobs?gh_jid=8197899) | Mountain View, CA, USA |
 | Zoox | [Data Science Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) | Foster City, CA |
 | Zoox | [Data Scientist Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) | Foster City, CA |
-| Zoox | [Feature Integration Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/2e4e91c3-f127-4c5b-9291-b93b8a340a2f) | Foster City, CA |
 | Zoox | [Hardware Engineer Intern, Manufacturing Operations &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) | Foster City, CA |
 | Zoox | [Hardware Engineer Intern, Vehicle Development &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) | Foster City, CA |
 | Zoox | [Hardware Engineer Intern, Vehicle Systems &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) | Foster City, CA |
@@ -1420,7 +1417,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | General Proximity | [Research Associate Intern, Assay Development &amp; Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | San Francisco, CA |
 | Ginkgo Bioworks | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts |
 
-<details><summary>142 more</summary>
+<details><summary>145 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1441,10 +1438,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Eurofins Scientific | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167030169) | [Lancaster, PA, United States](https://jobs.smartrecruiters.com/Eurofins/744000167030169) · [Lancaster, PA, United States](https://jobs.smartrecruiters.com/Eurofins/744000167039619) |
 | Eurofins Scientific | [Chemistry Method Development &amp; Validation Intern](https://jobs.smartrecruiters.com/Eurofins/744000167013696) | Lancaster, PA, United States |
 | Eurofins Scientific | [Customer Service Internship](https://jobs.smartrecruiters.com/Eurofins/743999708302550) | Madrid, Community of Madrid, Spain |
+| Eurofins Scientific | [Design &amp; Construction Intern](https://jobs.smartrecruiters.com/Eurofins/744000167760689) | Lancaster, PA, United States |
 | Eurofins Scientific | [Digital Marketing Internship](https://jobs.smartrecruiters.com/Eurofins/743999837827248) | Bordeaux, Nouvelle-Aquitaine, France |
 | Eurofins Scientific | [Estagiário de Nutrição](https://jobs.smartrecruiters.com/Eurofins/743999777752196) | São Paulo, SP, Brazil |
 | Eurofins Scientific | [Estágio Curricular / Estágio de Verão](https://jobs.smartrecruiters.com/Eurofins/744000149804174) | Paredes, Porto District, Portugal |
 | Eurofins Scientific | [Estágio Laboratório](https://jobs.smartrecruiters.com/Eurofins/744000163707863) | Indaiatuba, SP, Brazil |
+| Eurofins Scientific | [Facilities Intern (Internal Construction &amp; Renovation)](https://jobs.smartrecruiters.com/Eurofins/744000167760234) | Lancaster, PA, United States |
+| Eurofins Scientific | [Facilities Intern (Mechanical Systems &amp; Preventive Maintenance)](https://jobs.smartrecruiters.com/Eurofins/744000167759530) | Lancaster, PA, United States |
 | Eurofins Scientific | [HBO Meewerkstage Chemische Analyse Metalen](https://jobs.smartrecruiters.com/Eurofins/744000164313565) | Amersfoort, UT, Netherlands |
 | Eurofins Scientific | [HLO Stagiair(e) Chemie](https://jobs.smartrecruiters.com/Eurofins/744000157085194) | Amersfoort, UT, Netherlands |
 | Eurofins Scientific | [HR Intern (Focus Recruitment &amp; Engagement)](https://jobs.smartrecruiters.com/Eurofins/744000165150386) | Ho Chi Minh, Tan Phu, Vietnam |
@@ -1620,9 +1620,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Epic Games | [AI Programmer Intern](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) | Cary,North Carolina,United States |
 | Hasbro | [2027 Summer Finance Internships](https://job-boards.greenhouse.io/hasbro/jobs/4470038009) | Boston, Massachusetts, United States; Renton, Washington, United States |
 | Riot Games | [Animation Art Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855) | Los Angeles, USA |
-| Roblox | [&#91;2027&#93; Applied Scientist - PhD Intern](https://careers.roblox.com/jobs/8242621?gh_jid=8242621) | San Mateo, CA, United States |
+| Roblox | [&#91;2027&#93; Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | San Mateo, CA, United States |
 
-<details><summary>28 more</summary>
+<details><summary>29 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1650,6 +1650,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Riot Games | [Rendering Technical Art Intern, League of Legends - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830) | Los Angeles, USA |
 | Riot Games | [Social Media Manager Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356358?gh_jid=8356358) | Los Angeles, USA |
 | Riot Games | [Technical Game Design Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) | Los Angeles, USA |
+| Roblox | [&#91;2027&#93; Applied Scientist - PhD Intern](https://careers.roblox.com/jobs/8242621?gh_jid=8242621) | San Mateo, CA, United States |
 | Roblox | [&#91;2027&#93; Data Scientist - PhD Intern](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) | San Mateo, CA, United States |
 | Roblox | [&#91;Summer 2027 Canada&#93; Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Vancouver, British Columbia, Canada |
 | Twitch | [Undergrad Software Engineering Intern (Grad Year: Spring 2028)](https://job-boards.greenhouse.io/twitch/jobs/8886748002) | San Francisco, CA |
