@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1491 open internships** from 77 organizations · 40 remote · 36 new this week · updated Dec 18, 2026
+**1489 open internships** from 77 organizations · 39 remote · 37 new this week · updated Dec 18, 2026
 
-[Remote](#remote) (40) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (144) · [Finance & trading](#finance--trading) (141) · [Space, hardware & robotics](#space-hardware--robotics) (863) · [Transportation](#transportation) (122) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (32) · [Games & media](#games--media) (32)
+[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (144) · [Finance & trading](#finance--trading) (141) · [Space, hardware & robotics](#space-hardware--robotics) (863) · [Transportation](#transportation) (120) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (32) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -22,7 +22,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
 | Instacart | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | United States - Remote |
 
-<details><summary>35 more</summary>
+<details><summary>34 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -35,7 +35,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Notion | [Software Engineering Intern, Full Stack (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | San Francisco, California · Remote |
 | Perplexity | [Internship - Search Backend Infra Engineer](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) | Belgrade · Remote |
 | Pinterest | [Sales Analytics Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8214783) | San Francisco, CA, US; Remote, US |
-| Pinterest | [Solutions Engineer Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8214788) | San Francisco, CA, US; Remote, US |
 | Pinterest | [UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) | Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US |
 | Precision AQ | [Medical Writing Intern, Medical Communications](https://job-boards.greenhouse.io/precisionaq/jobs/6236446004) | Remote, United States |
 | Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | New York, NY (HQ) · Remote |
@@ -79,11 +78,11 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) **New** | [Hybrid](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) · [Hybrid](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
 | Verkada | [Product Design Mechanical Engineer (Summer Co-op)](https://job-boards.greenhouse.io/verkada/jobs/5326620007) **New** | San Mateo, CA United States |
 | Airbnb | [Brand Marketing Intern, France](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) | Paris, France |
 | Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) | [Reykjavík](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) · [Vancouver, BC](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) · [Warsaw](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | BEES | [Logistics Intern](https://job-boards.greenhouse.io/bees/jobs/8963693002) | São Paulo, São Paulo, Brazil |
-| Celonis | [Graduated Internship Global Customer Transformation (12 months)](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003) | Madrid, Spain |
 
 <details><summary>139 more</summary>
 
@@ -100,6 +99,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | BEES | [Marketplace Intern](https://job-boards.greenhouse.io/bees/jobs/8963698002) | São Paulo, São Paulo, Brazil |
 | BEES | [Product &amp; Transformation Intern](https://job-boards.greenhouse.io/bees/jobs/8963701002) | São Paulo, São Paulo, Brazil |
 | BEES | [Technical Account Intern](https://job-boards.greenhouse.io/bees/jobs/8961903002) | São Paulo, São Paulo, Brazil |
+| Celonis | [Graduated Internship Global Customer Transformation (12 months)](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003) | Madrid, Spain |
 | Celonis | [Intern AI &amp; Management Consulting (Agentic Customer Journey)](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) | Madrid, Spain |
 | Celonis | [Intern AI &amp; Management Consulting (Value Engineering)](https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003) | Paris, France |
 | Celonis | [Intern AI Solutions &amp; Value Engineering (Agentic Customer Journey)](https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003) | Madrid, Spain |
@@ -204,7 +204,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Pinterest | [Software Engineering Intern 2027 (Dublin)](https://www.pinterestcareers.com/jobs/?gh_jid=8138034) | Dublin, IE |
 | Pinterest | [Software Engineering Intern 2027 (Toronto)](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) | Toronto, ON, CA |
 | Pinterest | [Software Engineering Intern 2027 (Zurich)](https://www.pinterestcareers.com/jobs/?gh_jid=8214745) | Zurich, CH |
-| Pinterest | [Solutions Engineer Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8214788) | San Francisco, CA, US; Remote, US |
 | Pinterest | [UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) | Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US |
 | Samsara | [Electrical Engineering Co-Op](https://www.samsara.com/company/careers/roles/8226608?gh_jid=8226608) | San Francisco - SF9 |
 | Samsara | [Software Engineering Internship - London](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) | London - UK2 |
@@ -1265,10 +1264,10 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | --- | --- | --- |
 | Lucid Motors | [AME Intern - Powertrain](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) **New** | Phoenix, AZ |
 | Lyft | [Applied Scientist Intern, PhD (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | San Francisco, CA |
-| Waymo | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Mountain View, California, United States |
+| Waymo | [2027 Summer Intern, BS/MS, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Mountain View, California |
 | Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA |
 
-<details><summary>118 more</summary>
+<details><summary>116 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1331,7 +1330,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Lyft | [Stagiaire en ingénierie d&#x27;industrialisation (été 2027)](https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002) | Longueuil, Canada |
 | Lyft | [Stagiaire en ingénierie de la qualité terrain, matériel (été 2027)](https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002) | Longueuil, Canada |
 | Lyft | [UX Research Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) | Toronto, Canada |
-| Waymo | [2027 Summer Intern, BS/MS, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Mountain View, California |
 | Waymo | [2027 Summer Intern, BS/MS, Software Engineer, Multiverse](https://careers.withwaymo.com/jobs?gh_jid=8350832) | San Francisco, California, USA |
 | Waymo | [2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra](https://careers.withwaymo.com/jobs?gh_jid=8257205) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MBA, Operations Planning](https://careers.withwaymo.com/jobs?gh_jid=8165014) | San Francisco, California, United States |
@@ -1380,7 +1378,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Zoox | [Information Technology &amp; Applications Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) | Foster City, CA |
 | Zoox | [PhD Data Scientist Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) | Foster City, CA |
 | Zoox | [PhD Software Engineer Intern, Autonomy Software &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877) | Foster City, CA |
-| Zoox | [Process Improvement Intern Automation &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) | Foster City, CA |
 | Zoox | [Process Improvement Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) | Foster City, CA |
 | Zoox | [Safety Reporting Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) | Foster City, CA |
 | Zoox | [Service Designer Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) | Foster City, CA |
