@@ -650,6 +650,26 @@
         "remote": false,
         "title": "Legal Intern, General Counsel",
         "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-21",
+        "id": "8501658",
+        "location": "United States",
+        "organization": "Airbnb",
+        "remote": false,
+        "title": "Legal Intern, Policy",
+        "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-21",
+        "id": "8506861",
+        "location": "San Francisco, CA",
+        "organization": "Airbnb",
+        "remote": false,
+        "title": "Data Science Intern, Guest & Host (PhD)",
+        "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
       }
     ],
     "since": "2026-12-17"
@@ -919,16 +939,6 @@
         "remote": false,
         "title": "Mission Applications Intern (Winter 2027)",
         "url": "https://job-boards.greenhouse.io/astranis/jobs/4705599006"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "4705610006",
-        "location": "San Francisco, CA",
-        "organization": "Astranis",
-        "remote": false,
-        "title": "Software Engineer - Enterprise Systems Intern (Summer 2027)",
-        "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006"
       },
       {
         "field": "Space, hardware & robotics",
@@ -1428,16 +1438,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8175471",
-        "location": "Hybrid - New York, NY",
-        "organization": "Coinbase",
-        "remote": false,
-        "title": "Analytics Engineer Intern",
-        "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8175510",
         "location": "Hybrid - New York, NY",
         "organization": "Coinbase",
@@ -1705,16 +1705,6 @@
   },
   "greenhouse/drweng": {
     "jobs": [
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "7668776",
-        "location": "Chicago, Illinois",
-        "organization": "DRW",
-        "remote": false,
-        "title": "Quantitative Trading Analyst Intern",
-        "url": "https://job-boards.greenhouse.io/drweng/jobs/7668776"
-      },
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
@@ -2023,16 +2013,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "8186604",
-        "location": "Somerville, MA",
-        "organization": "Formlabs",
-        "remote": false,
-        "title": "Manufacturing Engineering Intern (Summer 2027)",
-        "url": "https://careers.formlabs.com/job/8186604/apply/?gh_jid=8186604"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "8186619",
         "location": "Somerville, MA",
         "organization": "Formlabs",
@@ -2269,6 +2249,16 @@
         "remote": false,
         "title": "Industrial Design Intern (Summer 2027)",
         "url": "https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "8488495",
+        "location": "Somerville, MA",
+        "organization": "Formlabs",
+        "remote": false,
+        "title": "Talent Brand Intern (Summer 2027)",
+        "url": "https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495"
       }
     ],
     "since": "2026-12-17"
@@ -2748,6 +2738,16 @@
         "remote": false,
         "title": "Intern, AI Strategy and Value Realization, Summer 2027",
         "url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-21",
+        "id": "5290811007",
+        "location": "Phoenix, AZ",
+        "organization": "Lucid Motors",
+        "remote": false,
+        "title": "AME Intern - Logistics Engineering",
+        "url": "https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007"
       },
       {
         "field": "Transportation",
@@ -5574,7 +5574,8 @@
         "url": "https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "greenhouse/stripe": {
     "jobs": [
@@ -5782,16 +5783,6 @@
         "remote": false,
         "title": "Student Internship - Market Analysis Engineer",
         "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455620009"
-      },
-      {
-        "field": "Energy",
-        "first_seen": "2026-12-17",
-        "id": "4455635009",
-        "location": "Windsor, Connecticut, United States",
-        "organization": "ISO New England",
-        "remote": false,
-        "title": "Student Internship - Interconnection Services & Resource Qualifications Intern",
-        "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455635009"
       },
       {
         "field": "Energy",
@@ -6007,6 +5998,16 @@
         "remote": false,
         "title": "Product Design Mechanical Engineer (Summer Co-op)",
         "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-21",
+        "id": "5331186007",
+        "location": "San Mateo, CA United States",
+        "organization": "Verkada",
+        "remote": false,
+        "title": "Hardware Engineer (Summer Co-Op 2027)",
+        "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007"
       }
     ],
     "since": "2026-12-17"
@@ -6107,6 +6108,16 @@
         "remote": false,
         "title": "2027 Summer Intern, MBA, Operations Planning",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8165014"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-21",
+        "id": "8193731",
+        "location": "San Francisco, California",
+        "organization": "Waymo",
+        "remote": false,
+        "title": "2027 Summer Intern, MS/PhD, Software Engineer",
+        "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731"
       },
       {
         "field": "Transportation",
@@ -6495,7 +6506,7 @@
         "location": "Mountain View, California",
         "organization": "Waymo",
         "remote": false,
-        "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+        "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
       },
       {
@@ -7374,7 +7385,8 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/zoox": {
     "jobs": [
@@ -14842,6 +14854,16 @@
         "remote": false,
         "title": "Płatny Staż w Zespole Rekrutacji (k/m)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168263399"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168293749",
+        "location": "Dresden, SN, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im Bereich Prozess Integration / Technologie",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168293749"
       }
     ],
     "since": "2026-12-17"
@@ -15731,26 +15753,6 @@
       {
         "field": "Health & biotech",
         "first_seen": "2026-12-17",
-        "id": "744000167013696",
-        "location": "Lancaster, PA, United States",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Chemistry Method Development & Validation Intern",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167013696"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000167015349",
-        "location": "Lancaster, PA, United States",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Microbiology Laboratory Intern",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167015349"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
         "id": "744000167017179",
         "location": "Lancaster, PA, United States",
         "organization": "Eurofins Scientific",
@@ -15817,16 +15819,6 @@
         "remote": false,
         "title": "Chemistry Intern",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000167039619"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000167043184",
-        "location": "Lancaster, PA, United States",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Laboratory Intern",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167043184"
       },
       {
         "field": "Health & biotech",
@@ -16017,6 +16009,16 @@
         "remote": false,
         "title": "HR-stagiair(e)",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000167939819"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-21",
+        "id": "744000168311339",
+        "location": "Lancaster, PA, United States",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Biochemistry Intern",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000168311339"
       }
     ],
     "since": "2026-12-17"
