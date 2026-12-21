@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1481 open internships** from 77 organizations · 39 remote · 41 new this week · updated Dec 20, 2026
+**1482 open internships** from 77 organizations · 39 remote · 68 new this week · updated Dec 21, 2026
 
-[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (144) · [Finance & trading](#finance--trading) (140) · [Space, hardware & robotics](#space-hardware--robotics) (856) · [Transportation](#transportation) (120) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (32) · [Games & media](#games--media) (32)
+[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (143) · [Finance & trading](#finance--trading) (138) · [Space, hardware & robotics](#space-hardware--robotics) (852) · [Transportation](#transportation) (120) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (40) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -67,24 +67,24 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Organization | Program | Location | Ages | Deadline |
 | --- | --- | --- | --- | --- |
-| CERN | [Summer Student Programme](https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state) | Geneva, Switzerland | — | Jan 21, 2027 (32 days) |
-| Whitney Museum of American Art | [Communications Internship](https://whitneymuseumofamericanart.applytojob.com/apply/2YGkJMSxH5) | New York, NY, USA | — | Feb 1, 2027 (43 days) |
-| National Gallery of Art | [Summer Internship Program](https://www.nga.gov/employment-opportunities/summer-internships) | Washington, DC, USA | — | Feb 12, 2027 (54 days) |
-| Bank of America | [Student Leaders](https://about.bankofamerica.com/en/making-an-impact/student-leaders) | Eligible U.S. markets | 18+ | Feb 15, 2027 (57 days) |
-| Smithsonian Environmental Research Center | [Summer Research Internships](https://serc.si.edu/internships/opportunities/2027-summer-internships) | Edgewater, MD / San Francisco, CA, USA | — | Feb 15, 2027 (57 days) |
-| NASA | [OSTEM Internships](https://www.nasa.gov/learning-resources/internship-programs/) | NASA centers, USA | 18+ | Mar 1, 2027 (71 days) |
+| CERN | [Summer Student Programme](https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state) | Geneva, Switzerland | — | Jan 21, 2027 (31 days) |
+| Whitney Museum of American Art | [Communications Internship](https://whitneymuseumofamericanart.applytojob.com/apply/2YGkJMSxH5) | New York, NY, USA | — | Feb 1, 2027 (42 days) |
+| National Gallery of Art | [Summer Internship Program](https://www.nga.gov/employment-opportunities/summer-internships) | Washington, DC, USA | — | Feb 12, 2027 (53 days) |
+| Bank of America | [Student Leaders](https://about.bankofamerica.com/en/making-an-impact/student-leaders) | Eligible U.S. markets | 18+ | Feb 15, 2027 (56 days) |
+| Smithsonian Environmental Research Center | [Summer Research Internships](https://serc.si.edu/internships/opportunities/2027-summer-internships) | Edgewater, MD / San Francisco, CA, USA | — | Feb 15, 2027 (56 days) |
+| NASA | [OSTEM Internships](https://www.nasa.gov/learning-resources/internship-programs/) | NASA centers, USA | 18+ | Mar 1, 2027 (70 days) |
 
 ## Technology & AI
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) **New** | Los Angeles, California |
 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) **New** | [Hybrid](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) · [Hybrid](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
 | Verkada | [Product Design Mechanical Engineer (Summer Co-op)](https://job-boards.greenhouse.io/verkada/jobs/5326620007) **New** | San Mateo, CA United States |
 | Airbnb | [Brand Marketing Intern, France](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) | Paris, France |
 | Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) | [Reykjavík](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) · [Vancouver, BC](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) · [Warsaw](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
-| BEES | [Logistics Intern](https://job-boards.greenhouse.io/bees/jobs/8963693002) | São Paulo, São Paulo, Brazil |
 
-<details><summary>139 more</summary>
+<details><summary>138 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -96,6 +96,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Airbnb | [Partnerships Enablement Intern](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) | Paris, France |
 | Airbnb | [Sales Development Intern, Services, France](https://careers.airbnb.com/positions/8372325?gh_jid=8372325) | Paris, France |
 | Airbnb | [Sales Development Intern, Services, Italy](https://careers.airbnb.com/positions/8372095?gh_jid=8372095) | Milan, Italy |
+| BEES | [Logistics Intern](https://job-boards.greenhouse.io/bees/jobs/8963693002) | São Paulo, São Paulo, Brazil |
 | BEES | [Marketplace Intern](https://job-boards.greenhouse.io/bees/jobs/8963698002) | São Paulo, São Paulo, Brazil |
 | BEES | [Product &amp; Transformation Intern](https://job-boards.greenhouse.io/bees/jobs/8963701002) | São Paulo, São Paulo, Brazil |
 | BEES | [Technical Account Intern](https://job-boards.greenhouse.io/bees/jobs/8961903002) | São Paulo, São Paulo, Brazil |
@@ -121,7 +122,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Databricks | [Product Management Intern (2027) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) | Belgrade, Serbia |
 | Databricks | [Product Management Intern (2027) - Berlin](https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002) | Berlin, Germany |
 | Databricks | [Software Engineering Intern (2027 Start) - Aarhus](https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002) | Aarhus, Denmark |
-| Databricks | [Software Engineering Intern (2027 Start) - Amsterdam](https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002) | Amsterdam, Netherlands |
 | Databricks | [Software Engineering Intern (2027 Start) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) | Belgrade, Serbia |
 | Databricks | [Software Engineering Intern (2027 Start) - Berlin](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) | Berlin, Germany |
 | Databricks | [Software Engineering Intern (2027 Start) - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) | London, United Kingdom |
@@ -220,7 +220,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Snowflake | [Software Engineer Intern - Berlin (2027)](https://jobs.ashbyhq.com/snowflake/ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8) | DE-Berlin-Trion Building |
 | Snowflake | [Software Engineer Intern AI/ML - Warsaw (2027)](https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215) | PL-Warsaw-Lixa C |
 | Snowflake | [Software Engineering Intern – Data Ingestion &amp; Platform Infrastructure (Warsaw, Summer 2027)](https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7) | PL-Warsaw-Lixa C |
-| Snowflake | [Software Engineering Intern – Developer Platform (Warsaw, Summer 2027)](https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c) | PL-Warsaw-Lixa C |
 | Verkada | [Backend Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5210813007) | San Mateo, CA United States |
 | Verkada | [Embedded Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5211595007) | San Mateo, CA United States |
 | Verkada | [Frontend Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5210942007) | San Mateo, CA United States |
@@ -240,7 +239,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Carta | [AMEA Implementations Intern](https://job-boards.greenhouse.io/carta/jobs/8213839003) | Singapore |
 | Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) | Hybrid - New York, NY |
 
-<details><summary>135 more</summary>
+<details><summary>133 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -266,7 +265,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | DRW | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/8020364) | [Amsterdam](https://job-boards.greenhouse.io/drweng/jobs/8020364) · [London](https://job-boards.greenhouse.io/drweng/jobs/7942281) |
 | Hudson River Trading | [Algorithm Development (Quant Research &amp; Trading) Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) | London, United Kingdom; Singapore |
 | Hudson River Trading | [Algorithm Development (Quant Research &amp; Trading) PhD Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837) | London, United Kingdom; New York, NY, United States; Singapore |
-| Hudson River Trading | [Data Scientist Intern - 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369) | London, United Kingdom; New York, NY, United States |
+| Hudson River Trading | [Data Scientist Intern - 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369) | New York, NY, United States |
 | Hudson River Trading | [Hardware Engineer Internship - Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7899574) | New York, NY, United States |
 | Hudson River Trading | [Software Engineering Internship (C++ or Python) – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore |
 | IMC Trading | [Deep Learning Research Intern - 2027 - Sydney](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101) | Sydney, Australia |
@@ -354,12 +353,10 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Sezzle | [Product Manager Intern, ShopX(Rewards)](https://job-boards.greenhouse.io/sezzle/jobs/8044476003) | [Argentina, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044476003) · [Brazil, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044474003) · [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044470003) · [Mexico, Remote](https://job-boards.greenhouse.io/sezzle/jobs/8044475003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/8044473003) |
 | Sezzle | [Software Engineer Intern](https://job-boards.greenhouse.io/sezzle/jobs/6233081003) | [Colombia, Remote](https://job-boards.greenhouse.io/sezzle/jobs/6233081003) · [Peru](https://job-boards.greenhouse.io/sezzle/jobs/7906408003) |
 | Sezzle | [Talent Acquisition Intern (Practicante de Talento Humano)](https://job-boards.greenhouse.io/sezzle/jobs/7712139003) | Colombia, Remote |
-| Stripe | [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291) | [New York, Seattle, South San Francisco HQ](https://stripe.com/jobs/search?gh_jid=8194291) · [Toronto](https://stripe.com/jobs/search?gh_jid=8194287) |
 | Stripe | [Finance &amp; Strategy Intern](https://stripe.com/jobs/search?gh_jid=8496305) | San Francisco, New York |
 | Stripe | [Financial Data Analyst Intern, Technical Operations](https://stripe.com/jobs/search?gh_jid=8186442) | Singapore |
 | Stripe | [High School Internship, Software Engineering (Summer 2027)](https://stripe.com/jobs/search?gh_jid=8241260) | Seattle, San Francisco |
 | Stripe | [Master&#x27;s Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074) | [San Francisco, New York City, Seattle](https://stripe.com/jobs/search?gh_jid=8333074) · [Toronto](https://stripe.com/jobs/search?gh_jid=8333122) |
-| Stripe | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283) | [New York, Seattle, South San Francisco HQ](https://stripe.com/jobs/search?gh_jid=8194283) · [Toronto](https://stripe.com/jobs/search?gh_jid=8194285) |
 | Stripe | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662) | [San Francisco, New York City, Seattle](https://stripe.com/jobs/search?gh_jid=8328662) · [Toronto](https://stripe.com/jobs/search?gh_jid=8328664) |
 | Stripe | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681) | [San Francisco, Seattle, New York City](https://stripe.com/jobs/search?gh_jid=8332681) · [Toronto](https://stripe.com/jobs/search?gh_jid=8332683) |
 | Stripe | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130807) | [Bucharest](https://stripe.com/jobs/search?gh_jid=8130807) · [London](https://stripe.com/jobs/search?gh_jid=8130867) · [Singapore](https://stripe.com/jobs/search?gh_jid=8130883) |
@@ -386,13 +383,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Bosch | [Internship in Service Workshop](https://jobs.smartrecruiters.com/BoschGroup/744000168163559) **New** | Bukit Jelutong, Shah Alam, Malaysia |
+| Bosch | [AI-Native Software Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) **New** | Tranås, Jönköpings län, Sweden |
 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) **New** | San Francisco, CA |
 | AON3D | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |
 | Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) | San Francisco |
 | Formlabs | [Business Systems Engineer Intern (Summer 2027)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | Somerville, MA |
 
-<details><summary>851 more</summary>
+<details><summary>847 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -435,9 +432,8 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [AI Research Intern – Time Series Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000161339309) | Sunnyvale, California, United States |
 | Bosch | [AI Research Intern: Wireless Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000156323136) | Pittsburgh, PA, United States |
 | Bosch | [AI for Embedded System Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) | Pittsburgh, PA, United States |
-| Bosch | [AI-Native Software Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167596321) | Tranås, Jönköpings län, Sweden |
-| Bosch | [Academic Internship in Economics/International Relations (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163274446) | Braga, Braga, Portugal |
 | Bosch | [Academic Internship in Industrial Engineering and Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160893632) | Braga, Braga, Portugal |
+| Bosch | [Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168209124) **New** | Braga, Braga, Portugal |
 | Bosch | [Academic Internship in Management systems or Computing (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160895139) | Braga, Braga, Portugal |
 | Bosch | [Academic Internship – Digitalization &amp; Automation in Internal Controls (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163273589) | Braga, Braga, Portugal |
 | Bosch | [Administration and Recruitment Support Internship](https://jobs.smartrecruiters.com/BoschGroup/744000167462299) | Beograd, , Serbia |
@@ -454,6 +450,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Data Administration Internship](https://jobs.smartrecruiters.com/BoschGroup/744000162037033) | Beograd, , Serbia |
 | Bosch | [Data Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165018059) | [Hanoi, , Vietnam](https://jobs.smartrecruiters.com/BoschGroup/744000165018059) · [Šimanovci, Vojvodina, Serbia](https://jobs.smartrecruiters.com/BoschGroup/744000164734959) |
 | Bosch | [Data Engineer gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) | Budapest, , Hungary |
+| Bosch | [Demand planning intern](https://jobs.smartrecruiters.com/BoschGroup/744000168200619) **New** | Budapest, , Hungary |
 | Bosch | [Design Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148250710) | [Vernon Hills, IL, United States](https://jobs.smartrecruiters.com/BoschGroup/744000148250710) · [Vernon Hills, IL, United States](https://jobs.smartrecruiters.com/BoschGroup/744000148252267) |
 | Bosch | [DevOps Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164987409) | Ho Chi Minh, , Vietnam |
 | Bosch | [Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) | Atlanta, GA, United States |
@@ -487,6 +484,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Estágio Curricular em Engenharia e Gestão Industrial (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163514929) | Braga, Braga, Portugal |
 | Bosch | [Estágio Extracurricular &#124; Recursos Humanos (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000165014870) | Lisboa, , Portugal |
 | Bosch | [Estágio Extracurricular: Gestão de Energia e Gestão de Projetos (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000159434259) | Aveiro, , Portugal |
+| Bosch | [Estágio Extracurricular: Implementação de Estratégia de Manutenção para Laboratórios de Engenharia (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168220279) **New** | Aveiro, , Portugal |
 | Bosch | [Extracurricular Internship &#124; Functional Consulting – AI Sales Solutions (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161544969) | Lisboa, , Portugal |
 | Bosch | [Extracurricular Internship &#124; Learning Services – Course Administration &amp; Event Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167207569) | Lisboa, , Portugal |
 | Bosch | [Extracurricular Internship – DevOps &amp; GenAI Engineer for Quality (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000158794999) | Braga, Braga, Portugal |
@@ -506,7 +504,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Extracurricular Internship: Mechanical Design Engineer – eBike (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167857200) **New** | Ovar, , Portugal |
 | Bosch | [Extracurricular Internship: Mechanical Development and Testing Engineer (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161271710) | Aveiro, , Portugal |
 | Bosch | [Extracurricular Internship: Product Management (f/m/div)](https://jobs.smartrecruiters.com/BoschGroup/744000159679459) | Aveiro, , Portugal |
-| Bosch | [Extracurricular Internship: Project Management for Digitalization (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162539869) | Aveiro, , Portugal |
 | Bosch | [Extracurricular Internship: R&amp;D Engineer for Domestic Hot Water Tanks (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000148965440) | Aveiro, , Portugal |
 | Bosch | [Extracurricular Internship: R&amp;D Engineer for Heat Pump Water Heaters (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000148965711) | Aveiro, , Portugal |
 | Bosch | [Extracurricular Internship: Sales Operations Support (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167415849) | Lisboa, , Portugal |
@@ -645,6 +642,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Internship in Marketing](https://jobs.smartrecruiters.com/BoschGroup/744000155628819) | Petaling Jaya, Selangor, Malaysia |
 | Bosch | [Internship in Modeling and Simulation of Heat Pump Systems](https://jobs.smartrecruiters.com/BoschGroup/744000155976242) | Wernau (Neckar), BW, Germany |
 | Bosch | [Internship in Planning](https://jobs.smartrecruiters.com/BoschGroup/743999860612271) | Bayan Lepas, Penang, Malaysia |
+| Bosch | [Internship in Product Management and Digital Strategy](https://jobs.smartrecruiters.com/BoschGroup/744000168208732) **New** | München, BY, Germany |
 | Bosch | [Internship in Production and Process Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000161820109) | Tranås, Jönköpings län, Sweden |
 | Bosch | [Internship in Project Purchasing Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166245605) | Tranås, Jönköpings län, Sweden |
 | Bosch | [Internship in Project and Production Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000161819523) | Tranås, Jönköpings län, Sweden |
@@ -653,6 +651,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Internship in Refrigeration Circuit Engineering Department](https://jobs.smartrecruiters.com/BoschGroup/744000157847737) | Tranås, Jönköpings län, Sweden |
 | Bosch | [Internship in Regional Corporate Strategy &amp; Business Development (ASEAN)](https://jobs.smartrecruiters.com/BoschGroup/744000166879969) | Petaling Jaya, Selangor, Malaysia |
 | Bosch | [Internship in Sample Build Activity](https://jobs.smartrecruiters.com/BoschGroup/743999894362348) | Bayan Lepas, Pulau Pinang, Malaysia |
+| Bosch | [Internship in Service Workshop](https://jobs.smartrecruiters.com/BoschGroup/744000168163559) **New** | Bukit Jelutong, Shah Alam, Malaysia |
 | Bosch | [Internship in Software Application Development](https://jobs.smartrecruiters.com/BoschGroup/743999856502961) | Bayan Lepas, Penang, Malaysia |
 | Bosch | [Internship in Sourcing for Indirect Procurement (Intake August 2026 Onwards)](https://jobs.smartrecruiters.com/BoschGroup/744000122236700) | Bayan Lepas, Penang, Malaysia |
 | Bosch | [Internship in Supply Chain (Planning)](https://jobs.smartrecruiters.com/BoschGroup/743999931033213) | Bayan Lepas, Penang, Malaysia |
@@ -661,8 +660,8 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Internship in the field of Lean Manufacturing](https://jobs.smartrecruiters.com/BoschGroup/744000159797987) | Tienen, Vlaams Gewest, Belgium |
 | Bosch | [Internship – International Production Planning REF295427G](https://jobs.smartrecruiters.com/BoschGroup/744000146902159) | Solothurn/Zuchwil, SO, Switzerland |
 | Bosch | [Internship – Logistics Procurement Planning](https://jobs.smartrecruiters.com/BoschGroup/744000160880278) | Tranås, Jönköpings län, Sweden |
-| Bosch | [Internship: Global Recruiting Governance &amp; Diversity, Equity and Inclusion (m/f/d)](https://jobs.smartrecruiters.com/BoschGroup/744000164549869) | Gerlingen, BW, Germany |
 | Bosch | [Ipari mérnök gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000150955254) | Hatvan, , Hungary |
+| Bosch | [Jogi gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000168220892) **New** | Budapest, , Hungary |
 | Bosch | [Karbantartási gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000154700699) | Maklár, , Hungary |
 | Bosch | [Karbantartó mérnök gyakornok/ McP - kéziszerszám gyár/](https://jobs.smartrecruiters.com/BoschGroup/744000151328349) | Miskolc, , Hungary |
 | Bosch | [Linux Szerver gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000167821565) **New** | Budapest, , Hungary |
@@ -679,7 +678,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Mandatory Internship Model Based Systems Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000149868802) | Wernau (Neckar), BW, Germany |
 | Bosch | [Mandatory Internship Simulation &amp; Digital Twin in Manufacturing - Electrified Motion](https://jobs.smartrecruiters.com/BoschGroup/744000163872029) | Bühl, BW, Germany |
 | Bosch | [Mandatory Internship UX/UI Design and Prototyping for Connected Products - Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000164562040) | Reutlingen, BW, Germany |
-| Bosch | [Mandatory Internship in Product Management and Digital Strategy](https://jobs.smartrecruiters.com/BoschGroup/744000167675515) | München, BY, Germany |
 | Bosch | [Mandatory Internship in Purchasing](https://jobs.smartrecruiters.com/BoschGroup/744000163620280) | Stuttgart, BW, Germany |
 | Bosch | [Mandatory Internship in Purchasing of Logistics Transport Services](https://jobs.smartrecruiters.com/BoschGroup/744000167874819) **New** | Stuttgart, BW, Germany |
 | Bosch | [Mandatory Internship in State of Health Aware Bidirectional Charging Algorithm Development](https://jobs.smartrecruiters.com/BoschGroup/744000156783695) | Schwieberdingen, BW, Germany |
@@ -698,6 +696,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Operator Wózków Widłowych (k/m)](https://jobs.smartrecruiters.com/BoschGroup/744000161751399) | Mirków, Województwo dolnośląskie, Poland |
 | Bosch | [Osztályos asszisztens gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000166604339) **New** | [Budapest, , Hungary](https://jobs.smartrecruiters.com/BoschGroup/744000166604339) · [Vecsés, , Hungary](https://jobs.smartrecruiters.com/BoschGroup/744000167893865) |
 | Bosch | [PLC- és robotprogramozó gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000160810909) | Hatvan, , Hungary |
+| Bosch | [Paid Internship in AI Application Team (f/m)](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) **New** | Warszawa, Województwo mazowieckie, Poland |
 | Bosch | [Painter Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164302829) | Bethlehem, PA, United States |
 | Bosch | [Pasante de Inteligencia de Mercado y Desarrollo Comercial – Mobility Aftermarket](https://jobs.smartrecruiters.com/BoschGroup/744000163865949) | Providencia, Región Metropolitana, Chile |
 | Bosch | [Pflichtpraktikum Automotive Komponentenfertigung - Magnetventil](https://jobs.smartrecruiters.com/BoschGroup/744000167695382) | Immenstadt im Allgäu, BY, Germany |
@@ -763,7 +762,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Pflichtpraktikum im Bereich Projektmanagement – Digitalisierung und Automatisierung in der Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000167881219) **New** | Bühl, BW, Germany |
 | Bosch | [Pflichtpraktikum im Bereich Prozessmanagement &amp; AI Transformation](https://jobs.smartrecruiters.com/BoschGroup/744000164296049) | Stuttgart, BW, Germany |
 | Bosch | [Pflichtpraktikum im Bereich Real Estate Portfolio Management](https://jobs.smartrecruiters.com/BoschGroup/744000162710469) | Gerlingen, BW, Germany |
-| Bosch | [Pflichtpraktikum im Bereich Strategische Marketing- und Vertriebsprojekte](https://jobs.smartrecruiters.com/BoschGroup/744000163846619) | Wernau (Neckar), BW, Germany |
+| Bosch | [Pflichtpraktikum im Bereich Sales](https://jobs.smartrecruiters.com/BoschGroup/744000168246960) **New** | Karlsruhe, BW, Germany |
 | Bosch | [Pflichtpraktikum im Bereich Technische Redaktion](https://jobs.smartrecruiters.com/BoschGroup/744000159849084) | Schwäbisch Gmünd, BW, Germany |
 | Bosch | [Pflichtpraktikum im Bereich Unternehmenskommunikation – Schwerpunkt Grafikdesign, Print &amp; Video](https://jobs.smartrecruiters.com/BoschGroup/744000164562607) | Hildesheim, NDS, Germany |
 | Bosch | [Pflichtpraktikum im Bereich Werks- und Business-Unit-Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000162507489) | Bietigheim-Bissingen, BW, Germany |
@@ -773,8 +772,8 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Pflichtpraktikum im Einkauf von Logistik-Transportdienstleistungen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167874939) **New** | Stuttgart, BW, Germany |
 | Bosch | [Pflichtpraktikum im Eventmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000140836010) | Leinfelden-Echterdingen, BW, Germany |
 | Bosch | [Pflichtpraktikum im Key Account Management](https://jobs.smartrecruiters.com/BoschGroup/744000162679975) | Hamburg, HH, Germany |
+| Bosch | [Pflichtpraktikum im Konzerncontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000168193939) **New** | Lohr am Main, BY, Germany |
 | Bosch | [Pflichtpraktikum im Marketing](https://jobs.smartrecruiters.com/BoschGroup/744000161312629) | Ludwigsburg, BW, Germany |
-| Bosch | [Pflichtpraktikum im Produktmanagement und in der digitalen Strategie (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167676497) | München, BY, Germany |
 | Bosch | [Pflichtpraktikum im Projekteinkauf - Service](https://jobs.smartrecruiters.com/BoschGroup/744000164798274) | Lohr am Main, BY, Germany |
 | Bosch | [Pflichtpraktikum im Projektmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000163615530) | Bietigheim-Bissingen, BW, Germany |
 | Bosch | [Pflichtpraktikum im Projektmanagement und Support für Industrie 4.0 Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000160616719) | Stuttgart, BW, Germany |
@@ -794,7 +793,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Pflichtpraktikum in der Digitalisierung im Produkt-Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000165009569) | Schwieberdingen, BW, Germany |
 | Bosch | [Pflichtpraktikum in der Entwicklung eines gesundheitsbewussten bidirektionalen Ladealgorithmus für den Zustand (State of Health) (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000156788179) | Schwieberdingen, BW, Germany |
 | Bosch | [Pflichtpraktikum in der Entwicklung und Konstruktion](https://jobs.smartrecruiters.com/BoschGroup/744000164260893) | Bietigheim-Bissingen, BW, Germany |
-| Bosch | [Pflichtpraktikum in der Fertigungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000166390642) | Salzgitter, NDS, Germany |
 | Bosch | [Pflichtpraktikum in der Fertigungsplanung](https://jobs.smartrecruiters.com/BoschGroup/744000161225219) | Waiblingen, BW, Germany |
 | Bosch | [Pflichtpraktikum in der Fertigungsplanung - ECA](https://jobs.smartrecruiters.com/BoschGroup/744000152619939) | [Bühl, BW, Germany](https://jobs.smartrecruiters.com/BoschGroup/744000152619939) · [Bühl, BW, Germany](https://jobs.smartrecruiters.com/BoschGroup/744000167677260) |
 | Bosch | [Pflichtpraktikum in der Fertigungsplanung ESP](https://jobs.smartrecruiters.com/BoschGroup/744000153734397) | Bühl, BW, Germany |
@@ -814,7 +812,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Pflichtpraktikum in der Unternehmenskommunikation mit Schwerpunkt Redaktion](https://jobs.smartrecruiters.com/BoschGroup/744000164846190) | Renningen, BW, Germany |
 | Bosch | [Pflichtpraktikum in der Unternehmenskommunikation mit Schwerpunkt Social Media Management](https://jobs.smartrecruiters.com/BoschGroup/744000164994294) | Renningen, BW, Germany |
 | Bosch | [Pflichtpraktikum in der Werkstoffentwicklung Metal Injection Molding - 3D-Binderjetting](https://jobs.smartrecruiters.com/BoschGroup/744000142605509) | Immenstadt im Allgäu, BY, Germany |
-| Bosch | [Pflichtpraktikum in der eBike Batterie Hardware und Software-Entwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000163258085) | Reutlingen, BW, Germany |
 | Bosch | [Pflichtpraktikum: KI-Agent für automatisierte Maschinendiagnose und Ursachenanalyse (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161055969) | Elchingen, BY, Germany |
 | Bosch | [Podpora oddělení Automotive, hot-line pro autoservisy – STUDENT](https://jobs.smartrecruiters.com/BoschGroup/744000151608624) | Praha-Kunratice, Hlavní město Praha, Czechia |
 | Bosch | [Practicante Comercio Exterior Bilingüe Bogotá](https://jobs.smartrecruiters.com/BoschGroup/744000165247630) | Bogotá, Cundinamarca, Colombia |
@@ -824,6 +821,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikant/-ka v oblasti automatizace (RBCB/TEF31)](https://jobs.smartrecruiters.com/BoschGroup/744000156293090) | České Budějovice, , Czechia |
 | Bosch | [Praktikant/ka - Kalkulant hydraulických agregátů](https://jobs.smartrecruiters.com/BoschGroup/744000161487102) | Ostrava 3, Moravskoslezský kraj, Czechia |
 | Bosch | [Praktikum - Fertigung internationaler Fertigungsverbund Düse](https://jobs.smartrecruiters.com/BoschGroup/744000167197772) | Bamberg, BY, Germany |
+| Bosch | [Praktikum - Fertigungsplanung im Automobilbereich](https://jobs.smartrecruiters.com/BoschGroup/744000168255199) **New** | Bamberg, BY, Germany |
 | Bosch | [Praktikum - IT-Projektmanagement im Automobilbereich](https://jobs.smartrecruiters.com/BoschGroup/744000164258749) | Bamberg, BY, Germany |
 | Bosch | [Praktikum - Projekt- &amp; Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000166426329) | Bamberg, BY, Germany |
 | Bosch | [Praktikum Adaptive Regelung des elektrischen Antriebs einer Wärmepumpe](https://jobs.smartrecruiters.com/BoschGroup/744000165185324) | Renningen, BW, Germany |
@@ -831,13 +829,11 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum Business Analytics, KI &amp; Sales Support – Bosch Werkstattkonzepte](https://jobs.smartrecruiters.com/BoschGroup/744000166953740) | Karlsruhe, BW, Germany |
 | Bosch | [Praktikum Business Development Truck Charging Solutions](https://jobs.smartrecruiters.com/BoschGroup/744000167202799) | Frankfurt am Main, HE, Germany |
 | Bosch | [Praktikum CAD-Konstruktion und Artikelmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000167679139) | Blaichach, BY, Germany |
-| Bosch | [Praktikum Chemische Analytik - Zuverlässigkeitstests &amp; Wafercharakterisierung](https://jobs.smartrecruiters.com/BoschGroup/744000166023948) | Dresden, , Germany |
 | Bosch | [Praktikum Controlling mit Fokus auf Digitalisierung, Price Management &amp; KI](https://jobs.smartrecruiters.com/BoschGroup/744000166695759) | Karlsruhe, BW, Germany |
 | Bosch | [Praktikum Customer Experience &amp; Product Improvement für unsere digitalen Lösungen](https://jobs.smartrecruiters.com/BoschGroup/744000157815589) | Leinfelden-Echterdingen, BW, Germany |
 | Bosch | [Praktikum Data Analysis &amp; Software-Engineering UX](https://jobs.smartrecruiters.com/BoschGroup/744000164541699) | Stuttgart, BW, Germany |
 | Bosch | [Praktikum Digital &amp; Performance Marketing - Google &amp; Meta Ads](https://jobs.smartrecruiters.com/BoschGroup/744000163690467) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum Digital Marketing Communication](https://jobs.smartrecruiters.com/BoschGroup/744000161311330) | Elchingen, BY, Germany |
-| Bosch | [Praktikum Digitalisierung in der Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000158260529) | Stuttgart, BW, Germany |
 | Bosch | [Praktikum Einkaufsqualität](https://jobs.smartrecruiters.com/BoschGroup/744000166955119) | Plochingen, BW, Germany |
 | Bosch | [Praktikum Energie- und Gebäudetechnik](https://jobs.smartrecruiters.com/BoschGroup/744000158672879) | Ansbach, Mittelfranken, Germany |
 | Bosch | [Praktikum Entwicklung eines TPM-Standards für die Instandhaltung im Halbleiterwerk](https://jobs.smartrecruiters.com/BoschGroup/744000153464685) | Dresden, , Germany |
@@ -861,7 +857,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum Organisationsentwicklung Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000167598879) | Reutlingen, BW, Germany |
 | Bosch | [Praktikum Personalentwicklung, Technische Weiterbildung und Ausbildung](https://jobs.smartrecruiters.com/BoschGroup/744000159598030) | München, BY, Germany |
 | Bosch | [Praktikum Personalmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000167205074) | Lohr am Main, BY, Germany |
-| Bosch | [Praktikum Projektmanagement Einkauf eBike](https://jobs.smartrecruiters.com/BoschGroup/744000154410022) | Reutlingen, BW, Germany |
+| Bosch | [Praktikum Produktmanagement und Digitalstrategie (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168218061) **New** | München, BY, Germany |
 | Bosch | [Praktikum Prozessentwicklung im Werkzeugbau](https://jobs.smartrecruiters.com/BoschGroup/744000167201324) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum Prozessoptimierung in der hochautomatisierten Fertigung](https://jobs.smartrecruiters.com/BoschGroup/744000160563777) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum Qualität im Einkauf](https://jobs.smartrecruiters.com/BoschGroup/744000159576179) | Ansbach, Mittelfranken, Germany |
@@ -882,9 +878,10 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum im Bereich Arbeits- und Umweltschutz / Environment, Health and Safety (EHS)](https://jobs.smartrecruiters.com/BoschGroup/744000164349072) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum im Bereich Architektur und Design](https://jobs.smartrecruiters.com/BoschGroup/744000142127003) | Dresden, SN, Germany |
 | Bosch | [Praktikum im Bereich Automatisierung, Digitalisierung und fertigungsinterne Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000164248669) | Reutlingen, BW, Germany |
+| Bosch | [Praktikum im Bereich Bosch Classic](https://jobs.smartrecruiters.com/BoschGroup/744000168218874) **New** | Karlsruhe, BW, Germany |
 | Bosch | [Praktikum im Bereich Change-, Kommunikations- und Trainingsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000163852510) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum im Bereich Commercial Excellence](https://jobs.smartrecruiters.com/BoschGroup/744000164342859) | München, BY, Germany |
-| Bosch | [Praktikum im Bereich Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000150287719) | [Elchingen, BY, Germany](https://jobs.smartrecruiters.com/BoschGroup/744000150287719) · [Immenstadt im Allgäu, BY, Germany](https://jobs.smartrecruiters.com/BoschGroup/744000166940322) |
+| Bosch | [Praktikum im Bereich Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000166940322) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum im Bereich Corporate Communication](https://jobs.smartrecruiters.com/BoschGroup/744000161741009) | Eisenach, TH, Germany |
 | Bosch | [Praktikum im Bereich Einkaufsqualität](https://jobs.smartrecruiters.com/BoschGroup/744000155505319) | Karlsruhe, BW, Germany |
 | Bosch | [Praktikum im Bereich Elektrische Entwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000159169680) | Gunzenhausen, BY, Germany |
@@ -899,7 +896,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum im Bereich Logistik und Supply Chain – Packmittelmanagement, Prozessoptimierung](https://jobs.smartrecruiters.com/BoschGroup/744000159854909) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum im Bereich Logistik-Qualität](https://jobs.smartrecruiters.com/BoschGroup/744000155729010) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum im Bereich Manufacturing IT / AI](https://jobs.smartrecruiters.com/BoschGroup/744000167892142) **New** | Stuttgart, BW, Germany |
-| Bosch | [Praktikum im Bereich Marketing und Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000159321969) | Stuttgart, BW, Germany |
 | Bosch | [Praktikum im Bereich Marketing, Content Creation und Administration für Kundentrainings](https://jobs.smartrecruiters.com/BoschGroup/744000167887890) **New** | Ulm, BW, Germany |
 | Bosch | [Praktikum im Bereich Materialfeldeinkauf](https://jobs.smartrecruiters.com/BoschGroup/744000150008697) | Lohr am Main, BY, Germany |
 | Bosch | [Praktikum im Bereich Performance Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000167370449) | Karlsruhe, BW, Germany |
@@ -939,11 +935,10 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum im Strategischen Einkauf](https://jobs.smartrecruiters.com/BoschGroup/744000161274259) | Stuttgart, BW, Germany |
 | Bosch | [Praktikum im Venture Capital Investment Management](https://jobs.smartrecruiters.com/BoschGroup/744000166441760) | Stuttgart, BW, Germany |
 | Bosch | [Praktikum im Vertrieb - Key Account Management](https://jobs.smartrecruiters.com/BoschGroup/744000166221872) | Leinfelden-Echterdingen, BW, Germany |
-| Bosch | [Praktikum im Warehouse- und Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000161430899) | Reutlingen, BW, Germany |
 | Bosch | [Praktikum im internationalen Marketing – Produkt- und Projektmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000167089469) | Karlsruhe, BW, Germany |
 | Bosch | [Praktikum im internationalen Vertrieb und Sales – Sales Excellence &amp; Projektmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000164989623) | Leinfelden-Echterdingen, BW, Germany |
 | Bosch | [Praktikum im internationalen Vertrieb von Lenksystemen und Komponenten für LKW, Busse, Sonderfahrzeuge in der EU](https://jobs.smartrecruiters.com/BoschGroup/744000166232139) | Schwäbisch Gmünd, BW, Germany |
-| Bosch | [Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label](https://jobs.smartrecruiters.com/BoschGroup/744000161286319) | Leinfelden-Echterdingen, BW, Germany |
+| Bosch | [Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label](https://jobs.smartrecruiters.com/BoschGroup/744000168225699) **New** | Leinfelden-Echterdingen, BW, Germany |
 | Bosch | [Praktikum in Biophysik und Molekularbiologie (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163995589) | Renningen, BW, Germany |
 | Bosch | [Praktikum in Data Analytics und Automation](https://jobs.smartrecruiters.com/BoschGroup/744000165975204) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum in Digital Order Management](https://jobs.smartrecruiters.com/BoschGroup/744000147437759) | Lohr am Main, BY, Germany |
@@ -959,7 +954,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum in der Fertigungsplanung der Nachfolgegeneration Integrated Power Brake 2](https://jobs.smartrecruiters.com/BoschGroup/744000152870669) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum in der Fertigungsplanung und im Industrial Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000165219649) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum in der Kundenauftragsabwicklung und Programmplanung](https://jobs.smartrecruiters.com/BoschGroup/744000142792529) | Haßfurt, BY, Germany |
-| Bosch | [Praktikum in der Kundenplanung](https://jobs.smartrecruiters.com/BoschGroup/744000137364579) | Elchingen, BY, Germany |
 | Bosch | [Praktikum in der Logistik - Fertigungssteuerung &amp; Kundenplanung](https://jobs.smartrecruiters.com/BoschGroup/744000162294319) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum in der Logistik mit Schwerpunkt Inventory Planning Spare Parts](https://jobs.smartrecruiters.com/BoschGroup/744000164961731) | Wernau (Neckar), BW, Germany |
 | Bosch | [Praktikum in der Logistikplanung Schrägachse/Schrägscheibe](https://jobs.smartrecruiters.com/BoschGroup/744000160876949) | Elchingen, BY, Germany |
@@ -972,7 +966,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum in der Personalabteilung mit Fokus auf Ausbildung und Weiterbildung](https://jobs.smartrecruiters.com/BoschGroup/744000165709778) | Karlsruhe, BW, Germany |
 | Bosch | [Praktikum in der Produktentwicklung im Bereich Zuverlässigkeitsanalyse](https://jobs.smartrecruiters.com/BoschGroup/744000162446449) | Lollar, HE, Germany |
 | Bosch | [Praktikum in der Technologieentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000167638538) | Elchingen, BY, Germany |
-| Bosch | [Praktikum in der Technologieentwicklung – Laserschweißen von Kunststoffen](https://jobs.smartrecruiters.com/BoschGroup/744000166693021) | Reutlingen, BW, Germany |
+| Bosch | [Praktikum in der Technologieentwicklung – Laserschweißen von Kunststoffen](https://jobs.smartrecruiters.com/BoschGroup/744000168179679) **New** | Reutlingen, BW, Germany |
 | Bosch | [Praktikum in der Verpackungsentwicklung für die Automobilindustrie](https://jobs.smartrecruiters.com/BoschGroup/744000163970819) | Immenstadt im Allgäu, BY, Germany |
 | Bosch | [Praktikum in der Video- und Livestreamproduktion](https://jobs.smartrecruiters.com/BoschGroup/744000167923629) **New** | Leinfelden-Echterdingen, BW, Germany |
 | Bosch | [Praktikum in der Wärmepumpenentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000167652539) | Wernau (Neckar), BW, Germany |
@@ -982,7 +976,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum oder Masterarbeit im Bereich NVH und Strukturdynamik-Simulation von Axialkolbenpumpen](https://jobs.smartrecruiters.com/BoschGroup/744000163160304) | Horb am Neckar, BW, Germany |
 | Bosch | [Praktikum – Produkt- und Projektmanagement REF295388E](https://jobs.smartrecruiters.com/BoschGroup/744000146901714) | Solothurn/Zuchwil, SO, Switzerland |
 | Bosch | [Praktikum – Projektmanagement Einkauf Power Tools Accessories REF297531B](https://jobs.smartrecruiters.com/BoschGroup/744000152921319) | Solothurn/Zuchwil, , Switzerland |
-| Bosch | [Praktikum: Globale Recruiting-Governance &amp; Diversity, Equity and Inclusion (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000164549369) | Gerlingen, BW, Germany |
 | Bosch | [Praktikum: IT Prozessautomatisierung im Bereich Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000168166269) **New** | Eisenach, TH, Germany |
 | Bosch | [Production Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167690021) | Šimanovci, Vojvodina, Serbia |
 | Bosch | [Production Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165666031) | Batu Kawan, Penang, Malaysia |
@@ -998,6 +991,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Prácticas: Departamento de Ingeniería de Producción (MSS2-I) - Producción de sensores de airbag y aparcamiento](https://jobs.smartrecruiters.com/BoschGroup/744000038252816) | Madrid, MD, Spain |
 | Bosch | [Purchasing - Curricular Internship (m/f/d)](https://jobs.smartrecruiters.com/BoschGroup/744000157503109) | Nonantola, Emilia-Romagna, Italy |
 | Bosch | [Płatny Staż w Dziale Technicznym (k/m)](https://jobs.smartrecruiters.com/BoschGroup/744000156496059) | Mirków, Województwo dolnośląskie, Poland |
+| Bosch | [Płatny Staż w Zespole Rekrutacji (k/m)](https://jobs.smartrecruiters.com/BoschGroup/744000168263399) **New** | Warszawa, Województwo mazowieckie, Poland |
 | Bosch | [Płatny Staż w zespole Marketingu Handlowego Elektronarzędzi (k/m)](https://jobs.smartrecruiters.com/BoschGroup/744000163687219) | Warszawa, Województwo mazowieckie, Poland |
 | Bosch | [Q-teamer gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000148927695) | Hatvan, , Hungary |
 | Bosch | [Quality &amp; Continuous Improvement Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163539719) | Welland, ON, Canada |
@@ -1059,7 +1053,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Video Production Intern - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000167960469) **New** | Atlanta, GA, United States |
 | Bosch | [Villamosmérnök gyakornok](https://jobs.smartrecruiters.com/BoschGroup/744000150958169) | Hatvan, , Hungary |
 | Bosch | [Working Student Claims Management](https://jobs.smartrecruiters.com/BoschGroup/744000162663639) | Blaj, Alba, Romania |
-| Bosch | [Working Student Data Management &amp; Reporting](https://jobs.smartrecruiters.com/BoschGroup/744000165990035) | Cluj-Napoca, CJ, Romania |
 | Bosch | [Working Student E-Module Maintenance](https://jobs.smartrecruiters.com/BoschGroup/744000154123342) | Blaj, Alba, Romania |
 | Bosch | [Working Student Mechanical Field](https://jobs.smartrecruiters.com/BoschGroup/744000143555199) | Blaj, Alba, Romania |
 | Bosch | [Working Student Product Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000157150270) | Blaj, Alba, Romania |
@@ -1091,6 +1084,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch HcP – Internship&#93; Production Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159777230) | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Production Process Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163957035) | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D - Internship&#93; Java Web Developing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000128399769) | Ho Chi Minh City, , Vietnam |
+| Bosch | [&#91;Bosch R&amp;D - Internship&#93; Product Development Intern (Mechanical)](https://jobs.smartrecruiters.com/BoschGroup/744000168172389) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Mechanical Design Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167816541) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Technical Documentation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148380925) | Ho Chi Minh City, , Vietnam |
@@ -1099,7 +1093,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;EET&#93; Digital Marketing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000136452010) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;EMN&#93; Internship – Automotive Hardware Penetration Testing](https://jobs.smartrecruiters.com/BoschGroup/744000144233170) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;EMN&#93; Mechanical Engineer Intern (6-month fulltime Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000159812539) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
-| Bosch | [&#91;ETA&#93; Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165695734) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;HRL&#93; HR Intern (Learning &amp; Development)](https://jobs.smartrecruiters.com/BoschGroup/744000157951834) | Tân Bình, Thành phố Hồ Chí Minh, Vietnam |
 | Bosch | [&#91;Internship Program Q1 2027&#93; Embedded Software Intern (C/C++)](https://jobs.smartrecruiters.com/BoschGroup/744000162666349) | Hanoi, , Vietnam |
 | Bosch | [&#91;Internship&#93; AI &amp; Automation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900459) | Thu Duc City, , Vietnam |
@@ -1386,11 +1379,11 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Oscar Health | [Product Design Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484120) **New** | New York, New York, United States |
 | Eurofins Scientific | [HBO Meewerkstage Chemische Analyse Metalen](https://jobs.smartrecruiters.com/Eurofins/744000167892579) **New** | Amersfoort, UT, Netherlands |
 | Benchling | [Software Engineer, Intern (Summer 2027)](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099) | San Francisco, CA · Remote |
 | Cell Signaling Technology | [Business Development Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731461006) | DANVERS, MA |
 | General Proximity | [Research Associate Intern, Assay Development &amp; Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | San Francisco, CA |
-| Ginkgo Bioworks | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts |
 
 <details><summary>146 more</summary>
 
@@ -1401,7 +1394,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Cell Signaling Technology | [Environmental &amp; Social Responsibility / Sustainability Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006) | Danvers, MA |
 | Cell Signaling Technology | [Lab Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) | DANVERS, MA |
 | Eurofins Scientific | [(Schüler-) Praktikum für den Ausbildungsberuf Chemielaborant/in (m/w/d)](https://jobs.smartrecruiters.com/Eurofins/744000134401169) | Niefern-Öschelbronn, BW, Germany |
-| Eurofins Scientific | [6-month internship - AI &amp; Software Engineering](https://jobs.smartrecruiters.com/Eurofins/744000165971955) | Nantes, Pays de la Loire, France |
 | Eurofins Scientific | [Abschlussarbeit (Bachelor- oder Master) ab Februar 2027 - analytische Chemie](https://jobs.smartrecruiters.com/Eurofins/744000159111359) | Hamburg, HH, Germany |
 | Eurofins Scientific | [Administrativo con Inglés](https://jobs.smartrecruiters.com/Eurofins/743999860342551) | Elche, VC, Spain |
 | Eurofins Scientific | [Assistant.e Ingénieur.e Environnement en stage](https://jobs.smartrecruiters.com/Eurofins/744000161277648) | Rennes, Brittany, France |
@@ -1508,6 +1500,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Eurofins Scientific | [&#91;Tan Phu&#93; Lab Typist Intern - Contact 6 months with allowance](https://jobs.smartrecruiters.com/Eurofins/744000114302182) | Hồ Chí Minh, Tân Phú, Vietnam |
 | Eurofins Scientific | [&#91;Thu Duc&#93; Accountant Payable Intern - 6 months with Allowance](https://jobs.smartrecruiters.com/Eurofins/744000106748080) | Ho Chi Minh City, Ho Chi Minh City, Vietnam |
 | Eurofins Scientific | [&#91;Thu Duc&#93; Accountant Receivable Internship](https://jobs.smartrecruiters.com/Eurofins/744000159800277) | Ho Chi Minh City, Ho Chi Minh City, Vietnam |
+| Ginkgo Bioworks | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts |
 | Ginkgo Bioworks | [Automation Scientist Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5022683007) | Boston, Massachusetts |
 | Ginkgo Bioworks | [Software Graduate Intern, Autonomous Lab](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033171007) | Emeryville, California |
 | Ginkgo Bioworks | [Software Intern, Autonomous Lab](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033167007) | Emeryville, California |
@@ -1549,13 +1542,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Statkraft | [Summer Internship 2027 - Asset Management, Statkraft Region Nord](https://jobs.smartrecruiters.com/Statkraft1/744000168175099) **New** | Glomfjord, Nordland, Norway |
 | Peak Energy | [Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)](https://job-boards.greenhouse.io/peakenergy/jobs/5331353007) **New** | Broomfield, Colorado |
 | Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
 | ISO New England | [Student Intern - Market Analysis Tool](https://job-boards.greenhouse.io/studentinternships/jobs/4456528009) | Holyoke, Massachusetts, United States |
-| Oklo | [General Internship Application 2027](https://job-boards.greenhouse.io/oklo/jobs/6204291004) | Santa Clara, CA or Any Office Location |
 
-<details><summary>27 more</summary>
+<details><summary>35 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1563,7 +1556,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Molten Salt Blanket Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) | Somerville, MA |
 | Commonwealth Fusion Systems | [Intern - R&amp;D Test Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) | Devens, MA &amp; Somerville, MA |
@@ -1578,6 +1570,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | ISO New England | [Student Internship - Market Data Analyst](https://job-boards.greenhouse.io/studentinternships/jobs/4454673009) | Holyoke, Massachusetts, United States |
 | ISO New England | [Student Internship - Power System Modeling Engineer](https://job-boards.greenhouse.io/studentinternships/jobs/4455588009) | Windsor, Connecticut, United States |
 | ISO New England | [Student Internship - Probabilistic Operation Planning Studies](https://job-boards.greenhouse.io/studentinternships/jobs/4455577009) | Holyoke, Massachusetts, United States |
+| Oklo | [General Internship Application 2027](https://job-boards.greenhouse.io/oklo/jobs/6204291004) | Santa Clara, CA or Any Office Location |
 | Peak Energy | [Electrical Design Engineer Intern (Spring 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5272533007) | Burlingame, California |
 | Peak Energy | [Mechanical Design Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5317339007) | Burlingame, California |
 | Peak Energy | [Mechanical Design Intern (Winter 2026 - 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/4949210007) | Burlingame, California |
@@ -1586,6 +1579,14 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Peak Energy | [Systems Integration and Test Engineer Intern (Winter/Spring - Jan 2027 Start)](https://job-boards.greenhouse.io/peakenergy/jobs/5185852007) | Burlingame, California |
 | Statkraft | [Estágio Engenharia de Performance](https://jobs.smartrecruiters.com/Statkraft1/744000165832568) | Florianópolis, Santa Catarina, Brazil |
 | Statkraft | [Internship as Quantitative Analyst (m/f/d) in Intraday Trading](https://jobs.smartrecruiters.com/Statkraft1/744000166292964) | Düsseldorf, North Rhine-Westphalia, Germany |
+| Statkraft | [Summer Internship 2027 - Teknisk avdeling vind, Region Midt](https://jobs.smartrecruiters.com/Statkraft1/744000168174299) **New** | Åfjord, , Norway |
+| Statkraft | [Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines](https://jobs.smartrecruiters.com/Statkraft1/744000168175689) **New** | Oslo, Oslo County, Norway |
+| Statkraft | [Summer Internship 2027 – Data-Driven Wind Turbine Health Assessment](https://jobs.smartrecruiters.com/Statkraft1/744000168174609) **New** | Oslo, Oslo County, Norway |
+| Statkraft | [Summer Internship 2027 – Develop &amp; Construct / Data &amp; Performance](https://jobs.smartrecruiters.com/Statkraft1/744000168174304) **New** | Oslo, Oslo County, Norway |
+| Statkraft | [Summer Internship 2027 – Project Information Governance](https://jobs.smartrecruiters.com/Statkraft1/744000168173194) **New** | Oslo, Oslo County, Norway |
+| Statkraft | [Summer Internship 2027 – TTC Civil and Dam Safety](https://jobs.smartrecruiters.com/Statkraft1/744000168174149) **New** | Oslo, Oslo County, Norway |
+| Statkraft | [Summer Internship 2027 – Technology &amp; Process / Develop &amp; Construct](https://jobs.smartrecruiters.com/Statkraft1/744000168174470) **New** | Oslo, Oslo County, Norway |
+| Statkraft | [Summer Internship 2027 – ‘New Renewables Cost of Energy’ team](https://jobs.smartrecruiters.com/Statkraft1/744000168175919) **New** | Oslo, Oslo County, Norway |
 
 </details>
 
