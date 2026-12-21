@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1490 open internships** from 77 organizations · 39 remote · 38 new this week · updated Dec 20, 2026
+**1481 open internships** from 77 organizations · 39 remote · 41 new this week · updated Dec 20, 2026
 
-[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (144) · [Finance & trading](#finance--trading) (141) · [Space, hardware & robotics](#space-hardware--robotics) (864) · [Transportation](#transportation) (120) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (32) · [Games & media](#games--media) (32)
+[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (144) · [Finance & trading](#finance--trading) (140) · [Space, hardware & robotics](#space-hardware--robotics) (856) · [Transportation](#transportation) (120) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (32) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -240,7 +240,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Carta | [AMEA Implementations Intern](https://job-boards.greenhouse.io/carta/jobs/8213839003) | Singapore |
 | Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) | Hybrid - New York, NY |
 
-<details><summary>136 more</summary>
+<details><summary>135 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -332,7 +332,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Robinhood | [People Partner Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) | New York, NY |
 | Robinhood | [Product Design Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) | New York, NY |
 | Robinhood | [Product Regulatory and Privacy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) | New York, NY; Washington, DC |
-| Robinhood | [Software Engineering Intern, Android (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) | Menlo Park, CA; New York, NY |
 | Robinhood | [Software Engineering Intern, iOS (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Menlo Park, CA |
 | Schonfeld | [2027 Business Analytics Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | New York, New York, United States |
 | Schonfeld | [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) | New York, New York, United States |
@@ -387,13 +386,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Bosch | [&#91;Bosch HcP - Internship&#93; AI Deployment &amp; Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) **New** | An Phuoc Commune, Dong Nai, Vietnam |
+| Bosch | [Internship in Service Workshop](https://jobs.smartrecruiters.com/BoschGroup/744000168163559) **New** | Bukit Jelutong, Shah Alam, Malaysia |
 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) **New** | San Francisco, CA |
 | AON3D | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |
 | Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) | San Francisco |
 | Formlabs | [Business Systems Engineer Intern (Summer 2027)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | Somerville, MA |
 
-<details><summary>859 more</summary>
+<details><summary>851 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -431,7 +430,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [2026 Internship, SAP S/4HANA Transformation Project Coordinator (AmaP/ICO)](https://jobs.smartrecruiters.com/BoschGroup/744000142837878) | Amata City Rayong Industrial Estate, Amata City Rayong Industrial Estate, Thailand |
 | Bosch | [A.I. Integration Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) | Albion, IN, United States |
 | Bosch | [AI &amp; Cloud Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159889329) | Sofia, Bosch Digital, Sofia City Province, Bulgaria |
-| Bosch | [AI Engineer Intern (6-month fulltime Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000165920789) | Ho Chi Minh, , Vietnam |
 | Bosch | [AI Manufacturing Engineer – CURRICULAR INTERNSHIP (m/f/d)](https://jobs.smartrecruiters.com/BoschGroup/744000157442289) | Nonantola, Emilia-Romagna, Italy |
 | Bosch | [AI Research Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) | Pittsburgh, PA, United States |
 | Bosch | [AI Research Intern – Time Series Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000161339309) | Sunnyvale, California, United States |
@@ -985,6 +983,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum – Produkt- und Projektmanagement REF295388E](https://jobs.smartrecruiters.com/BoschGroup/744000146901714) | Solothurn/Zuchwil, SO, Switzerland |
 | Bosch | [Praktikum – Projektmanagement Einkauf Power Tools Accessories REF297531B](https://jobs.smartrecruiters.com/BoschGroup/744000152921319) | Solothurn/Zuchwil, , Switzerland |
 | Bosch | [Praktikum: Globale Recruiting-Governance &amp; Diversity, Equity and Inclusion (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000164549369) | Gerlingen, BW, Germany |
+| Bosch | [Praktikum: IT Prozessautomatisierung im Bereich Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000168166269) **New** | Eisenach, TH, Germany |
 | Bosch | [Production Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167690021) | Šimanovci, Vojvodina, Serbia |
 | Bosch | [Production Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165666031) | Batu Kawan, Penang, Malaysia |
 | Bosch | [Project Management / Test Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159649749) | Plymouth, MI, United States |
@@ -1067,18 +1066,17 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Working Student Production Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000162663049) | Blaj, Alba, Romania |
 | Bosch | [Working Student Spare Parts Planning](https://jobs.smartrecruiters.com/BoschGroup/744000154361569) | Blaj, Alba, Romania |
 | Bosch | [Working Student Support for Production](https://jobs.smartrecruiters.com/BoschGroup/744000158774179) | Blaj, Alba, Romania |
-| Bosch | [Working Student in Sales Planning](https://jobs.smartrecruiters.com/BoschGroup/744000164009949) | Cluj-Napoca, CJ, Romania |
 | Bosch | [Workshop Intern (Balikpapan)](https://jobs.smartrecruiters.com/BoschGroup/744000163901089) | Balikpapan, , Indonesia |
 | Bosch | [&#91;BD&#93; Admin Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164534590) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;BD&#93; Software Developer Intern (Backend/ JavaScript / APIs / CI/CD )](https://jobs.smartrecruiters.com/BoschGroup/744000158706539) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;BGSV/PJ-TE&#93; Project Management Assistant Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164494669) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;BST&#93; Embedded Software Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165018169) | Hanoi, , Vietnam |
 | Bosch | [&#91;BSV&#93; Embedded Software Intern (C/C++, Modeling Language)](https://jobs.smartrecruiters.com/BoschGroup/744000163812900) | Hanoi, , Vietnam |
+| Bosch | [&#91;Bosch HcP - Internship&#93; AI Deployment &amp; Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) **New** | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Digitization and Quality Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167796589) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; General Affairs Intern](https://jobs.smartrecruiters.com/BoschGroup/744000161409674) | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Preventive Maintenance Planning Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160528589) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Problem Solving Admin Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164946129) | An Phuoc Commune, Dong Nai, Vietnam |
-| Bosch | [&#91;Bosch HcP - Internship&#93; Production Engineering Intern (MFO)](https://jobs.smartrecruiters.com/BoschGroup/744000163800997) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Production Engineering Intern (Toolshop &amp; Fineblanking)](https://jobs.smartrecruiters.com/BoschGroup/744000145439579) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Production Maintenance Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163808919) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Project and Calibration Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167354689) | An Phuoc Commune, Dong Nai, Vietnam |
@@ -1094,23 +1092,16 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch HcP – Internship&#93; Production Process Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163957035) | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D - Internship&#93; Java Web Developing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000128399769) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Mechanical Design Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167816541) **New** | Ho Chi Minh City, , Vietnam |
-| Bosch | [&#91;Bosch R&amp;D – Internship&#93; Simulation Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159548369) | Ho Chi Minh City, , Vietnam |
+| Bosch | [&#91;Bosch R&amp;D – Internship&#93; Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Technical Documentation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148380925) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;CTG&#93; Financial Data Analyst Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163802249) | Hồ Chí Minh, Tân Binh, Vietnam |
 | Bosch | [&#91;EDA&#93; Intern for Embedded Software](https://jobs.smartrecruiters.com/BoschGroup/744000143758952) | Hanoi, , Vietnam |
 | Bosch | [&#91;EET&#93; Digital Marketing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000136452010) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;EMN&#93; Internship – Automotive Hardware Penetration Testing](https://jobs.smartrecruiters.com/BoschGroup/744000144233170) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;EMN&#93; Mechanical Engineer Intern (6-month fulltime Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000159812539) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
-| Bosch | [&#91;EPC1&#93; Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165694465) | Ho Chi Minh, , Vietnam |
-| Bosch | [&#91;EPC2&#93; Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165697419) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;ETA&#93; Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165695734) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;HRL&#93; HR Intern (Learning &amp; Development)](https://jobs.smartrecruiters.com/BoschGroup/744000157951834) | Tân Bình, Thành phố Hồ Chí Minh, Vietnam |
-| Bosch | [&#91;Internship Program Q1 2027&#93; AI Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159329040) | Ho Chi Minh, , Vietnam |
-| Bosch | [&#91;Internship Program Q1 2027&#93; Automation Test Engineer Intern (Selenium)](https://jobs.smartrecruiters.com/BoschGroup/744000159329649) | Ho Chi Minh, , Vietnam |
-| Bosch | [&#91;Internship Program Q1 2027&#93; DevOps Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159327500) | Ho Chi Minh, , Vietnam |
-| Bosch | [&#91;Internship Program Q1 2027&#93; Embedded Software Engineer Intern (C/C++/Linux)](https://jobs.smartrecruiters.com/BoschGroup/744000165640849) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;Internship Program Q1 2027&#93; Embedded Software Intern (C/C++)](https://jobs.smartrecruiters.com/BoschGroup/744000162666349) | Hanoi, , Vietnam |
-| Bosch | [&#91;Internship Program Q1 2027&#93; Fullstack Engineer Intern (Java/NodeJS/Python/Django/React/.NET)](https://jobs.smartrecruiters.com/BoschGroup/744000159328650) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;Internship&#93; AI &amp; Automation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900459) | Thu Duc City, , Vietnam |
 | Bosch | [&#91;Internship&#93; Digital Engagement &amp; Operations Assistant Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167642602) | Thành phố Hồ Chí Minh, , Vietnam |
 | Bosch | [&#91;Internship&#93; Facility Operations Intern](https://jobs.smartrecruiters.com/BoschGroup/744000141642669) | Thu Duc City, Ho Chi Minh, , Vietnam |
