@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1489 open internships** from 77 organizations · 39 remote · 37 new this week · updated Dec 20, 2026
+**1490 open internships** from 77 organizations · 39 remote · 38 new this week · updated Dec 20, 2026
 
-[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (144) · [Finance & trading](#finance--trading) (141) · [Space, hardware & robotics](#space-hardware--robotics) (863) · [Transportation](#transportation) (120) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (32) · [Games & media](#games--media) (32)
+[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (144) · [Finance & trading](#finance--trading) (141) · [Space, hardware & robotics](#space-hardware--robotics) (864) · [Transportation](#transportation) (120) · [Health & biotech](#health--biotech) (151) · [Energy](#energy) (32) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -387,13 +387,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Bosch | [ESTÁGIO EM ENG. QUALIDADE DE COMPRAS](https://jobs.smartrecruiters.com/BoschGroup/744000167889799) **New** | Pomerode, SANTA CATARINA, Brazil |
+| Bosch | [&#91;Bosch HcP - Internship&#93; AI Deployment &amp; Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) **New** | An Phuoc Commune, Dong Nai, Vietnam |
 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) **New** | San Francisco, CA |
 | AON3D | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |
 | Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) | San Francisco |
 | Formlabs | [Business Systems Engineer Intern (Summer 2027)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | Somerville, MA |
 
-<details><summary>858 more</summary>
+<details><summary>859 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -461,6 +461,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) | Atlanta, GA, United States |
 | Bosch | [Digital Training &amp; Customer Engagement Internship (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162502960) | São João, Aveiro, Portugal |
 | Bosch | [Digitalization Smart Start](https://jobs.smartrecruiters.com/BoschGroup/744000152593859) | Bursa, , Turkey |
+| Bosch | [ESTÁGIO EM ENG. QUALIDADE DE COMPRAS](https://jobs.smartrecruiters.com/BoschGroup/744000167889799) **New** | Pomerode, SANTA CATARINA, Brazil |
 | Bosch | [ESTÁGIO EM ENGENHARIA HIDRÁULICA INDUSTRIAL](https://jobs.smartrecruiters.com/BoschGroup/744000153750489) | [Itatiba, SP, Brazil](https://jobs.smartrecruiters.com/BoschGroup/744000153750489) · [Itatiba, SP, Brazil](https://jobs.smartrecruiters.com/BoschGroup/744000162383909) |
 | Bosch | [ESTÁGIO EM MANUFATURA](https://jobs.smartrecruiters.com/BoschGroup/744000164877309) | Pomerode, SC, Brazil |
 | Bosch | [ESTÁGIO EM MANUTENÇÃO](https://jobs.smartrecruiters.com/BoschGroup/744000157814730) | Pomerode, SANTA CATARINA, Brazil |
