@@ -3286,6 +3286,26 @@
       },
       {
         "field": "Technology & AI",
+        "first_seen": "2026-12-22",
+        "id": "8446166",
+        "location": "Austin; New York City",
+        "organization": "MongoDB",
+        "remote": false,
+        "title": "2027 - Sales Intern, US",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-22",
+        "id": "8446170",
+        "location": "Toronto",
+        "organization": "MongoDB",
+        "remote": false,
+        "title": "Sales Intern",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
+      },
+      {
+        "field": "Technology & AI",
         "first_seen": "2026-12-17",
         "id": "8462940",
         "location": "New York City",
@@ -3488,16 +3508,6 @@
         "remote": false,
         "title": "Electrical Engineer Intern, Implant Embedded Systems",
         "url": "https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "8020751003",
-        "location": "Austin, Texas, United States",
-        "organization": "Neuralink",
-        "remote": false,
-        "title": "Histopathology Intern",
-        "url": "https://boards.greenhouse.io/neuralink/jobs/8020751003?gh_jid=8020751003"
       },
       {
         "field": "Health & biotech",
@@ -4400,6 +4410,16 @@
       },
       {
         "field": "Finance & trading",
+        "first_seen": "2026-12-22",
+        "id": "8207970",
+        "location": "Menlo Park, CA",
+        "organization": "Robinhood",
+        "remote": false,
+        "title": "Security Risk Management Intern (Summer 2027)",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970"
+      },
+      {
+        "field": "Finance & trading",
         "first_seen": "2026-12-17",
         "id": "8357464",
         "location": "New York, NY",
@@ -4697,26 +4717,6 @@
         "remote": false,
         "title": "Propulsion Analyst Intern Summer 2027",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986820003"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "7986874003",
-        "location": "Albuquerque, NM",
-        "organization": "Rocket Lab",
-        "remote": false,
-        "title": "Security Analyst Intern Summer 2027",
-        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986874003"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "7986954003",
-        "location": "Long Beach, CA",
-        "organization": "Rocket Lab",
-        "remote": false,
-        "title": "Security Analyst Intern Spring 2027",
-        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986954003"
       },
       {
         "field": "Space, hardware & robotics",
@@ -5902,6 +5902,16 @@
         "remote": false,
         "title": "2027 Internship - AI Associate: Equity Long/Short",
         "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5275320007"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-22",
+        "id": "5335196007",
+        "location": "Hong Kong, Singapore",
+        "organization": "Verition Fund Management",
+        "remote": false,
+        "title": "2027 Platform, Non-Investment Internship (APAC)",
+        "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5335196007"
       }
     ],
     "since": "2026-12-17"
@@ -6497,6 +6507,16 @@
         "remote": false,
         "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060"
+      },
+      {
+        "field": "Transportation",
+        "first_seen": "2026-12-22",
+        "id": "8508232",
+        "location": "Mountain View, California",
+        "organization": "Waymo",
+        "remote": false,
+        "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+        "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
       }
     ],
     "since": "2026-12-17"
@@ -14852,6 +14872,16 @@
         "remote": false,
         "title": "ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168595639"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168599821",
+        "location": "Campina Grande do Sul, PR, Brazil",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168599821"
       }
     ],
     "since": "2026-12-17"

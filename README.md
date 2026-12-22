@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1483 open internships** from 77 organizations · 39 remote · 99 new this week · updated Dec 22, 2026
+**1486 open internships** from 77 organizations · 39 remote · 105 new this week · updated Dec 22, 2026
 
-[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (855) · [Transportation](#transportation) (121) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (39) · [Games & media](#games--media) (32)
+[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (149) · [Finance & trading](#finance--trading) (138) · [Space, hardware & robotics](#space-hardware--robotics) (854) · [Transportation](#transportation) (122) · [Health & biotech](#health--biotech) (146) · [Energy](#energy) (39) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -78,13 +78,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| MongoDB | [2027 - Sales Intern, US](https://www.mongodb.com/careers/job/?gh_jid=8446166) **New** | Austin; New York City |
 | Airbnb | [Data Science Intern, Guest &amp; Host (PhD)](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) **New** | San Francisco, CA |
 | Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) **New** | Los Angeles, California |
 | Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) **New** | San Mateo, CA United States |
 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) **New** | [Hybrid](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) · [Hybrid](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
-| Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) | [Reykjavík](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) · [Vancouver, BC](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) · [Warsaw](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 
-<details><summary>142 more</summary>
+<details><summary>144 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -98,6 +98,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Airbnb | [Partnerships Enablement Intern](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) | Paris, France |
 | Airbnb | [Sales Development Intern, Services, France](https://careers.airbnb.com/positions/8372325?gh_jid=8372325) | Paris, France |
 | Airbnb | [Sales Development Intern, Services, Italy](https://careers.airbnb.com/positions/8372095?gh_jid=8372095) | Milan, Italy |
+| Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) | [Reykjavík](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) · [Vancouver, BC](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) · [Warsaw](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | BEES | [Logistics Intern](https://job-boards.greenhouse.io/bees/jobs/8963693002) | São Paulo, São Paulo, Brazil |
 | BEES | [Marketplace Intern](https://job-boards.greenhouse.io/bees/jobs/8963698002) | São Paulo, São Paulo, Brazil |
 | BEES | [Product &amp; Transformation Intern](https://job-boards.greenhouse.io/bees/jobs/8963701002) | São Paulo, São Paulo, Brazil |
@@ -163,6 +164,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | MongoDB | [2027 - Legal Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8313416) | Dublin |
 | MongoDB | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Dublin |
 | MongoDB | [2027 - Tax Intern, New York City](https://www.mongodb.com/careers/job/?gh_jid=8462947) | New York City |
+| MongoDB | [Sales Intern](https://www.mongodb.com/careers/job/?gh_jid=8446170) **New** | Toronto |
 | Notion | [Product Design Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | New York, New York · Remote |
 | Notion | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) | San Francisco, California · Remote |
 | Notion | [Software Engineering Intern, Full Stack (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | San Francisco, California · Remote |
@@ -237,19 +239,21 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Robinhood | [Security Risk Management Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) **New** | Menlo Park, CA |
+| Verition Fund Management | [2027 Platform, Non-Investment Internship (APAC)](https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5335196007) **New** | Hong Kong, Singapore |
 | Virtu Financial | [Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) **New** | New York |
 | Affirm | [IT Engineer Intern (Summer 2027), Early Career](https://job-boards.greenhouse.io/affirm/jobs/8011375003) | San Francisco, California, United States |
 | Brex | [Operations Intern](https://www.brex.com/careers/8936631002?gh_jid=8936631002) | São Paulo, São Paulo, Brazil |
-| Carta | [AMEA Implementations Intern](https://job-boards.greenhouse.io/carta/jobs/8213839003) | Singapore |
-| Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) | Hybrid - New York, NY |
 
-<details><summary>131 more</summary>
+<details><summary>133 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
 | Affirm | [Software Engineer Intern (Summer 2027), Early Career](https://job-boards.greenhouse.io/affirm/jobs/8011590003) | San Francisco, California, United States |
 | Brex | [Software Engineer, Internship - 2027](https://www.brex.com/careers/8935242002?gh_jid=8935242002) | São Paulo, São Paulo, Brazil |
+| Carta | [AMEA Implementations Intern](https://job-boards.greenhouse.io/carta/jobs/8213839003) | Singapore |
 | Carta | [Marketing Intern](https://job-boards.greenhouse.io/carta/jobs/8154341003) | Singapore |
+| Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) | Hybrid - New York, NY |
 | Coinbase | [Associate Product Manager Intern](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) | Hybrid - San Francisco, CA |
 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) | Hybrid - New York, NY |
 | Coinbase | [Institutional Operations Intern](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) | Hybrid - New York, NY |
@@ -391,7 +395,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | AON3D | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |
 | Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) | San Francisco |
 
-<details><summary>850 more</summary>
+<details><summary>849 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -465,6 +469,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [ESTÁGIO SUPERIOR - ADMINISTRATIVO - VAGA AFIRMATIVA PARA PESSOA COM DEFICIÊNCIA (36477)](https://jobs.smartrecruiters.com/BoschGroup/744000160967324) | Joinville, SC, Brazil |
 | Bosch | [ESTÁGIO SUPERIOR - AFIRMATIVA PARA MULHERES NEGRAS (36576)](https://jobs.smartrecruiters.com/BoschGroup/744000166216067) | Campinas, SP, Brazil |
 | Bosch | [ESTÁGIO SUPERIOR - BELO HORIZONTE (36221)](https://jobs.smartrecruiters.com/BoschGroup/744000166214609) | Belo Horizonte, MG, Brazil |
+| Bosch | [ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881)](https://jobs.smartrecruiters.com/BoschGroup/744000168599821) **New** | Campina Grande do Sul, PR, Brazil |
 | Bosch | [ESTÁGIO SUPERIOR COMUNICAÇÃO INTERNA - SOROCABA (36845)](https://jobs.smartrecruiters.com/BoschGroup/744000167033099) | Sorocaba, SP, Brazil |
 | Bosch | [ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924)](https://jobs.smartrecruiters.com/BoschGroup/744000168595639) **New** | Sorocaba, SP, Brazil |
 | Bosch | [ESTÁGIO SUPERIOR ENGENHARIA - SOROCABA (36480)](https://jobs.smartrecruiters.com/BoschGroup/744000167033129) | Sorocaba, SP, Brazil |
@@ -1200,8 +1205,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Rocket Lab | [Propulsion Analyst Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) | Long Beach, CA |
 | Rocket Lab | [Quality Engineering Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) | Long Beach, CA |
 | Rocket Lab | [R&amp;D Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) | Albuquerque, NM |
-| Rocket Lab | [Security Analyst Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986954003) | Long Beach, CA |
-| Rocket Lab | [Security Analyst Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986874003) | Albuquerque, NM |
 | Rocket Lab | [Supply Chain Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) | [Middle River, MD](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) · [Tucson, AZ](https://job-boards.greenhouse.io/rocketlab/jobs/7990378003) |
 | Rocket Lab | [Supply Chain Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003) | [Long Beach, CA](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003) · [Middle River, MD](https://job-boards.greenhouse.io/rocketlab/jobs/7990063003) · [Silver Spring, MD](https://job-boards.greenhouse.io/rocketlab/jobs/7999237003) |
 | Rocket Lab | [Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) | [Chantilly, VA](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) · [Pasadena, CA](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) · [Tucson, AZ](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) |
@@ -1252,12 +1255,12 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Waymo | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232) **New** | Mountain View, California |
 | Lucid Motors | [AME Intern - Logistics Engineering](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) **New** | Phoenix, AZ |
-| Waymo | [2027 Summer Intern, MS/PhD, Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8193731) **New** | San Francisco, California |
 | Lyft | [Applied Scientist Intern, PhD (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | San Francisco, CA |
 | Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA |
 
-<details><summary>117 more</summary>
+<details><summary>118 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1334,6 +1337,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, MS/PhD, Research, Perception Foundation Models](https://careers.withwaymo.com/jobs?gh_jid=8257801) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Semantics](https://careers.withwaymo.com/jobs?gh_jid=8244128) | Mountain View, California, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Sensor Performance Engineer](https://careers.withwaymo.com/jobs?gh_jid=8319171) | Mountain View, CA, USA |
+| Waymo | [2027 Summer Intern, MS/PhD, Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8193731) **New** | San Francisco, California |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency](https://careers.withwaymo.com/jobs?gh_jid=8287385) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel &amp; Machine Learning](https://careers.withwaymo.com/jobs?gh_jid=8233746) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity](https://careers.withwaymo.com/jobs?gh_jid=8234161) | Mountain View, CA, USA |
@@ -1391,7 +1395,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Cell Signaling Technology | [Business Development Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731461006) | DANVERS, MA |
 | General Proximity | [Research Associate Intern, Assay Development &amp; Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | San Francisco, CA |
 
-<details><summary>142 more</summary>
+<details><summary>141 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1515,7 +1519,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Neuralink | [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | South San Francisco, California, United States |
 | Neuralink | [Embedded Software Engineer Intern, Implant Embedded Systems](https://boards.greenhouse.io/neuralink/jobs/6283663003?gh_jid=6283663003) | Austin, Texas, United States; South San Francisco, California, United States |
 | Neuralink | [Firmware Engineer Intern, Robotics and Surgery Engineering](https://boards.greenhouse.io/neuralink/jobs/6648992003?gh_jid=6648992003) | South San Francisco, California, United States |
-| Neuralink | [Histopathology Intern](https://boards.greenhouse.io/neuralink/jobs/8020751003?gh_jid=8020751003) | Austin, Texas, United States |
 | Neuralink | [Machine Learning Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/6594261003?gh_jid=6594261003) | Austin, Texas, United States; South San Francisco, California, United States |
 | Neuralink | [Manufacturing Intern, Surgery &amp; Robot Hardware](https://boards.greenhouse.io/neuralink/jobs/7666761003?gh_jid=7666761003) | South San Francisco, California, United States |
 | Neuralink | [Mechanical Engineering Intern, Brain Interfaces](https://boards.greenhouse.io/neuralink/jobs/6545426003?gh_jid=6545426003) | Austin, Texas, United States; South San Francisco, California, United States |
