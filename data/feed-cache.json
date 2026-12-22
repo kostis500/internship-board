@@ -2527,16 +2527,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8027923",
-        "location": "Hong Kong; Shanghai",
-        "organization": "Jump Trading",
-        "remote": false,
-        "title": "Campus Python Software Engineer (Intern)",
-        "url": "https://www.jumptrading.com/hr/job?gh_jid=8027923"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8027938",
         "location": "Hong Kong; Shanghai; Singapore",
         "organization": "Jump Trading",
@@ -5987,6 +5977,16 @@
         "remote": false,
         "title": "Product Design Mechanical Engineer (Summer Co-op)",
         "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007"
+      },
+      {
+        "field": "Technology & AI",
+        "first_seen": "2026-12-21",
+        "id": "5331169007",
+        "location": "Taipei, Taiwan",
+        "organization": "Verkada",
+        "remote": false,
+        "title": "Supply Chain Internship - Taiwan",
+        "url": "https://job-boards.greenhouse.io/verkada/jobs/5331169007"
       },
       {
         "field": "Technology & AI",
@@ -9646,16 +9646,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000156256901",
-        "location": "Stuttgart, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Pflichtpraktikum in der Fertigungsplanung Magnetventil",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156256901"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000156293090",
         "location": "České Budějovice, , Czechia",
         "organization": "Bosch",
@@ -10982,16 +10972,6 @@
         "remote": false,
         "title": "Internship in Logistics / Supply Chain",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161998069"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000162037033",
-        "location": "Beograd, , Serbia",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Data Administration Internship",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162037033"
       },
       {
         "field": "Space, hardware & robotics",
@@ -13296,16 +13276,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000166387321",
-        "location": "Wien, Wien, Austria",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166387321"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000166405879",
         "location": "Eisenach, TH, Germany",
         "organization": "Bosch",
@@ -14066,16 +14036,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000167365129",
-        "location": "Ho Chi Minh, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Hardware Internship for High-Performance Computing Platform (3–6 Months)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167365129"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000167369139",
         "location": "South Jakarta, DKI Jakarta, Indonesia",
         "organization": "Bosch",
@@ -14232,16 +14192,6 @@
         "remote": false,
         "title": "Undergraduate Placement Year 2027 – Customer Logistics Internship",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167624239"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000167630889",
-        "location": "Wien, Wien, Austria",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum UX/UI Design (w/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167630889"
       },
       {
         "field": "Space, hardware & robotics",
@@ -14686,32 +14636,12 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-21",
-        "id": "744000168208732",
-        "location": "München, BY, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship in Product Management and Digital Strategy",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168208732"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-21",
         "id": "744000168209124",
         "location": "Braga, Braga, Portugal",
         "organization": "Bosch",
         "remote": false,
         "title": "Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168209124"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-21",
-        "id": "744000168218061",
-        "location": "München, BY, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum Produktmanagement und Digitalstrategie (w/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168218061"
       },
       {
         "field": "Space, hardware & robotics",
@@ -14832,6 +14762,66 @@
         "remote": false,
         "title": "[SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168450649"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168457169",
+        "location": "Ho Chi Minh, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[EMN] Hardware Internship for High-Performance Computing Platform (3–6 Months)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168457169"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168477589",
+        "location": "Wien, Wien, Austria",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168477589"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168479372",
+        "location": "Wien, Wien, Austria",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum UX/UI Design (w/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168479372"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168496043",
+        "location": "München, BY, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Mandatory Internship in Product Management and Digital Strategy",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168496043"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168496857",
+        "location": "München, BY, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Pflichtpraktikum Produktmanagement und Digitalstrategie",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168496857"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168503416",
+        "location": "Aveiro, , Portugal",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Estágio em Assistência Executiva e Gestão Administrativa (f/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168503416"
       }
     ],
     "since": "2026-12-17"
@@ -16102,6 +16092,16 @@
         "remote": false,
         "title": "Summer Internship 2027 – ‘New Renewables Cost of Energy’ team",
         "url": "https://jobs.smartrecruiters.com/Statkraft1/744000168175919"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-21",
+        "id": "744000168482579",
+        "location": "Milan, Lombardy, Italy",
+        "organization": "Statkraft",
+        "remote": false,
+        "title": "Downstream Origination Support Intern",
+        "url": "https://jobs.smartrecruiters.com/Statkraft1/744000168482579"
       }
     ],
     "since": "2026-12-17"
