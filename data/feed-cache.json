@@ -6561,16 +6561,6 @@
       {
         "field": "Energy",
         "first_seen": "2026-12-17",
-        "id": "12638cfd-8bad-40b5-88b4-1fe3b21aec8f",
-        "location": "Devens, MA",
-        "organization": "Commonwealth Fusion Systems",
-        "remote": false,
-        "title": "Intern - Cryogenics Engineer - Spring 2027",
-        "url": "https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f"
-      },
-      {
-        "field": "Energy",
-        "first_seen": "2026-12-17",
         "id": "32987ab7-59ed-4364-a012-91cbece8877a",
         "location": "Devens, MA",
         "organization": "Commonwealth Fusion Systems",
@@ -7296,32 +7286,12 @@
       {
         "field": "Health & biotech",
         "first_seen": "2026-12-17",
-        "id": "87ae81ed-831f-4bc3-b12b-bf9a77f954c0",
-        "location": "China - Shanghai",
-        "organization": "Veeva Systems",
-        "remote": false,
-        "title": "Intern Technical Consultant",
-        "url": "https://jobs.lever.co/veeva/87ae81ed-831f-4bc3-b12b-bf9a77f954c0"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
         "id": "a8838f9d-dbaa-4910-9db2-439aec79d281",
         "location": "China - Shanghai",
         "organization": "Veeva Systems",
         "remote": false,
         "title": "Intern Business Consulting",
         "url": "https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "bd55ddbb-577f-4961-aeeb-c3736af0b110",
-        "location": "China - Shanghai",
-        "organization": "Veeva Systems",
-        "remote": false,
-        "title": "Implementation Consultant Intern",
-        "url": "https://jobs.lever.co/veeva/bd55ddbb-577f-4961-aeeb-c3736af0b110"
       },
       {
         "field": "Health & biotech",
@@ -10606,16 +10576,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000160880278",
-        "location": "Tranås, Jönköpings län, Sweden",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship – Logistics Procurement Planning",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160880278"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000160893632",
         "location": "Braga, Braga, Portugal",
         "organization": "Bosch",
@@ -10956,16 +10916,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000161849899",
-        "location": "Cernusco sul Naviglio, Lombardia, Italy",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Contract Management & Export Control Intern (m/f/d)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161849899"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000161998069",
         "location": "Shah Alam, Selangor, Malaysia",
         "organization": "Bosch",
@@ -11226,16 +11176,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000162492837",
-        "location": "Aveiro, , Portugal",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Extracurricular Internship: iOS Developer (f/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162492837"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000162493309",
         "location": "Aveiro, , Portugal",
         "organization": "Bosch",
@@ -11422,16 +11362,6 @@
         "remote": false,
         "title": "Academic Internship – Digitalization & Automation in Internal Controls (f/m/div.)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163273589"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000163281469",
-        "location": "Aveiro, , Portugal",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Extracurricular Internship: Administrative Assistant for Center of Engineering (f/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163281469"
       },
       {
         "field": "Space, hardware & robotics",
@@ -11816,16 +11746,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000163996269",
-        "location": "Salzgitter, NDS, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Pflichtpraktikum Projektmanagement – Neuanlauf & Fertigung von Steuergeräten",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163996269"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000164008572",
         "location": "Leinfelden-Echterdingen, BW, Germany",
         "organization": "Bosch",
@@ -11902,16 +11822,6 @@
         "remote": false,
         "title": "Praktikum im Bereich Automatisierung, Digitalisierung und fertigungsinterne Logistik",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164248669"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000164251154",
-        "location": "Hatvan, , Hungary",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Logisztikai tervező gyakornok",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164251154"
       },
       {
         "field": "Space, hardware & robotics",
@@ -12072,16 +11982,6 @@
         "remote": false,
         "title": "[BGSV/PJ-TE] Project Management Assistant Intern",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164494669"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000164496469",
-        "location": "Budapest, , Hungary",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "eAxle System Validation Trainee",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164496469"
       },
       {
         "field": "Space, hardware & robotics",
@@ -12992,16 +12892,6 @@
         "remote": false,
         "title": "Internship for Mobility Solutions, Purchasing - Technology & AI (M/BDO4-PU) - (6 months)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165931574"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000165939879",
-        "location": "Budapest, , Hungary",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Termékportfólió-menedzsment gyakornok",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165939879"
       },
       {
         "field": "Space, hardware & robotics",
@@ -14815,13 +14705,153 @@
       },
       {
         "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-21",
-        "id": "744000168503416",
+        "first_seen": "2026-12-22",
+        "id": "744000168509770",
         "location": "Aveiro, , Portugal",
         "organization": "Bosch",
         "remote": false,
-        "title": "Estágio em Assistência Executiva e Gestão Administrativa (f/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168503416"
+        "title": "Extracurricular Internship: Industrialization Project Management (f/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168509770"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168520599",
+        "location": "Leinfelden-Echterdingen, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im internationalen Produktmanagement",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168520599"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168521880",
+        "location": "Reutlingen, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum in der Halbleiterprozessentwicklung – Reinraumprozesse",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168521880"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168526040",
+        "location": "Torino, Piemonte, Italy",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Administrative Assistant Internship",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168526040"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168532854",
+        "location": "Sunnyvale, CA, United States",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Software Engineering Intern – Agentic AI Platform",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168536169",
+        "location": "Karlsruhe, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168536169"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168541289",
+        "location": "Wien, Wien, Austria",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im technischen Projekt- & Qualitätsmanagement (w/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541289"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168541949",
+        "location": "Reutlingen, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Praktikum im Bereich Halbleitertechnologie - Reinraum & Prozessanalytik",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541949"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168543134",
+        "location": "Aveiro, , Portugal",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Extracurricular Internship: Test Management (f/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168543134"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168551214",
+        "location": "Aveiro, , Portugal",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Estágio Extracurricular: Assistência Executiva e Gestão Administrativa (f/m/div.)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168551214"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168555689",
+        "location": "Torino, Piemonte, Italy",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Sales & Project Support Internship",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168555689"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168589749",
+        "location": "San Francisco, Heredia, Costa Rica",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168589749"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168589847",
+        "location": "Warszawa, Województwo mazowieckie, Poland",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168589847"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168594549",
+        "location": "Warszawa, Województwo mazowieckie, Poland",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Płatny staż w dziale IT - Wsparcie w obszarze CAX/PLM (k/m)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168594549"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168595639",
+        "location": "Sorocaba, SP, Brazil",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168595639"
       }
     ],
     "since": "2026-12-17"
@@ -15741,16 +15771,6 @@
       {
         "field": "Health & biotech",
         "first_seen": "2026-12-17",
-        "id": "744000167035203",
-        "location": "Lancaster, PA, United States",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "BioSafety Intern",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167035203"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
         "id": "744000167036920",
         "location": "Lancaster, PA, United States",
         "organization": "Eurofins Scientific",
@@ -15767,26 +15787,6 @@
         "remote": false,
         "title": "Stability Intern",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000167039189"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000167039619",
-        "location": "Lancaster, PA, United States",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Chemistry Intern",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167039619"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000167044339",
-        "location": "Lancaster, PA, United States",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Laboratory Intern",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000167044339"
       },
       {
         "field": "Health & biotech",
