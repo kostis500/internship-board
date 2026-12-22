@@ -943,16 +943,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "4705640006",
-        "location": "San Francisco",
-        "organization": "Astranis",
-        "remote": false,
-        "title": "Propulsion Test Intern (Summer 2027)",
-        "url": "https://job-boards.greenhouse.io/astranis/jobs/4705640006"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "4705648006",
         "location": "San Francisco",
         "organization": "Astranis",
@@ -5574,8 +5564,7 @@
         "url": "https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "greenhouse/stripe": {
     "jobs": [
@@ -6218,16 +6207,6 @@
         "remote": false,
         "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
-        "id": "8240198",
-        "location": "Mountain View, CA, USA",
-        "organization": "Waymo",
-        "remote": false,
-        "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
-        "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198"
       },
       {
         "field": "Transportation",
@@ -7385,8 +7364,7 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/zoox": {
     "jobs": [
@@ -10058,16 +10036,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000158661249",
-        "location": "Yokohama, Kanagawa, Japan",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internal Communications & Digital Workplace Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158661249"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000158672879",
         "location": "Ansbach, Mittelfranken, Germany",
         "organization": "Bosch",
@@ -11698,16 +11666,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000163812900",
-        "location": "Hanoi, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[BSV] Embedded Software Intern (C/C++, Modeling Language)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163812900"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000163813869",
         "location": "Yokohama, Kanagawa, Japan",
         "organization": "Bosch",
@@ -12124,16 +12082,6 @@
         "remote": false,
         "title": "【DCJP】Bosch Rexroth Corporation Internship at Controlling Department",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164431278"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000164466959",
-        "location": "Ho Chi Minh, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[SX/BSV-VN] Embedded Android Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164466959"
       },
       {
         "field": "Space, hardware & robotics",
@@ -13284,16 +13232,6 @@
         "remote": false,
         "title": "Scalable Firmware Update Systems Intern",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166268159"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000166370299",
-        "location": "Ho Chi Minh city, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166370299"
       },
       {
         "field": "Space, hardware & robotics",
@@ -14864,6 +14802,36 @@
         "remote": false,
         "title": "Praktikum im Bereich Prozess Integration / Technologie",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168293749"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168328399",
+        "location": "Sunnyvale, CA, United States",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "AI/ML: Foundation Models - Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168372724",
+        "location": "Ho Chi Minh City, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[Internship] Planning Support Intern (Logistics Planning - Japanese speaking)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168372724"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-21",
+        "id": "744000168450649",
+        "location": "Ho Chi Minh, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168450649"
       }
     ],
     "since": "2026-12-17"

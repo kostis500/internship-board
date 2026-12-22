@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1484 open internships** from 77 organizations · 39 remote · 76 new this week · updated Dec 21, 2026 · 2 employer boards could not be reached
+**1481 open internships** from 77 organizations · 39 remote · 79 new this week · updated Dec 21, 2026
 
-[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (137) · [Space, hardware & robotics](#space-hardware--robotics) (852) · [Transportation](#transportation) (122) · [Health & biotech](#health--biotech) (150) · [Energy](#energy) (39) · [Games & media](#games--media) (32)
+[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (137) · [Space, hardware & robotics](#space-hardware--robotics) (850) · [Transportation](#transportation) (121) · [Health & biotech](#health--biotech) (150) · [Energy](#energy) (39) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -59,7 +59,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States · Remote |
-| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) (recheck posting) | Hungary - Budapest · Remote |
+| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) | Hungary - Budapest · Remote |
 
 </details>
 
@@ -391,7 +391,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | AON3D | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |
 | Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) | San Francisco |
 
-<details><summary>847 more</summary>
+<details><summary>845 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -421,7 +421,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Astranis | [Power Electronics Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706427006) | San Francisco |
 | Astranis | [Procurement Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4725805006) | San Francisco |
 | Astranis | [Propulsion Manufacturing Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705648006) | San Francisco |
-| Astranis | [Propulsion Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705640006) | San Francisco |
 | Astranis | [Radiation Effects Engineer Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704335006) | San Francisco |
 | Astranis | [Software Engineer Backend Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4705214006) | San Francisco, CA |
 | Bosch | [2025 Internship - Technical Engineering responsibility (RBTY/TER)](https://jobs.smartrecruiters.com/BoschGroup/744000046811555) | Amata City Rayong Industrial Estate, RAYONG, Thailand |
@@ -433,6 +432,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [AI Research Intern – Time Series Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000161339309) | Sunnyvale, California, United States |
 | Bosch | [AI Research Intern: Wireless Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000156323136) | Pittsburgh, PA, United States |
 | Bosch | [AI for Embedded System Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) | Pittsburgh, PA, United States |
+| Bosch | [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) **New** | Sunnyvale, CA, United States |
 | Bosch | [Academic Internship in Industrial Engineering and Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160893632) | Braga, Braga, Portugal |
 | Bosch | [Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168209124) **New** | Braga, Braga, Portugal |
 | Bosch | [Academic Internship in Management systems or Computing (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160895139) | Braga, Braga, Portugal |
@@ -532,10 +532,8 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Intern, Supply Chain](https://jobs.smartrecruiters.com/BoschGroup/744000150014119) | Singapore, , Singapore |
 | Bosch | [Intern, Workshop Network Development &amp; Digital Excellence](https://jobs.smartrecruiters.com/BoschGroup/744000167591909) | Singapore, Singapore, Singapore |
 | Bosch | [Intern- Plastics Process Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000147075639) | Albion, IN, United States |
-| Bosch | [Internal Communications &amp; Digital Workplace Intern](https://jobs.smartrecruiters.com/BoschGroup/744000158661249) | Yokohama, Kanagawa, Japan |
 | Bosch | [Internship - Digitalization &amp; AI for Wiper Blade Testing](https://jobs.smartrecruiters.com/BoschGroup/744000161264139) | Tienen, Vlaanderen, Belgium |
 | Bosch | [Internship - Recruiting and HR](https://jobs.smartrecruiters.com/BoschGroup/744000152105464) | Madrid, MD, Spain |
-| Bosch | [Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP)](https://jobs.smartrecruiters.com/BoschGroup/744000166370299) | Ho Chi Minh city, , Vietnam |
 | Bosch | [Internship 2025, Technical Engineering Function, Chassis System (RBTY/TEF11) VM-VDS](https://jobs.smartrecruiters.com/BoschGroup/744000036953182) | Amata City Rayong Industrial Estate, RAYONG, Thailand |
 | Bosch | [Internship 2026 (International), Production and Process Engineer, Power Solutions (HmjP/MOE3)](https://jobs.smartrecruiters.com/BoschGroup/744000103638294) | Hemaraj Eastern Seaboard Industrial Estate, RAYONG, Thailand |
 | Bosch | [Internship 2026 and 2027, Customer Team Region (MA/CRA-AZ)](https://jobs.smartrecruiters.com/BoschGroup/744000096950347) | Klong Toei, Bangkok, Thailand |
@@ -1066,7 +1064,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;BD&#93; Software Developer Intern (Backend/ JavaScript / APIs / CI/CD )](https://jobs.smartrecruiters.com/BoschGroup/744000158706539) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;BGSV/PJ-TE&#93; Project Management Assistant Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164494669) | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;BST&#93; Embedded Software Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165018169) | Hanoi, , Vietnam |
-| Bosch | [&#91;BSV&#93; Embedded Software Intern (C/C++, Modeling Language)](https://jobs.smartrecruiters.com/BoschGroup/744000163812900) | Hanoi, , Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; AI Deployment &amp; Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) **New** | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Digitization and Quality Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167796589) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; General Affairs Intern](https://jobs.smartrecruiters.com/BoschGroup/744000161409674) | An Phuoc Commune, , Vietnam |
@@ -1104,6 +1101,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Internship&#93; IT Operations &amp; Low-code Developer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164721839) | Thành phố Hồ Chí Minh, , Vietnam |
 | Bosch | [&#91;Internship&#93; IT Support Intern](https://jobs.smartrecruiters.com/BoschGroup/744000143439069) | Đồng Nai, , Vietnam |
 | Bosch | [&#91;Internship&#93; Japanese &amp; English Speaking Intern – Multiple Openings](https://jobs.smartrecruiters.com/BoschGroup/744000076022718) | Ho Chi Minh, , Vietnam |
+| Bosch | [&#91;Internship&#93; Planning Support Intern (Logistics Planning - Japanese speaking)](https://jobs.smartrecruiters.com/BoschGroup/744000168372724) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Internship&#93; Project Management Intern (Japanese speaking)](https://jobs.smartrecruiters.com/BoschGroup/744000158716380) | Thu Duc City, , Vietnam |
 | Bosch | [&#91;Internship&#93; Sales Intern](https://jobs.smartrecruiters.com/BoschGroup/744000149764269) | Hà Nội, , Vietnam |
 | Bosch | [&#91;Internship&#93; Sales Planning Support Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900529) | Thu Duc City, , Vietnam |
@@ -1116,7 +1114,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;SO&#93; Supply Chain Intern (Japanese N2)](https://jobs.smartrecruiters.com/BoschGroup/744000163608739) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;SO&#93; Supply Chain Intern (Korean/Japanese/German/Chinese + English)](https://jobs.smartrecruiters.com/BoschGroup/744000161022599) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
 | Bosch | [&#91;SO&#93; Translation &amp; Requirement Management Support Intern (Japanese + English required)](https://jobs.smartrecruiters.com/BoschGroup/744000089178395) | Ho Chi Minh City, , Vietnam |
-| Bosch | [&#91;SX/BSV-VN&#93; Embedded Android Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164466959) | Ho Chi Minh, , Vietnam |
+| Bosch | [&#91;SX/BSV-VN&#93; Android Engineer Intern (Embedded/Automotive domain)](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) **New** | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;SX/EIT-MM&#93; SAP Consultant Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165703330) | Tân Bình, Thành phố Hồ Chí Minh, Vietnam |
 | Bosch | [&#91;XC-CE&#93; クロスドメインコンピューティングソリューション事業部/ Internship at the Product Area Access Japan Department (製品:Perfectly keyless)](https://jobs.smartrecruiters.com/BoschGroup/744000071207755) | Bosch Corporation&#95;Internship, Kanagawa, Japan |
 | Bosch | [eAxle System Validation Trainee](https://jobs.smartrecruiters.com/BoschGroup/744000164496469) | Budapest, , Hungary |
@@ -1229,19 +1227,19 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States · Remote |
-| SpaceX | [Spring 2027 Business Operations Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621770002?gh_jid=8621770002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Spring 2027 Civil Engineering Internship](https://boards.greenhouse.io/spacex/jobs/8636143002?gh_jid=8636143002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Spring 2027 Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Spring 2027 Graduate Engineer Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Spring 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Spring 2027 Software Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Summer 2027 Business Operations Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Summer 2027 Civil Engineering Internship](https://boards.greenhouse.io/spacex/jobs/8636144002?gh_jid=8636144002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Summer 2027 Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Summer 2027 Graduate Engineer Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Summer 2027 Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Summer 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) (recheck posting) | Flexible - Any SpaceX Site |
-| SpaceX | [Summer 2027 Software Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) (recheck posting) | Flexible - Any SpaceX Site |
+| SpaceX | [Spring 2027 Business Operations Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621770002?gh_jid=8621770002) | Flexible - Any SpaceX Site |
+| SpaceX | [Spring 2027 Civil Engineering Internship](https://boards.greenhouse.io/spacex/jobs/8636143002?gh_jid=8636143002) | Flexible - Any SpaceX Site |
+| SpaceX | [Spring 2027 Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002) | Flexible - Any SpaceX Site |
+| SpaceX | [Spring 2027 Graduate Engineer Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002) | Flexible - Any SpaceX Site |
+| SpaceX | [Spring 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002) | Flexible - Any SpaceX Site |
+| SpaceX | [Spring 2027 Software Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002) | Flexible - Any SpaceX Site |
+| SpaceX | [Summer 2027 Business Operations Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) | Flexible - Any SpaceX Site |
+| SpaceX | [Summer 2027 Civil Engineering Internship](https://boards.greenhouse.io/spacex/jobs/8636144002?gh_jid=8636144002) | Flexible - Any SpaceX Site |
+| SpaceX | [Summer 2027 Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002) | Flexible - Any SpaceX Site |
+| SpaceX | [Summer 2027 Graduate Engineer Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002) | Flexible - Any SpaceX Site |
+| SpaceX | [Summer 2027 Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) | Flexible - Any SpaceX Site |
+| SpaceX | [Summer 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) | Flexible - Any SpaceX Site |
+| SpaceX | [Summer 2027 Software Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) | Flexible - Any SpaceX Site |
 
 </details>
 
@@ -1254,7 +1252,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Lyft | [Applied Scientist Intern, PhD (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | San Francisco, CA |
 | Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA |
 
-<details><summary>118 more</summary>
+<details><summary>117 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1332,7 +1330,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, MS/PhD, Semantics](https://careers.withwaymo.com/jobs?gh_jid=8244128) | Mountain View, California, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Sensor Performance Engineer](https://careers.withwaymo.com/jobs?gh_jid=8319171) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency](https://careers.withwaymo.com/jobs?gh_jid=8287385) | Mountain View, CA, USA |
-| Waymo | [2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform](https://careers.withwaymo.com/jobs?gh_jid=8240198) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel &amp; Machine Learning](https://careers.withwaymo.com/jobs?gh_jid=8233746) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity](https://careers.withwaymo.com/jobs?gh_jid=8234161) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8221851) | Mountain View, California, USA |
@@ -1531,13 +1528,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States |
 | Precision AQ | [Medical Writing Intern, Medical Communications](https://job-boards.greenhouse.io/precisionaq/jobs/6236446004) | Remote, United States |
 | Precision AQ | [Summer 2027 Internship, Market Access Consulting](https://job-boards.greenhouse.io/precisionaq/jobs/6205781004) | New York, NY, USA |
-| Veeva Systems | [Associate Consultant (R&amp;D)](https://jobs.lever.co/veeva/e7540220-4364-4ca1-9ce1-f1c68b7c50ff) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Implementation Consultant Intern](https://jobs.lever.co/veeva/bd55ddbb-577f-4961-aeeb-c3736af0b110) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Intern Business Consulting](https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) (recheck posting) | [California - Pleasanton](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · [Massachusetts - Boston](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
-| Veeva Systems | [Intern Technical Consultant](https://jobs.lever.co/veeva/87ae81ed-831f-4bc3-b12b-bf9a77f954c0) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Sales Intern - China Commercial](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) (recheck posting) | Hungary - Budapest · Remote |
+| Veeva Systems | [Associate Consultant (R&amp;D)](https://jobs.lever.co/veeva/e7540220-4364-4ca1-9ce1-f1c68b7c50ff) | China - Shanghai |
+| Veeva Systems | [Implementation Consultant Intern](https://jobs.lever.co/veeva/bd55ddbb-577f-4961-aeeb-c3736af0b110) | China - Shanghai |
+| Veeva Systems | [Intern Business Consulting](https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281) | China - Shanghai |
+| Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) | [California - Pleasanton](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · [Massachusetts - Boston](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
+| Veeva Systems | [Intern Technical Consultant](https://jobs.lever.co/veeva/87ae81ed-831f-4bc3-b12b-bf9a77f954c0) | China - Shanghai |
+| Veeva Systems | [Sales Intern - China Commercial](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) | China - Shanghai |
+| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) | Hungary - Budapest · Remote |
 
 </details>
 
