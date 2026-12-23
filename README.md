@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1473 open internships** from 77 organizations · 38 remote · 121 new this week · updated Dec 23, 2026 · 2 employer boards could not be reached
+**1469 open internships** from 77 organizations · 38 remote · 122 new this week · updated Dec 23, 2026
 
-[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (139) · [Space, hardware & robotics](#space-hardware--robotics) (844) · [Transportation](#transportation) (121) · [Health & biotech](#health--biotech) (146) · [Energy](#energy) (38) · [Games & media](#games--media) (32)
+[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (845) · [Transportation](#transportation) (119) · [Health & biotech](#health--biotech) (146) · [Energy](#energy) (38) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -58,7 +58,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States · Remote |
-| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) (recheck posting) | Hungary - Budapest · Remote |
+| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) | Hungary - Budapest · Remote |
 
 </details>
 
@@ -166,31 +166,31 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Notion | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) | San Francisco, California · Remote |
 | Notion | [Software Engineering Intern, Full Stack (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | San Francisco, California · Remote |
 | Notion | [Software Engineering Intern, iOS (Summer 2027)](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) | New York, New York |
-| Palantir | [Deployment Strategist, Internship](https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0) (recheck posting) | Paris, France |
-| Palantir | [Deployment Strategist, Internship - US Government](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e) (recheck posting) | Honolulu, HI |
-| Palantir | [Finance Operator Intern](https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69) (recheck posting) | New York, NY |
-| Palantir | [Forward Deployed Software Engineer, Internship](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a) (recheck posting) | Paris, France |
-| Palantir | [Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) (recheck posting) | Seoul, South Korea |
-| Palantir | [Forward Deployed Software Engineer, Internship - France](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f) (recheck posting) | New York, NY |
-| Palantir | [Forward Deployed Software Engineer, Internship - UK Government](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) (recheck posting) | London, United Kingdom |
-| Palantir | [Forward Deployed Software Engineer, Internship - US Government](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e) (recheck posting) | [Honolulu, HI](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e) · [New York, NY](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f) · [Washington, D.C.](https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2) |
-| Palantir | [Forward Deployed Software Engineer, Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) (recheck posting) | New York, NY |
-| Palantir | [Information Security Engineer, Internship](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) (recheck posting) | New York, NY |
-| Palantir | [Meritocracy Fellowship](https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3) (recheck posting) | New York, NY |
-| Palantir | [Product Designer, Internship](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) (recheck posting) | [London, United Kingdom](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) · [New York, NY](https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6) |
-| Palantir | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) (recheck posting) | [New York, NY](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) · [Palo Alto, CA](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) · [Washington, D.C.](https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5) |
-| Palantir | [Software Engineer, Internship](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) (recheck posting) | [Denver, CO](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) · [London, United Kingdom](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602) · [New York, NY](https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d) · [Palo Alto, CA](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) · [Singapore, Singapore](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) · [Washington, D.C.](https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0) |
-| Palantir | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) (recheck posting) | [Denver, CO](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) · [New York, NY](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) |
-| Palantir | [Software Engineer, Internship - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) (recheck posting) | New York, NY |
-| Palantir | [Software Engineer, Internship - Defense Tech](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) (recheck posting) | [New York, NY](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) · [Palo Alto, CA](https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d) · [Washington, D.C.](https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7) |
-| Palantir | [Software Engineer, Internship - Infrastructure](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) (recheck posting) | [London, United Kingdom](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) · [New York, NY](https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3) · [Palo Alto, CA](https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4) |
-| Palantir | [Software Engineer, Internship - Privacy &amp; Civil Liberties Engineering](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b) (recheck posting) | New York, NY |
-| Palantir | [Software Engineer, Internship - Production Infrastructure](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) (recheck posting) | [New York, NY](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) · [Seattle, WA](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) · [Washington, D.C.](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
-| Palantir | [Software Engineer, Internship - Query Engines](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) (recheck posting) | [London, United Kingdom](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) · [New York, NY](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) |
-| Palantir | [Software Engineer, Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) (recheck posting) | [London, United Kingdom](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) · [New York, NY](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
-| Palantir | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) (recheck posting) | [Chicago, IL](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) · [New York, NY](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) |
-| Palantir | [Year at Palantir - Forward Deployed Software Engineer, Internship - USG](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) (recheck posting) | [New York, NY](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) · [Washington, D.C.](https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019) |
-| Palantir | [Year at Palantir - Software Engineer, Internship](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) (recheck posting) | New York, NY |
+| Palantir | [Deployment Strategist, Internship](https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0) | Paris, France |
+| Palantir | [Deployment Strategist, Internship - US Government](https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e) | Honolulu, HI |
+| Palantir | [Finance Operator Intern](https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69) | New York, NY |
+| Palantir | [Forward Deployed Software Engineer, Internship](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a) | Paris, France |
+| Palantir | [Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) | Seoul, South Korea |
+| Palantir | [Forward Deployed Software Engineer, Internship - France](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f) | New York, NY |
+| Palantir | [Forward Deployed Software Engineer, Internship - UK Government](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) | London, United Kingdom |
+| Palantir | [Forward Deployed Software Engineer, Internship - US Government](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e) | [Honolulu, HI](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e) · [New York, NY](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f) · [Washington, D.C.](https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2) |
+| Palantir | [Forward Deployed Software Engineer, Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) | New York, NY |
+| Palantir | [Information Security Engineer, Internship](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) | New York, NY |
+| Palantir | [Meritocracy Fellowship](https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3) | New York, NY |
+| Palantir | [Product Designer, Internship](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) | [London, United Kingdom](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) · [New York, NY](https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6) |
+| Palantir | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) | [New York, NY](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) · [Palo Alto, CA](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) · [Washington, D.C.](https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5) |
+| Palantir | [Software Engineer, Internship](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) | [Denver, CO](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) · [London, United Kingdom](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602) · [New York, NY](https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d) · [Palo Alto, CA](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) · [Singapore, Singapore](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) · [Washington, D.C.](https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0) |
+| Palantir | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) | [Denver, CO](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) · [New York, NY](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) |
+| Palantir | [Software Engineer, Internship - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) | New York, NY |
+| Palantir | [Software Engineer, Internship - Defense Tech](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) | [New York, NY](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) · [Palo Alto, CA](https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d) · [Washington, D.C.](https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7) |
+| Palantir | [Software Engineer, Internship - Infrastructure](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) | [London, United Kingdom](https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e) · [New York, NY](https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3) · [Palo Alto, CA](https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4) |
+| Palantir | [Software Engineer, Internship - Privacy &amp; Civil Liberties Engineering](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b) | New York, NY |
+| Palantir | [Software Engineer, Internship - Production Infrastructure](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) | [New York, NY](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) · [Seattle, WA](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) · [Washington, D.C.](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) |
+| Palantir | [Software Engineer, Internship - Query Engines](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) | [London, United Kingdom](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) · [New York, NY](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) |
+| Palantir | [Software Engineer, Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) | [London, United Kingdom](https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e) · [New York, NY](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) |
+| Palantir | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) | [Chicago, IL](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) · [New York, NY](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) |
+| Palantir | [Year at Palantir - Forward Deployed Software Engineer, Internship - USG](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) | [New York, NY](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) · [Washington, D.C.](https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019) |
+| Palantir | [Year at Palantir - Software Engineer, Internship](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) | New York, NY |
 | Perplexity | [Internship - Search Backend Infra Engineer](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) | Belgrade · Remote |
 | Perplexity | [Internship - Search Machine Learning Engineer](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) | [Belgrade](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) · [London](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d) |
 | Pinterest | [Machine Learning Intern 2027 (Dublin)](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) | Dublin, IE |
@@ -242,7 +242,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Virtu Financial | [Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) **New** | New York |
 | Affirm | [IT Engineer Intern (Summer 2027), Early Career](https://job-boards.greenhouse.io/affirm/jobs/8011375003) | San Francisco, California, United States |
 
-<details><summary>134 more</summary>
+<details><summary>131 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -252,19 +252,16 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Carta | [AMEA Implementations Intern](https://job-boards.greenhouse.io/carta/jobs/8213839003) | Singapore |
 | Carta | [Marketing Intern](https://job-boards.greenhouse.io/carta/jobs/8154341003) | Singapore |
 | Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) | Hybrid - New York, NY |
-| Coinbase | [Associate Product Manager Intern](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) | Hybrid - San Francisco, CA |
 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) | Hybrid - New York, NY |
 | Coinbase | [Institutional Operations Intern](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) | Hybrid - New York, NY |
 | Coinbase | [Internal Audit Intern](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) | Hybrid - New York, NY |
 | Coinbase | [Machine Learning Engineer Intern](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) | Hybrid - San Francisco, CA |
 | Coinbase | [Payment Risk Intern](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) | Hybrid - New York, NY |
-| Coinbase | [People Analytics Intern](https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517) | Hybrid - New York, NY |
 | Coinbase | [Policy Intern](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) | Hybrid - New York, NY |
 | Coinbase | [Sales Intern](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) | Hybrid - New York, NY |
 | Coinbase | [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Hybrid - New York, NY |
 | Coinbase | [Strategic Sourcing Intern](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) | Hybrid - New York, NY |
 | Coinbase | [Tax Information Reporting Intern](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) | Hybrid - New York, NY |
-| Coinbase | [Tax Operations Intern](https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453) | Hybrid - New York, NY |
 | DRW | [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7818540) | [Chicago, New York City](https://job-boards.greenhouse.io/drweng/jobs/7818540) · [London](https://job-boards.greenhouse.io/drweng/jobs/7957756) |
 | DRW | [Quantitative Trading Analyst Intern](https://job-boards.greenhouse.io/drweng/jobs/7957243) | London |
 | DRW | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/8020364) | [Amsterdam](https://job-boards.greenhouse.io/drweng/jobs/8020364) · [London](https://job-boards.greenhouse.io/drweng/jobs/7942281) |
@@ -388,15 +385,16 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Company | Internship | Location |
 | --- | --- | --- |
 | Bosch | [Pflichtpraktikum IT-Migration im Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000168729320) **New** | Stuttgart, BW, Germany |
+| Rocket Lab | [Spacecraft Operations Automation Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) **New** | Auckland, NZ |
 | Astranis | [Avionics Intern (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706026006) **New** | San Francisco |
 | Formlabs | [Talent Brand Intern (Summer 2027)](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) **New** | Somerville, MA |
 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) **New** | San Francisco, CA |
-| AON3D | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |
 
-<details><summary>839 more</summary>
+<details><summary>840 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| AON3D | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |
 | AON3D | [Mechanical Designer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504779009) | Montréal, Quebec, Canada |
 | AON3D | [Software Developer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) | Montréal, Quebec, Canada |
 | Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) | San Francisco |
@@ -1248,7 +1246,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Lyft | [Applied Scientist Intern, PhD (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | San Francisco, CA |
 | Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA |
 
-<details><summary>117 more</summary>
+<details><summary>115 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1330,7 +1328,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity](https://careers.withwaymo.com/jobs?gh_jid=8234161) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8221851) | Mountain View, California, USA |
 | Waymo | [2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation](https://careers.withwaymo.com/jobs?gh_jid=8471060) | Mountain View, CA, USA |
-| Waymo | [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8458009) | Mountain View, California |
 | Waymo | [2027 Summer Intern, PhD, AI Foundations - Recipes](https://careers.withwaymo.com/jobs?gh_jid=8306841) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Data Science](https://careers.withwaymo.com/jobs?gh_jid=8221956) | Mountain View, CA, USA; San Francisco, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223) | Mountain View, California, USA |
@@ -1345,7 +1342,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, PhD, Research, Behavior Post-training](https://careers.withwaymo.com/jobs?gh_jid=8289816) | Mountain View, CA, USA; San Francisco, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research, Multimodal Foundation Models](https://careers.withwaymo.com/jobs?gh_jid=8306867) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research, Multimodal LLM](https://careers.withwaymo.com/jobs?gh_jid=8418200) | Mountain View, CA, USA |
-| Waymo | [2027 Summer Intern, PhD, Research, Post Training](https://careers.withwaymo.com/jobs?gh_jid=8257006) | Mountain View, CA, USA; San Francisco, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research, RSI for Autonomous Driving](https://careers.withwaymo.com/jobs?gh_jid=8306779) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning](https://careers.withwaymo.com/jobs?gh_jid=8301854) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research, World Action Model](https://careers.withwaymo.com/jobs?gh_jid=8243732) | Mountain View, CA, USA |
@@ -1522,11 +1518,11 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States |
 | Precision AQ | [Medical Writing Intern, Medical Communications](https://job-boards.greenhouse.io/precisionaq/jobs/6236446004) | Remote, United States |
 | Precision AQ | [Summer 2027 Internship, Market Access Consulting](https://job-boards.greenhouse.io/precisionaq/jobs/6205781004) | New York, NY, USA |
-| Veeva Systems | [Associate Consultant (R&amp;D)](https://jobs.lever.co/veeva/e7540220-4364-4ca1-9ce1-f1c68b7c50ff) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Intern Business Consulting](https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) (recheck posting) | [California - Pleasanton](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · [Massachusetts - Boston](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
-| Veeva Systems | [Sales Intern - China Commercial](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) (recheck posting) | Hungary - Budapest · Remote |
+| Veeva Systems | [Associate Consultant (R&amp;D)](https://jobs.lever.co/veeva/e7540220-4364-4ca1-9ce1-f1c68b7c50ff) | China - Shanghai |
+| Veeva Systems | [Intern Business Consulting](https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281) | China - Shanghai |
+| Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) | [California - Pleasanton](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · [Massachusetts - Boston](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
+| Veeva Systems | [Sales Intern - China Commercial](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) | China - Shanghai |
+| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) | Hungary - Budapest · Remote |
 
 </details>
 

@@ -1358,16 +1358,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8168322",
-        "location": "Hybrid - San Francisco, CA",
-        "organization": "Coinbase",
-        "remote": false,
-        "title": "Associate Product Manager Intern",
-        "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8173991",
         "location": "Hybrid - New York, NY",
         "organization": "Coinbase",
@@ -1408,32 +1398,12 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8175453",
-        "location": "Hybrid - New York, NY",
-        "organization": "Coinbase",
-        "remote": false,
-        "title": "Tax Operations Intern",
-        "url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8175510",
         "location": "Hybrid - New York, NY",
         "organization": "Coinbase",
         "remote": false,
         "title": "Forward Deployed Engineer Intern (HR Technology)",
         "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8175517",
-        "location": "Hybrid - New York, NY",
-        "organization": "Coinbase",
-        "remote": false,
-        "title": "People Analytics Intern",
-        "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517"
       },
       {
         "field": "Finance & trading",
@@ -4967,6 +4937,16 @@
         "remote": false,
         "title": "Flight Software Intern Summer 2027",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-23",
+        "id": "8241098003",
+        "location": "Auckland, NZ",
+        "organization": "Rocket Lab",
+        "remote": false,
+        "title": "Spacecraft Operations Automation Intern",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003"
       }
     ],
     "since": "2026-12-17"
@@ -6241,16 +6221,6 @@
       {
         "field": "Transportation",
         "first_seen": "2026-12-17",
-        "id": "8257006",
-        "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-        "organization": "Waymo",
-        "remote": false,
-        "title": "2027 Summer Intern, PhD, Research, Post Training",
-        "url": "https://careers.withwaymo.com/jobs?gh_jid=8257006"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
         "id": "8257205",
         "location": "Mountain View, CA, USA",
         "organization": "Waymo",
@@ -6467,16 +6437,6 @@
         "remote": false,
         "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
-        "id": "8458009",
-        "location": "Mountain View, California",
-        "organization": "Waymo",
-        "remote": false,
-        "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-        "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009"
       },
       {
         "field": "Transportation",
@@ -7259,8 +7219,7 @@
         "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/veeva": {
     "jobs": [
@@ -7325,8 +7284,7 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/zoox": {
     "jobs": [
