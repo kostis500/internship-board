@@ -8,7 +8,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1486 open internships** from 77 organizations · 39 remote · 105 new this week · updated Dec 22, 2026
+**1486 open internships** from 77 organizations · 39 remote · 107 new this week · updated Dec 22, 2026
 
 [Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (149) · [Finance & trading](#finance--trading) (138) · [Space, hardware & robotics](#space-hardware--robotics) (854) · [Transportation](#transportation) (122) · [Health & biotech](#health--biotech) (146) · [Energy](#energy) (39) · [Games & media](#games--media) (32)
 
@@ -389,11 +389,11 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Astranis | [Avionics Intern (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706026006) **New** | San Francisco |
 | Bosch | [Administrative Assistant Internship](https://jobs.smartrecruiters.com/BoschGroup/744000168526040) **New** | Torino, Piemonte, Italy |
 | Formlabs | [Talent Brand Intern (Summer 2027)](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) **New** | Somerville, MA |
 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) **New** | San Francisco, CA |
 | AON3D | [Electrical Engineering Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504768009) | Montréal, Quebec, Canada |
-| Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) | San Francisco |
 
 <details><summary>849 more</summary>
 
@@ -401,6 +401,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | --- | --- | --- |
 | AON3D | [Mechanical Designer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504779009) | Montréal, Quebec, Canada |
 | AON3D | [Software Developer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) | Montréal, Quebec, Canada |
+| Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) | San Francisco |
 | Astranis | [Assembly, Integration, and Test Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704759006) | San Francisco |
 | Astranis | [Automation &amp; Controls Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4718206006) | San Francisco |
 | Astranis | [Automation &amp; Controls Engineering Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4718203006) | San Francisco |
@@ -535,6 +536,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Intern in Logistics Department](https://jobs.smartrecruiters.com/BoschGroup/743999802403760) | Šimanovci, Vojvodina, Serbia |
 | Bosch | [Intern – Control Systems Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000166550129) | Clayton, VIC, Australia |
 | Bosch | [Intern, Engineering (May 2020 Intake)](https://jobs.smartrecruiters.com/BoschGroup/743999706631082) | Perai, Pulau Pinang, Malaysia |
+| Bosch | [Intern, Sales Excellence Data Analyst](https://jobs.smartrecruiters.com/BoschGroup/744000168674009) **New** | Singapore, , Singapore |
 | Bosch | [Intern, Supply Chain](https://jobs.smartrecruiters.com/BoschGroup/744000150014119) | Singapore, , Singapore |
 | Bosch | [Intern, Workshop Network Development &amp; Digital Excellence](https://jobs.smartrecruiters.com/BoschGroup/744000167591909) | Singapore, Singapore, Singapore |
 | Bosch | [Intern- Plastics Process Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000147075639) | Albion, IN, United States |
@@ -1097,7 +1099,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Mechanical Design Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167816541) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Technical Documentation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148380925) | Ho Chi Minh City, , Vietnam |
-| Bosch | [&#91;CTG&#93; Financial Data Analyst Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163802249) | Hồ Chí Minh, Tân Binh, Vietnam |
 | Bosch | [&#91;EDA&#93; Intern for Embedded Software](https://jobs.smartrecruiters.com/BoschGroup/744000143758952) | Hanoi, , Vietnam |
 | Bosch | [&#91;EET&#93; Digital Marketing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000136452010) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;EMN&#93; Hardware Internship for High-Performance Computing Platform (3–6 Months)](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) **New** | Ho Chi Minh, , Vietnam |
@@ -1219,7 +1220,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Skydio | [Communications Intern](https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408) | San Mateo, California, United States · Remote |
 | Skydio | [Computational Photography Intern](https://jobs.ashbyhq.com/skydio/39c4238e-4f2d-4c38-8fae-0dde7a014561) | FI Tampere |
 | Skydio | [Electrical Engineer Intern](https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4) | San Mateo, California, United States · Remote |
-| Skydio | [Flight Test Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b) | San Mateo, California, United States |
 | Skydio | [Frontend Software Engineer Intern](https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd) | San Mateo, California, United States · Remote |
 | Skydio | [Hardware In Loop (HIL) Software Engineer Intern - Winter 2027](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) | San Mateo, California, United States · Remote |
 | Skydio | [Image Quality Intern](https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a) | FI Tampere |

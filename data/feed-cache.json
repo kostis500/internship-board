@@ -279,16 +279,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-        "location": "San Mateo, California, United States",
-        "organization": "Skydio",
-        "remote": false,
-        "title": "Flight Test Intern - Summer 2027",
-        "url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "57336f0f-a8ed-4ede-b6da-d399e5335fe4",
         "location": "San Mateo, California, United States",
         "organization": "Skydio",
@@ -959,6 +949,16 @@
         "remote": false,
         "title": "Avionics Intern (Winter 2027)",
         "url": "https://job-boards.greenhouse.io/astranis/jobs/4706025006"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "4706026006",
+        "location": "San Francisco",
+        "organization": "Astranis",
+        "remote": false,
+        "title": "Avionics Intern (Spring 2027)",
+        "url": "https://job-boards.greenhouse.io/astranis/jobs/4706026006"
       },
       {
         "field": "Space, hardware & robotics",
@@ -11546,16 +11546,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000163802249",
-        "location": "Hồ Chí Minh, Tân Binh, Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[CTG] Financial Data Analyst Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163802249"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000163806779",
         "location": "Stuttgart, BW, Germany",
         "organization": "Bosch",
@@ -14882,6 +14872,16 @@
         "remote": false,
         "title": "ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA (36881)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168599821"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-22",
+        "id": "744000168674009",
+        "location": "Singapore, , Singapore",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Intern, Sales Excellence Data Analyst",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168674009"
       }
     ],
     "since": "2026-12-17"
