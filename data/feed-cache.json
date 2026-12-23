@@ -1332,16 +1332,6 @@
       },
       {
         "field": "Technology & AI",
-        "first_seen": "2026-12-17",
-        "id": "8383449",
-        "location": "In-Office",
-        "organization": "Cloudflare",
-        "remote": false,
-        "title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
-        "url": "https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449"
-      },
-      {
-        "field": "Technology & AI",
         "first_seen": "2026-12-18",
         "id": "8502397",
         "location": "Hybrid",
@@ -2882,16 +2872,6 @@
       {
         "field": "Transportation",
         "first_seen": "2026-12-17",
-        "id": "5306584007",
-        "location": "Amsterdam, NH",
-        "organization": "Lucid Motors",
-        "remote": false,
-        "title": "Logistics Operation Intern",
-        "url": "https://lucidmotors.com/careers/search/5306584007?gh_jid=5306584007"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
         "id": "5306590007",
         "location": "Amsterdam, NH",
         "organization": "Lucid Motors",
@@ -3291,7 +3271,7 @@
         "location": "Toronto",
         "organization": "MongoDB",
         "remote": false,
-        "title": "Sales Intern",
+        "title": "2027 - Sales Intern, Toronto",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
       },
       {
@@ -5230,6 +5210,16 @@
       },
       {
         "field": "Finance & trading",
+        "first_seen": "2026-12-23",
+        "id": "7116700003",
+        "location": "Colombia",
+        "organization": "Sezzle",
+        "remote": false,
+        "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
+        "url": "https://job-boards.greenhouse.io/sezzle/jobs/7116700003"
+      },
+      {
+        "field": "Finance & trading",
         "first_seen": "2026-12-17",
         "id": "7504352003",
         "location": "Bogota, Colombia",
@@ -5310,6 +5300,26 @@
       },
       {
         "field": "Finance & trading",
+        "first_seen": "2026-12-23",
+        "id": "8009616003",
+        "location": "Peru",
+        "organization": "Sezzle",
+        "remote": false,
+        "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
+        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8009616003"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-23",
+        "id": "8009621003",
+        "location": "Mexico",
+        "organization": "Sezzle",
+        "remote": false,
+        "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
+        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8009621003"
+      },
+      {
+        "field": "Finance & trading",
         "first_seen": "2026-12-17",
         "id": "8010488003",
         "location": "Peru",
@@ -5327,56 +5337,6 @@
         "remote": false,
         "title": "Graphic Design Intern",
         "url": "https://job-boards.greenhouse.io/sezzle/jobs/8040652003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8044470003",
-        "location": "Colombia, Remote",
-        "organization": "Sezzle",
-        "remote": true,
-        "title": "Product Manager Intern, ShopX(Rewards)",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8044473003",
-        "location": "Peru",
-        "organization": "Sezzle",
-        "remote": false,
-        "title": "Product Manager Intern, ShopX(Rewards)",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8044474003",
-        "location": "Brazil, Remote",
-        "organization": "Sezzle",
-        "remote": true,
-        "title": "Product Manager Intern, ShopX(Rewards)",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044474003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8044475003",
-        "location": "Mexico, Remote",
-        "organization": "Sezzle",
-        "remote": true,
-        "title": "Product Manager Intern, ShopX(Rewards)",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044475003"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
-        "id": "8044476003",
-        "location": "Argentina, Remote",
-        "organization": "Sezzle",
-        "remote": true,
-        "title": "Product Manager Intern, ShopX(Rewards)",
-        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044476003"
       },
       {
         "field": "Finance & trading",
@@ -5407,6 +5367,46 @@
         "remote": false,
         "title": "Graphic Design Intern",
         "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-23",
+        "id": "8195970003",
+        "location": "Argentina",
+        "organization": "Sezzle",
+        "remote": false,
+        "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
+        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195970003"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-23",
+        "id": "8195974003",
+        "location": "Brazil",
+        "organization": "Sezzle",
+        "remote": false,
+        "title": "Fraud Operations Intern (Estágio em Prevenção a Fraudes)",
+        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195974003"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-23",
+        "id": "8195987003",
+        "location": "Chile",
+        "organization": "Sezzle",
+        "remote": false,
+        "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
+        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195987003"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-23",
+        "id": "8196559003",
+        "location": "Colombia",
+        "organization": "Sezzle",
+        "remote": false,
+        "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
+        "url": "https://job-boards.greenhouse.io/sezzle/jobs/8196559003"
       }
     ],
     "since": "2026-12-17"
@@ -6581,16 +6581,6 @@
       {
         "field": "Energy",
         "first_seen": "2026-12-17",
-        "id": "32e62a79-eff5-4a58-83fd-51a60eb57707",
-        "location": "Devens, MA",
-        "organization": "Commonwealth Fusion Systems",
-        "remote": false,
-        "title": "Intern - Systems Engineer - Summer 2027",
-        "url": "https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707"
-      },
-      {
-        "field": "Energy",
-        "first_seen": "2026-12-17",
         "id": "3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
         "location": "Devens, MA",
         "organization": "Commonwealth Fusion Systems",
@@ -6601,22 +6591,22 @@
       {
         "field": "Energy",
         "first_seen": "2026-12-17",
-        "id": "41725c72-2242-4ae4-815a-21064d7d7d05",
-        "location": "Devens, MA & Somerville, MA",
-        "organization": "Commonwealth Fusion Systems",
-        "remote": false,
-        "title": "Intern - R&D Test Engineer - Spring or Summer 2027",
-        "url": "https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05"
-      },
-      {
-        "field": "Energy",
-        "first_seen": "2026-12-17",
         "id": "493f191c-7e8b-4b07-b8f7-400baa7a793c",
         "location": "Devens, MA",
         "organization": "Commonwealth Fusion Systems",
         "remote": false,
         "title": "Intern - Business Strategy - Summer 2027",
         "url": "https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-23",
+        "id": "51746042-0fec-4a04-844e-0eb575a42e9a",
+        "location": "Milpitas, CA",
+        "organization": "Commonwealth Fusion Systems",
+        "remote": false,
+        "title": "Intern - Fusion Technology Commercialization - Summer 2027",
+        "url": "https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a"
       },
       {
         "field": "Energy",
@@ -7269,7 +7259,8 @@
         "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/veeva": {
     "jobs": [
@@ -7334,7 +7325,8 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/zoox": {
     "jobs": [
@@ -9452,16 +9444,6 @@
         "remote": false,
         "title": "Sales Engineer/Commercial Management Intern",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155206909"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000155221154",
-        "location": "Denham, England, United Kingdom",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Sales Engineer/Commercial Management Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155221154"
       },
       {
         "field": "Space, hardware & robotics",
@@ -11806,16 +11788,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000164273439",
-        "location": "Worcester, England, United Kingdom",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Undergraduate Placement Year 2027 – Product Management Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164273439"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000164291879",
         "location": "Ovar, , Portugal",
         "organization": "Bosch",
@@ -12336,16 +12308,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000165014870",
-        "location": "Lisboa, , Portugal",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165014870"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000165021749",
         "location": "Koropi, Attika, Greece",
         "organization": "Bosch",
@@ -12372,16 +12334,6 @@
         "remote": false,
         "title": "Pflichtpraktikum Experimentelle Untersuchungen im Kontext alternativer Kraftstoffen und ottomotorischer Brennverfahren",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165039029"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000165047429",
-        "location": "Worcester, England, United Kingdom",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Undergraduate Placement Year 2027 – Product Reliability Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165047429"
       },
       {
         "field": "Space, hardware & robotics",
@@ -13506,16 +13458,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000167033099",
-        "location": "Sorocaba, SP, Brazil",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "ESTÁGIO SUPERIOR COMUNICAÇÃO INTERNA - SOROCABA (36845)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167033099"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000167033129",
         "location": "Sorocaba, SP, Brazil",
         "organization": "Bosch",
@@ -13842,16 +13784,6 @@
         "remote": false,
         "title": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167415849"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000167416452",
-        "location": "Stuttgart, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Pflichtpraktikum IT-Migration im Engineering",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167416452"
       },
       {
         "field": "Space, hardware & robotics",
@@ -14802,6 +14734,16 @@
         "remote": false,
         "title": "Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Human Resources",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168715129"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-23",
+        "id": "744000168729320",
+        "location": "Stuttgart, BW, Germany",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Pflichtpraktikum IT-Migration im Engineering",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168729320"
       }
     ],
     "since": "2026-12-17"
@@ -15351,26 +15293,6 @@
       {
         "field": "Health & biotech",
         "first_seen": "2026-12-17",
-        "id": "744000155463709",
-        "location": "Rennes, Brittany, France",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Ingénieur.e en amélioration continue en stage",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000155463709"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
-        "id": "744000155464508",
-        "location": "Nantes, Pays de la Loire, France",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Ingénieur.e Amélioration Continue en stage",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000155464508"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-17",
         "id": "744000156279894",
         "location": "Ho Chi Minh, Tan Phu, Vietnam",
         "organization": "Eurofins Scientific",
@@ -15911,22 +15833,52 @@
       {
         "field": "Health & biotech",
         "first_seen": "2026-12-22",
-        "id": "744000168699119",
-        "location": "Les Ulis, IDF, France",
-        "organization": "Eurofins Scientific",
-        "remote": false,
-        "title": "Stage Ingénieur.e Amélioration Continue Process",
-        "url": "https://jobs.smartrecruiters.com/Eurofins/744000168699119"
-      },
-      {
-        "field": "Health & biotech",
-        "first_seen": "2026-12-22",
         "id": "744000168700259",
         "location": "Tours, Centre-Val de Loire, France",
         "organization": "Eurofins Scientific",
         "remote": false,
         "title": "Stage Ingénieur.e Amélioration Continue Process",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000168700259"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-23",
+        "id": "744000168745933",
+        "location": "Nantes, Pays de la Loire, France",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Chef.fe de Projets Amélioration Continue en stage",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000168745933"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-23",
+        "id": "744000168747589",
+        "location": "Nantes, Pays de la Loire, France",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "4 to 6-month Internship – Digital Transformation & IT Deployment",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000168747589"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-23",
+        "id": "744000168748150",
+        "location": "Les Ulis, IDF, France",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Chef.fe de Projets Amélioration Continue Process en stage",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000168748150"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-23",
+        "id": "744000168749099",
+        "location": "Rennes, Brittany, France",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Chef.fe de Projets Amélioration continue en stage",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000168749099"
       }
     ],
     "since": "2026-12-17"
