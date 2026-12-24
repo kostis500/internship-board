@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1469 open internships** from 77 organizations · 38 remote · 122 new this week · updated Dec 23, 2026
+**1467 open internships** from 77 organizations · 38 remote · 122 new this week · updated Dec 23, 2026
 
-[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (845) · [Transportation](#transportation) (119) · [Health & biotech](#health--biotech) (146) · [Energy](#energy) (38) · [Games & media](#games--media) (32)
+[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (844) · [Transportation](#transportation) (119) · [Health & biotech](#health--biotech) (146) · [Energy](#energy) (38) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -83,7 +83,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) **New** | San Mateo, CA United States |
 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) **New** | [Hybrid](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) · [Hybrid](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) |
 
-<details><summary>142 more</summary>
+<details><summary>141 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -206,7 +206,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Pinterest | [Software Engineering Intern 2027 (Toronto)](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) | Toronto, ON, CA |
 | Pinterest | [Software Engineering Intern 2027 (Zurich)](https://www.pinterestcareers.com/jobs/?gh_jid=8214745) | Zurich, CH |
 | Pinterest | [UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) | Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US |
-| Samsara | [Electrical Engineering Co-Op](https://www.samsara.com/company/careers/roles/8226608?gh_jid=8226608) | San Francisco - SF9 |
 | Samsara | [Software Engineering Internship - London](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) | London - UK2 |
 | Scale AI | [Machine Learning Research Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) | New York, NY; San Francisco, CA |
 | Scale AI | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | Doha, Qatar |
@@ -390,7 +389,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Formlabs | [Talent Brand Intern (Summer 2027)](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) **New** | Somerville, MA |
 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) **New** | San Francisco, CA |
 
-<details><summary>840 more</summary>
+<details><summary>839 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1120,7 +1119,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [【BTC】Internship: Bosch Training Center East Asia](https://jobs.smartrecruiters.com/BoschGroup/744000163813869) | Yokohama, Kanagawa, Japan |
 | Bosch | [【DCJP】Bosch Rexroth Corporation Internship at Controlling Department](https://jobs.smartrecruiters.com/BoschGroup/744000164431278) | tsuchiura, Ibaraki, Japan |
 | Bosch | [【GS/PUI-JP】Internship at the GS PUI JP](https://jobs.smartrecruiters.com/BoschGroup/744000168680679) **New** | Yokohama-shi, Kanagawa, Japan |
-| Bosch | [【GS】Internship at HR Shared Service Japan - People Acquisition Campus](https://jobs.smartrecruiters.com/BoschGroup/744000167082319) | Yokohama-shi, Kanagawa, Japan |
 | Bosch | [【HRL2-Yh】Internship at the Human Resources Location Yokohama](https://jobs.smartrecruiters.com/BoschGroup/744000147839109) | Yokohama-shi, Kanagawa, Japan |
 | Bosch | [【MA/SXA-EA】Sales Customer Team Cross-Account Service Solutions EA](https://jobs.smartrecruiters.com/BoschGroup/744000141368249) | Yokohama, , Japan |
 | Bosch | [【MA】Logistics Planning and Fullfilment](https://jobs.smartrecruiters.com/BoschGroup/743999993095405) | Yokohama, , Japan |
