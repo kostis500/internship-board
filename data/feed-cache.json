@@ -483,6 +483,16 @@
       },
       {
         "field": "Technology & AI",
+        "first_seen": "2026-12-24",
+        "id": "896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+        "location": "PL-Warsaw-Lixa C",
+        "organization": "Snowflake",
+        "remote": false,
+        "title": "Software Engineer Intern - Warsaw Security",
+        "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52"
+      },
+      {
+        "field": "Technology & AI",
         "first_seen": "2026-12-17",
         "id": "a4753822-7581-4cf3-8fcc-856f54d684b0",
         "location": "Fins Only-DE-Munich-MSO",
@@ -7209,7 +7219,8 @@
         "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/veeva": {
     "jobs": [
@@ -7274,7 +7285,8 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/zoox": {
     "jobs": [
@@ -14682,6 +14694,16 @@
         "remote": false,
         "title": "Supplier Quality Assurance Intern",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168869530"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-24",
+        "id": "744000168893289",
+        "location": "Beograd, , Serbia",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Digital Projects & Analytics Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168893289"
       }
     ],
     "since": "2026-12-17"
@@ -15817,6 +15839,16 @@
         "remote": false,
         "title": "Chef.fe de Projets Amélioration continue en stage",
         "url": "https://jobs.smartrecruiters.com/Eurofins/744000168749099"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2026-12-24",
+        "id": "744000168875791",
+        "location": "Rennes, Brittany, France",
+        "organization": "Eurofins Scientific",
+        "remote": false,
+        "title": "Chef.fe de Projets QHSE en stage",
+        "url": "https://jobs.smartrecruiters.com/Eurofins/744000168875791"
       }
     ],
     "since": "2026-12-17"
