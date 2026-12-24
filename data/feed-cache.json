@@ -4021,6 +4021,16 @@
       },
       {
         "field": "Finance & trading",
+        "first_seen": "2026-12-24",
+        "id": "8486835002",
+        "location": "Singapore",
+        "organization": "Point72",
+        "remote": false,
+        "title": "Quantitative Researcher Intern",
+        "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002"
+      },
+      {
+        "field": "Finance & trading",
         "first_seen": "2026-12-17",
         "id": "8811167002",
         "location": "New York, New York, United States, Stamford, Connecticut, United States",
@@ -4148,6 +4158,26 @@
         "remote": false,
         "title": "Macro Data Analyst Internship",
         "url": "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-24",
+        "id": "8999284002",
+        "location": "London, Paris, Hong Kong",
+        "organization": "Point72",
+        "remote": false,
+        "title": "Quantitative Researcher Intern",
+        "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002"
+      },
+      {
+        "field": "Finance & trading",
+        "first_seen": "2026-12-24",
+        "id": "8999287002",
+        "location": "Singapore",
+        "organization": "Point72",
+        "remote": false,
+        "title": "Quantitative Researcher Intern",
+        "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002"
       }
     ],
     "since": "2026-12-17"
@@ -7219,8 +7249,7 @@
         "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/veeva": {
     "jobs": [
@@ -7285,8 +7314,7 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/zoox": {
     "jobs": [
