@@ -6431,16 +6431,6 @@
       {
         "field": "Transportation",
         "first_seen": "2026-12-17",
-        "id": "8358262",
-        "location": "Mountain View, California, United States",
-        "organization": "Waymo",
-        "remote": false,
-        "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
-        "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
         "id": "8414710",
         "location": "Mountain View, California, United States",
         "organization": "Waymo",
@@ -7314,7 +7304,8 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/zoox": {
     "jobs": [
@@ -7509,7 +7500,8 @@
         "url": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "smartrecruiters/BoschGroup": {
     "jobs": [
