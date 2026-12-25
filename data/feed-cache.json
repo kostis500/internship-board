@@ -12496,16 +12496,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000165703330",
-        "location": "Tân Bình, Thành phố Hồ Chí Minh, Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[SX/EIT-MM] SAP Consultant Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165703330"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000165709778",
         "location": "Karlsruhe, BW, Germany",
         "organization": "Bosch",
@@ -12632,16 +12622,6 @@
         "remote": false,
         "title": "[Internship] Sales Planning Support Intern",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165900529"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000165912789",
-        "location": "Ho Chi Minh, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[QMM] Quality Assurance Admin Intern (Power BI)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165912789"
       },
       {
         "field": "Space, hardware & robotics",
@@ -14732,6 +14712,46 @@
         "remote": false,
         "title": "Digital Projects & Analytics Intern",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168893289"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-24",
+        "id": "744000168963039",
+        "location": "Ho Chi Minh, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[QMM] Quality Assurance Admin Intern (Power BI)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168963039"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-24",
+        "id": "744000168970669",
+        "location": "Ho Chi Minh, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[COR] Social Media Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168970669"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-24",
+        "id": "744000168971859",
+        "location": "Tân Bình, Thành phố Hồ Chí Minh, Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[SX/EIT-MM] SAP Consultant Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168971859"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-24",
+        "id": "744000168971898",
+        "location": "Khet Khlong Toei, Krung Thep Maha Nakhon, Thailand",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Internship 2027, Mobility Aftermarket, Customer Supply Chain Services (MA/SLC3-EA)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168971898"
       }
     ],
     "since": "2026-12-17"
