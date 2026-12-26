@@ -7304,8 +7304,7 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/zoox": {
     "jobs": [
@@ -10093,16 +10092,6 @@
         "remote": false,
         "title": "[Internship] Sales Planning Support Intern (Japanese speaking)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159340712"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000159379059",
-        "location": "Stuttgart, BW, Germany",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Praktikum im Bereich Prozessentwicklung Laserstrahlschweißen",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159379059"
       },
       {
         "field": "Space, hardware & robotics",
