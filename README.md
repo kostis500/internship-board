@@ -8,7 +8,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1471 open internships** from 77 organizations · 38 remote · 96 new this week · updated Dec 25, 2026 · 2 employer boards could not be reached
+**1471 open internships** from 77 organizations · 38 remote · 96 new this week · updated Dec 25, 2026 · 1 employer board could not be reached
 
 [Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (847) · [Transportation](#transportation) (118) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (38) · [Games & media](#games--media) (32)
 
@@ -1246,7 +1246,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232) **New** | Mountain View, California |
 | Lucid Motors | [AME Intern - Logistics Engineering](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) **New** | Phoenix, AZ |
 | Lyft | [Applied Scientist Intern, PhD (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | San Francisco, CA |
-| Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) (recheck posting) | Foster City, CA |
+| Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA |
 
 <details><summary>114 more</summary>
 
@@ -1348,24 +1348,24 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Waymo | [2027 Summer Intern, PhD, Research, World Action Model](https://careers.withwaymo.com/jobs?gh_jid=8243732) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Research, World Modeling Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8265173) | Mountain View, CA, USA |
 | Waymo | [2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics](https://careers.withwaymo.com/jobs?gh_jid=8197899) | Mountain View, CA, USA |
-| Zoox | [Data Science Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) (recheck posting) | Foster City, CA |
-| Zoox | [Data Scientist Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) (recheck posting) | Foster City, CA |
-| Zoox | [Hardware Engineer Intern, Manufacturing Operations &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) (recheck posting) | Foster City, CA |
-| Zoox | [Hardware Engineer Intern, Vehicle Development &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) (recheck posting) | Foster City, CA |
-| Zoox | [Hardware Engineer Intern, Vehicle Systems &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) (recheck posting) | Foster City, CA |
-| Zoox | [Industrial Design Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) (recheck posting) | Foster City, CA |
-| Zoox | [Information Technology &amp; Applications Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) (recheck posting) | Foster City, CA |
-| Zoox | [PhD Data Scientist Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) (recheck posting) | Foster City, CA |
-| Zoox | [PhD Software Engineer Intern, Autonomy Software &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877) (recheck posting) | Foster City, CA |
-| Zoox | [Process Improvement Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) (recheck posting) | Foster City, CA |
-| Zoox | [Safety Reporting Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) (recheck posting) | Foster City, CA |
-| Zoox | [Service Designer Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) (recheck posting) | Foster City, CA |
-| Zoox | [Software Engineer Intern, Software Platforms &amp; Product &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) (recheck posting) | Foster City, CA |
-| Zoox | [Software Engineer Intern, Software Systems &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) (recheck posting) | Foster City, CA |
-| Zoox | [Supply Chain AI Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) (recheck posting) | Foster City, CA |
-| Zoox | [Systems &amp; Safety Engineering Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) (recheck posting) | Foster City, CA |
-| Zoox | [UX Designer Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) (recheck posting) | Foster City, CA |
-| Zoox | [UX Researcher Intern, Rider Experience &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) (recheck posting) | Foster City, CA |
+| Zoox | [Data Science Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) | Foster City, CA |
+| Zoox | [Data Scientist Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) | Foster City, CA |
+| Zoox | [Hardware Engineer Intern, Manufacturing Operations &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) | Foster City, CA |
+| Zoox | [Hardware Engineer Intern, Vehicle Development &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) | Foster City, CA |
+| Zoox | [Hardware Engineer Intern, Vehicle Systems &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) | Foster City, CA |
+| Zoox | [Industrial Design Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) | Foster City, CA |
+| Zoox | [Information Technology &amp; Applications Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) | Foster City, CA |
+| Zoox | [PhD Data Scientist Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) | Foster City, CA |
+| Zoox | [PhD Software Engineer Intern, Autonomy Software &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877) | Foster City, CA |
+| Zoox | [Process Improvement Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) | Foster City, CA |
+| Zoox | [Safety Reporting Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) | Foster City, CA |
+| Zoox | [Service Designer Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) | Foster City, CA |
+| Zoox | [Software Engineer Intern, Software Platforms &amp; Product &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) | Foster City, CA |
+| Zoox | [Software Engineer Intern, Software Systems &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) | Foster City, CA |
+| Zoox | [Supply Chain AI Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) | Foster City, CA |
+| Zoox | [Systems &amp; Safety Engineering Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) | Foster City, CA |
+| Zoox | [UX Designer Intern &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) | Foster City, CA |
+| Zoox | [UX Researcher Intern, Rider Experience &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) | Foster City, CA |
 
 </details>
 
