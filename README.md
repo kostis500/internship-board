@@ -8,7 +8,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1470 open internships** from 77 organizations · 38 remote · 96 new this week · updated Dec 26, 2026 · 1 employer board could not be reached
+**1470 open internships** from 77 organizations · 38 remote · 92 new this week · updated Dec 27, 2026
 
 [Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (846) · [Transportation](#transportation) (118) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (38) · [Games & media](#games--media) (32)
 
@@ -66,12 +66,12 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Organization | Program | Location | Ages | Deadline |
 | --- | --- | --- | --- | --- |
-| CERN | [Summer Student Programme](https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state) | Geneva, Switzerland | — | Jan 21, 2027 (26 days) |
-| Whitney Museum of American Art | [Communications Internship](https://whitneymuseumofamericanart.applytojob.com/apply/2YGkJMSxH5) | New York, NY, USA | — | Feb 1, 2027 (37 days) |
-| National Gallery of Art | [Summer Internship Program](https://www.nga.gov/employment-opportunities/summer-internships) | Washington, DC, USA | — | Feb 12, 2027 (48 days) |
-| Bank of America | [Student Leaders](https://about.bankofamerica.com/en/making-an-impact/student-leaders) | Eligible U.S. markets | 18+ | Feb 15, 2027 (51 days) |
-| Smithsonian Environmental Research Center | [Summer Research Internships](https://serc.si.edu/internships/opportunities/2027-summer-internships) | Edgewater, MD / San Francisco, CA, USA | — | Feb 15, 2027 (51 days) |
-| NASA | [OSTEM Internships](https://www.nasa.gov/learning-resources/internship-programs/) | NASA centers, USA | 18+ | Mar 1, 2027 (65 days) |
+| CERN | [Summer Student Programme](https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state) | Geneva, Switzerland | — | Jan 21, 2027 (25 days) |
+| Whitney Museum of American Art | [Communications Internship](https://whitneymuseumofamericanart.applytojob.com/apply/2YGkJMSxH5) | New York, NY, USA | — | Feb 1, 2027 (36 days) |
+| National Gallery of Art | [Summer Internship Program](https://www.nga.gov/employment-opportunities/summer-internships) | Washington, DC, USA | — | Feb 12, 2027 (47 days) |
+| Bank of America | [Student Leaders](https://about.bankofamerica.com/en/making-an-impact/student-leaders) | Eligible U.S. markets | 18+ | Feb 15, 2027 (50 days) |
+| Smithsonian Environmental Research Center | [Summer Research Internships](https://serc.si.edu/internships/opportunities/2027-summer-internships) | Edgewater, MD / San Francisco, CA, USA | — | Feb 15, 2027 (50 days) |
+| NASA | [OSTEM Internships](https://www.nasa.gov/learning-resources/internship-programs/) | NASA centers, USA | 18+ | Mar 1, 2027 (64 days) |
 
 ## Technology & AI
 
@@ -652,7 +652,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Internship in Refrigeration Circuit Engineering Department](https://jobs.smartrecruiters.com/BoschGroup/744000157847737) | Tranås, Jönköpings län, Sweden |
 | Bosch | [Internship in Regional Corporate Strategy &amp; Business Development (ASEAN)](https://jobs.smartrecruiters.com/BoschGroup/744000166879969) | Petaling Jaya, Selangor, Malaysia |
 | Bosch | [Internship in Sample Build Activity](https://jobs.smartrecruiters.com/BoschGroup/743999894362348) | Bayan Lepas, Pulau Pinang, Malaysia |
-| Bosch | [Internship in Service Workshop](https://jobs.smartrecruiters.com/BoschGroup/744000168163559) **New** | Bukit Jelutong, Shah Alam, Malaysia |
+| Bosch | [Internship in Service Workshop](https://jobs.smartrecruiters.com/BoschGroup/744000168163559) | Bukit Jelutong, Shah Alam, Malaysia |
 | Bosch | [Internship in Software Application Development](https://jobs.smartrecruiters.com/BoschGroup/743999856502961) | Bayan Lepas, Penang, Malaysia |
 | Bosch | [Internship in Sourcing for Indirect Procurement (Intake August 2026 Onwards)](https://jobs.smartrecruiters.com/BoschGroup/744000122236700) | Bayan Lepas, Penang, Malaysia |
 | Bosch | [Internship in Supply Chain (Planning)](https://jobs.smartrecruiters.com/BoschGroup/743999931033213) | Bayan Lepas, Penang, Malaysia |
@@ -980,7 +980,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Praktikum oder Masterarbeit im Bereich NVH und Strukturdynamik-Simulation von Axialkolbenpumpen](https://jobs.smartrecruiters.com/BoschGroup/744000163160304) | Horb am Neckar, BW, Germany |
 | Bosch | [Praktikum – Produkt- und Projektmanagement REF295388E](https://jobs.smartrecruiters.com/BoschGroup/744000146901714) | Solothurn/Zuchwil, SO, Switzerland |
 | Bosch | [Praktikum – Projektmanagement Einkauf Power Tools Accessories REF297531B](https://jobs.smartrecruiters.com/BoschGroup/744000152921319) | Solothurn/Zuchwil, , Switzerland |
-| Bosch | [Praktikum: IT Prozessautomatisierung im Bereich Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000168166269) **New** | Eisenach, TH, Germany |
+| Bosch | [Praktikum: IT Prozessautomatisierung im Bereich Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000168166269) | Eisenach, TH, Germany |
 | Bosch | [Production Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167690021) | Šimanovci, Vojvodina, Serbia |
 | Bosch | [Production Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165666031) | Batu Kawan, Penang, Malaysia |
 | Bosch | [Project Management / Test Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159649749) | Plymouth, MI, United States |
@@ -1064,7 +1064,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Working Student Spare Parts Planning](https://jobs.smartrecruiters.com/BoschGroup/744000154361569) | Blaj, Alba, Romania |
 | Bosch | [Working Student Support for Production](https://jobs.smartrecruiters.com/BoschGroup/744000158774179) | Blaj, Alba, Romania |
 | Bosch | [&#91;BD&#93; Admin Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164534590) | Ho Chi Minh, , Vietnam |
-| Bosch | [&#91;Bosch HcP - Internship&#93; AI Deployment &amp; Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) **New** | An Phuoc Commune, Dong Nai, Vietnam |
+| Bosch | [&#91;Bosch HcP - Internship&#93; AI Deployment &amp; Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Digitization and Quality Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167796589) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; General Affairs Intern](https://jobs.smartrecruiters.com/BoschGroup/744000161409674) | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Preventive Maintenance Planning Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160528589) | An Phuoc Commune, Dong Nai, Vietnam |
@@ -1085,7 +1085,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch R&amp;D - Internship&#93; Java Web Developing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000128399769) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D - Internship&#93; Product Development Intern (Mechanical)](https://jobs.smartrecruiters.com/BoschGroup/744000168172389) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Mechanical Design Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167816541) | Ho Chi Minh City, , Vietnam |
-| Bosch | [&#91;Bosch R&amp;D – Internship&#93; Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419) **New** | Ho Chi Minh City, , Vietnam |
+| Bosch | [&#91;Bosch R&amp;D – Internship&#93; Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Technical Documentation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148380925) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;COR&#93; Social Media Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168970669) **New** | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;EDA&#93; Intern for Embedded Software](https://jobs.smartrecruiters.com/BoschGroup/744000143758952) | Hanoi, , Vietnam |
@@ -1531,7 +1531,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) **New** (recheck posting) | Milpitas, CA |
+| Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) **New** | Milpitas, CA |
 | Statkraft | [Downstream Origination Support Intern](https://jobs.smartrecruiters.com/Statkraft1/744000168482579) **New** | Milan, Lombardy, Italy |
 | Peak Energy | [Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)](https://job-boards.greenhouse.io/peakenergy/jobs/5331353007) | Broomfield, Colorado |
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
@@ -1541,13 +1541,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) (recheck posting) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) (recheck posting) | Somerville, MA |
-| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) | Somerville, MA |
+| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) | Devens, MA |
 | Energy Solutions | [Solar Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | Remote - US |
 | ISO New England | [Student Internship - AI Assisted Modeling of Energy Storage](https://job-boards.greenhouse.io/studentinternships/jobs/4456494009) | Holyoke, Massachusetts, United States |
 | ISO New England | [Student Internship - Dynamic Dashboard Development &amp; Energy Market Analyst](https://job-boards.greenhouse.io/studentinternships/jobs/4453371009) | Holyoke, Massachusetts, United States |
