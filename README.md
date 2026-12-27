@@ -58,7 +58,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea) | San Mateo, California, United States · Remote |
 | Skydio | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States · Remote |
-| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) (recheck posting) | Hungary - Budapest · Remote |
+| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) | Hungary - Budapest · Remote |
 
 </details>
 
@@ -1519,11 +1519,11 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States |
 | Precision AQ | [Medical Writing Intern, Medical Communications](https://job-boards.greenhouse.io/precisionaq/jobs/6236446004) | Remote, United States |
 | Precision AQ | [Summer 2027 Internship, Market Access Consulting](https://job-boards.greenhouse.io/precisionaq/jobs/6205781004) | New York, NY, USA |
-| Veeva Systems | [Associate Consultant (R&amp;D)](https://jobs.lever.co/veeva/e7540220-4364-4ca1-9ce1-f1c68b7c50ff) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Intern Business Consulting](https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) (recheck posting) | [California - Pleasanton](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · [Massachusetts - Boston](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
-| Veeva Systems | [Sales Intern - China Commercial](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) (recheck posting) | China - Shanghai |
-| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) (recheck posting) | Hungary - Budapest · Remote |
+| Veeva Systems | [Associate Consultant (R&amp;D)](https://jobs.lever.co/veeva/e7540220-4364-4ca1-9ce1-f1c68b7c50ff) | China - Shanghai |
+| Veeva Systems | [Intern Business Consulting](https://jobs.lever.co/veeva/a8838f9d-dbaa-4910-9db2-439aec79d281) | China - Shanghai |
+| Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) | [California - Pleasanton](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · [Massachusetts - Boston](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
+| Veeva Systems | [Sales Intern - China Commercial](https://jobs.lever.co/veeva/c6d6b813-d235-4bee-a1bb-54390232152e) | China - Shanghai |
+| Veeva Systems | [Technology Consulting Intern - Entry-Level](https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a) | Hungary - Budapest · Remote |
 
 </details>
 
@@ -1531,7 +1531,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) **New** | Milpitas, CA |
+| Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) **New** (recheck posting) | Milpitas, CA |
 | Statkraft | [Downstream Origination Support Intern](https://jobs.smartrecruiters.com/Statkraft1/744000168482579) **New** | Milan, Lombardy, Italy |
 | Peak Energy | [Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)](https://job-boards.greenhouse.io/peakenergy/jobs/5331353007) | Broomfield, Colorado |
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
@@ -1541,13 +1541,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) | Somerville, MA |
-| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - EHS Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) (recheck posting) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) (recheck posting) | Somerville, MA |
+| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) (recheck posting) | Devens, MA |
 | Energy Solutions | [Solar Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | Remote - US |
 | ISO New England | [Student Internship - AI Assisted Modeling of Energy Storage](https://job-boards.greenhouse.io/studentinternships/jobs/4456494009) | Holyoke, Massachusetts, United States |
 | ISO New England | [Student Internship - Dynamic Dashboard Development &amp; Energy Market Analyst](https://job-boards.greenhouse.io/studentinternships/jobs/4453371009) | Holyoke, Massachusetts, United States |
