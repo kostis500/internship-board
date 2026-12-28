@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1469 open internships** from 77 organizations · 38 remote · 92 new this week · updated Dec 27, 2026
+**1466 open internships** from 77 organizations · 38 remote · 92 new this week · updated Dec 27, 2026
 
-[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (846) · [Transportation](#transportation) (117) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (38) · [Games & media](#games--media) (32)
+[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (147) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (844) · [Transportation](#transportation) (116) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (38) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -390,7 +390,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Formlabs | [Talent Brand Intern (Summer 2027)](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) **New** | Somerville, MA |
 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | San Francisco, CA |
 
-<details><summary>841 more</summary>
+<details><summary>839 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -626,7 +626,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [Internship in GenAI Knowledge Assistant for Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) | Wernau (Neckar), BW, Germany |
 | Bosch | [Internship in Heat Pump System Testing and Development](https://jobs.smartrecruiters.com/BoschGroup/744000158491032) | Wernau (Neckar), BW, Germany |
 | Bosch | [Internship in Human Resource](https://jobs.smartrecruiters.com/BoschGroup/744000154576410) | Petaling Jaya, Selangor, Malaysia |
-| Bosch | [Internship in Human Resource (Administrative)](https://jobs.smartrecruiters.com/BoschGroup/744000163954739) | Bayan Lepas, Pulau Pinang, Malaysia |
 | Bosch | [Internship in Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000163798847) | Batu Kawan, Penang, Malaysia |
 | Bosch | [Internship in Human Resources - Business Analytics and Digitalization](https://jobs.smartrecruiters.com/BoschGroup/744000166149529) | Petaling Jaya, Selangor, Malaysia |
 | Bosch | [Internship in Industrial Engineering &amp; Logistics](https://jobs.smartrecruiters.com/BoschGroup/744000162250009) | Tranås, Jönköpings län, Sweden |
@@ -1105,7 +1104,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Internship&#93; Planning Support Intern (Logistics Planning - Japanese speaking)](https://jobs.smartrecruiters.com/BoschGroup/744000168372724) **New** | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Internship&#93; Project Management Intern (Japanese speaking)](https://jobs.smartrecruiters.com/BoschGroup/744000158716380) | Thu Duc City, , Vietnam |
 | Bosch | [&#91;Internship&#93; Sales Intern](https://jobs.smartrecruiters.com/BoschGroup/744000149764269) | Hà Nội, , Vietnam |
-| Bosch | [&#91;Internship&#93; Sales Planning Support Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900529) | Thu Duc City, , Vietnam |
 | Bosch | [&#91;Internship&#93; Sales Planning Support Intern (Japanese speaking)](https://jobs.smartrecruiters.com/BoschGroup/744000159340712) | Thu Duc City, , Vietnam |
 | Bosch | [&#91;QMM&#93; Quality Assurance Admin Intern (Power BI)](https://jobs.smartrecruiters.com/BoschGroup/744000168963039) **New** | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;SO&#93; Intern Software Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000129654279) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
@@ -1244,10 +1242,10 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | --- | --- | --- |
 | Waymo | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232) **New** | Mountain View, California |
 | Lucid Motors | [AME Intern - Logistics Engineering](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) **New** | Phoenix, AZ |
-| Lyft | [Business Systems Engineer Intern, Finance Technology (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) | Toronto, Canada |
+| Lyft | [Content Design Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) | Toronto, Canada |
 | Zoox | [AI Engineering Intern, Operational Safety &#91;Summer 2027&#93;](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA |
 
-<details><summary>113 more</summary>
+<details><summary>112 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1297,7 +1295,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Lucid Motors | [Salesforce Engineer Intern](https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007) | Amsterdam, NH |
 | Lucid Motors | [Stage de fin d’études en ingénierie logicielle embarquée, virtualisation et Digital Twin automobile](https://lucidmotors.com/careers/search/5287204007?gh_jid=5287204007) | Toulouse, 31 |
 | Lucid Motors | [Stage de fin d’études en ingénierie logicielle et IA appliquée aux tests automobiles](https://lucidmotors.com/careers/search/5287206007?gh_jid=5287206007) | Toulouse, 31 |
-| Lyft | [Content Design Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) | Toronto, Canada |
 | Lyft | [Data Science Intern, Algorithms (Summer 2027 - SF/NYC)](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | [New York, NY](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) · [San Francisco, CA](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | Lyft | [Data Science Intern, Algorithms (Summer 2027 - Toronto)](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) | Toronto, Canada |
 | Lyft | [Hardware Field Quality Engineer Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) | Longueuil, Canada |
