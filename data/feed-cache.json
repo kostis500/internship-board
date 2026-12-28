@@ -3237,16 +3237,6 @@
       {
         "field": "Technology & AI",
         "first_seen": "2026-12-17",
-        "id": "8462940",
-        "location": "New York City",
-        "organization": "MongoDB",
-        "remote": false,
-        "title": "2027 - AI and People Transformation Intern, NYC",
-        "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940"
-      },
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
         "id": "8462946",
         "location": "San Francisco",
         "organization": "MongoDB",
@@ -6391,16 +6381,6 @@
       {
         "field": "Transportation",
         "first_seen": "2026-12-17",
-        "id": "8350832",
-        "location": "San Francisco, California, USA",
-        "organization": "Waymo",
-        "remote": false,
-        "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
-        "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832"
-      },
-      {
-        "field": "Transportation",
-        "first_seen": "2026-12-17",
         "id": "8351210",
         "location": "Mountain View, California, United States",
         "organization": "Waymo",
@@ -6541,16 +6521,6 @@
       {
         "field": "Energy",
         "first_seen": "2026-12-17",
-        "id": "3e88978c-ff6e-461a-997a-2a7a6ffb3fea",
-        "location": "Devens, MA",
-        "organization": "Commonwealth Fusion Systems",
-        "remote": false,
-        "title": "Intern - EHS Engineer - Spring or Summer 2027",
-        "url": "https://jobs.lever.co/cfsenergy/3e88978c-ff6e-461a-997a-2a7a6ffb3fea"
-      },
-      {
-        "field": "Energy",
-        "first_seen": "2026-12-17",
         "id": "493f191c-7e8b-4b07-b8f7-400baa7a793c",
         "location": "Devens, MA",
         "organization": "Commonwealth Fusion Systems",
@@ -6597,16 +6567,6 @@
         "remote": false,
         "title": "Intern - R&D Multiphysics Simulation Intern - Spring or Summer 2027",
         "url": "https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568"
-      },
-      {
-        "field": "Energy",
-        "first_seen": "2026-12-17",
-        "id": "faa295da-2f67-41af-88aa-516f118e38e3",
-        "location": "Devens, MA",
-        "organization": "Commonwealth Fusion Systems",
-        "remote": false,
-        "title": "Intern - Structural Engineer - Summer 2027",
-        "url": "https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3"
       }
     ],
     "since": "2026-12-17"
@@ -11826,16 +11786,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000164525060",
-        "location": "Torino, Piemonte, Italy",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Technical Sales Internship",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164525060"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000164534590",
         "location": "Ho Chi Minh, , Vietnam",
         "organization": "Bosch",
@@ -13616,16 +13566,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000167369139",
-        "location": "South Jakarta, DKI Jakarta, Indonesia",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Tax Admin Intern (VAT)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167369139"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000167369704",
         "location": "An Phuoc Commune, Dong Nai, Vietnam",
         "organization": "Bosch",
@@ -14692,6 +14632,36 @@
         "remote": false,
         "title": "Internship 2027, Mobility Aftermarket, Customer Supply Chain Services (MA/SLC3-EA)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168971898"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-28",
+        "id": "744000169079849",
+        "location": "Balikpapan, , Indonesia",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Workshop Intern (Balikpapan)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169079849"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-28",
+        "id": "744000169084239",
+        "location": "An Phuoc Commune, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[Bosch HcP – Internship] Production Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169084239"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-28",
+        "id": "744000169109629",
+        "location": "Aveiro, , Portugal",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169109629"
       }
     ],
     "since": "2026-12-17"
