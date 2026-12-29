@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1463 open internships** from 77 organizations · 38 remote · 52 new this week · updated Dec 28, 2026
+**1461 open internships** from 77 organizations · 38 remote · 53 new this week · updated Dec 28, 2026
 
-[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (136) · [Space, hardware & robotics](#space-hardware--robotics) (845) · [Transportation](#transportation) (115) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (36) · [Games & media](#games--media) (32)
+[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (134) · [Space, hardware & robotics](#space-hardware--robotics) (846) · [Transportation](#transportation) (115) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (35) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -241,7 +241,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Verition Fund Management | [2027 Platform, Non-Investment Internship (APAC)](https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5335196007) **New** | Hong Kong, Singapore |
 | Virtu Financial | [Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) | New York |
 
-<details><summary>131 more</summary>
+<details><summary>129 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -253,12 +253,10 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Carta | [Marketing Intern](https://job-boards.greenhouse.io/carta/jobs/8154341003) | Singapore |
 | Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) | Hybrid - New York, NY |
 | Coinbase | [Forward Deployed Engineer Intern (HR Technology)](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) | Hybrid - New York, NY |
-| Coinbase | [Institutional Operations Intern](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) | Hybrid - New York, NY |
 | Coinbase | [Internal Audit Intern](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) | Hybrid - New York, NY |
 | Coinbase | [Machine Learning Engineer Intern](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) | Hybrid - San Francisco, CA |
 | Coinbase | [Payment Risk Intern](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) | Hybrid - New York, NY |
 | Coinbase | [Policy Intern](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) | Hybrid - New York, NY |
-| Coinbase | [Sales Intern](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) | Hybrid - New York, NY |
 | Coinbase | [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Hybrid - New York, NY |
 | Coinbase | [Strategic Sourcing Intern](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) | Hybrid - New York, NY |
 | Coinbase | [Tax Information Reporting Intern](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) | Hybrid - New York, NY |
@@ -384,12 +382,12 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Company | Internship | Location |
 | --- | --- | --- |
 | Bosch | [Extracurricular Internship: AI &amp; Automation Developer, Procurement Quality (m/f/div)](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) **New** | Aveiro, , Portugal |
+| Formlabs | [Social Media Producer Intern (Summer 2027)](https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789) **New** | Somerville, MA |
 | Rocket Lab | [Spacecraft Operations Automation Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) **New** | Auckland, NZ |
 | Astranis | [Avionics Intern (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706026006) **New** | San Francisco |
-| Formlabs | [Talent Brand Intern (Summer 2027)](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) | Somerville, MA |
 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | San Francisco, CA |
 
-<details><summary>840 more</summary>
+<details><summary>841 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1151,6 +1149,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Formlabs | [Print Process Intern (Summer 2027)](https://careers.formlabs.com/job/8201420/apply/?gh_jid=8201420) | Somerville, MA |
 | Formlabs | [Print Production Intern (Summer 2027)](https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923) | Somerville, MA |
 | Formlabs | [Social Media Intern (Summer 2027)](https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491) | Somerville, MA |
+| Formlabs | [Talent Brand Intern (Summer 2027)](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) | Somerville, MA |
 | Formlabs | [Technical Support Specialist Intern - French speaking](https://careers.formlabs.com/job/8419363/apply/?gh_jid=8419363) | Budapest, Hungary |
 | Formlabs | [Technical Support Specialist Intern - German speaking](https://careers.formlabs.com/job/8419362/apply/?gh_jid=8419362) | Budapest, Hungary |
 | Formlabs | [Technical Support Specialist Intern - Italian speaking](https://careers.formlabs.com/job/8419345/apply/?gh_jid=8419345) | Budapest, Hungary |
@@ -1532,7 +1531,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
 | ISO New England | [Student Intern - Market Analysis Tool](https://job-boards.greenhouse.io/studentinternships/jobs/4456528009) | Holyoke, Massachusetts, United States |
 
-<details><summary>31 more</summary>
+<details><summary>30 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1555,7 +1554,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Peak Energy | [Mechanical Design Intern (Winter 2026 - 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/4949210007) | Burlingame, California |
 | Peak Energy | [Supplier Industrialization Engineer Intern (Spring 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5265015007) | Burlingame, CA |
 | Peak Energy | [Systems Integration and Test Engineer Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5272567007) | Burlingame, California |
-| Peak Energy | [Systems Integration and Test Engineer Intern (Winter/Spring - Jan 2027 Start)](https://job-boards.greenhouse.io/peakenergy/jobs/5185852007) | Burlingame, California |
 | Statkraft | [Estágio Engenharia de Performance](https://jobs.smartrecruiters.com/Statkraft1/744000165832568) | Florianópolis, Santa Catarina, Brazil |
 | Statkraft | [Internship as Quantitative Analyst (m/f/d) in Intraday Trading](https://jobs.smartrecruiters.com/Statkraft1/744000166292964) | Düsseldorf, North Rhine-Westphalia, Germany |
 | Statkraft | [Summer Internship 2027 - Asset Management, Statkraft Region Nord](https://jobs.smartrecruiters.com/Statkraft1/744000168175099) | Glomfjord, Nordland, Norway |
