@@ -8,7 +8,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1460 open internships** from 77 organizations · 38 remote · 27 new this week · updated Dec 29, 2026
+**1460 open internships** from 77 organizations · 38 remote · 28 new this week · updated Dec 29, 2026
 
 [Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (134) · [Space, hardware & robotics](#space-hardware--robotics) (846) · [Transportation](#transportation) (115) · [Health & biotech](#health--biotech) (146) · [Energy](#energy) (35) · [Games & media](#games--media) (32)
 
@@ -1524,7 +1524,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
-| Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) **New** | Milpitas, CA |
+| Commonwealth Fusion Systems | [Intern - Microwave Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) **New** | Devens, MA |
 | Statkraft | [Downstream Origination Support Intern](https://jobs.smartrecruiters.com/Statkraft1/744000168482579) | Milan, Lombardy, Italy |
 | Peak Energy | [Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)](https://job-boards.greenhouse.io/peakenergy/jobs/5331353007) | Broomfield, Colorado |
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
@@ -1537,6 +1537,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) | Devens, MA |
+| Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) **New** | Milpitas, CA |
 | Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) | Somerville, MA |
 | Energy Solutions | [Solar Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | Remote - US |
@@ -1551,7 +1552,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Peak Energy | [Electrical Design Engineer Intern (Spring 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5272533007) | Burlingame, California |
 | Peak Energy | [Mechanical Design Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5317339007) | Burlingame, California |
 | Peak Energy | [Mechanical Design Intern (Winter 2026 - 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/4949210007) | Burlingame, California |
-| Peak Energy | [Supplier Industrialization Engineer Intern (Spring 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5265015007) | Burlingame, CA |
 | Peak Energy | [Systems Integration and Test Engineer Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5272567007) | Burlingame, California |
 | Statkraft | [Estágio Engenharia de Performance](https://jobs.smartrecruiters.com/Statkraft1/744000165832568) | Florianópolis, Santa Catarina, Brazil |
 | Statkraft | [Internship as Quantitative Analyst (m/f/d) in Intraday Trading](https://jobs.smartrecruiters.com/Statkraft1/744000166292964) | Düsseldorf, North Rhine-Westphalia, Germany |

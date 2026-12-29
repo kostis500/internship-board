@@ -3507,16 +3507,6 @@
       {
         "field": "Energy",
         "first_seen": "2026-12-17",
-        "id": "5265015007",
-        "location": "Burlingame, CA",
-        "organization": "Peak Energy",
-        "remote": false,
-        "title": "Supplier Industrialization Engineer Intern (Spring 2027)",
-        "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5265015007"
-      },
-      {
-        "field": "Energy",
-        "first_seen": "2026-12-17",
         "id": "5272533007",
         "location": "Burlingame, California",
         "organization": "Peak Energy",
@@ -6527,6 +6517,16 @@
         "remote": false,
         "title": "Intern - Electrical Engineer - Spring 2027",
         "url": "https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747"
+      },
+      {
+        "field": "Energy",
+        "first_seen": "2026-12-29",
+        "id": "8a8ad837-3770-444f-8c5b-ae2cf883da77",
+        "location": "Devens, MA",
+        "organization": "Commonwealth Fusion Systems",
+        "remote": false,
+        "title": "Intern - Microwave Engineer - Summer 2027",
+        "url": "https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77"
       },
       {
         "field": "Energy",
