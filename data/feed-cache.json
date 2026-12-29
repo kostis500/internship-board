@@ -10286,16 +10286,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "744000160528589",
-        "location": "An Phuoc Commune, Dong Nai, Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[Bosch HcP - Internship] Preventive Maintenance Planning Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160528589"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "744000160563241",
         "location": "Worcester, England, United Kingdom",
         "organization": "Bosch",
@@ -14576,26 +14566,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-24",
-        "id": "744000168963039",
-        "location": "Ho Chi Minh, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[QMM] Quality Assurance Admin Intern (Power BI)",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168963039"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-24",
-        "id": "744000168970669",
-        "location": "Ho Chi Minh, , Vietnam",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "[COR] Social Media Intern",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168970669"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-24",
         "id": "744000168971859",
         "location": "Tân Bình, Thành phố Hồ Chí Minh, Vietnam",
         "organization": "Bosch",
@@ -14642,6 +14612,36 @@
         "remote": false,
         "title": "Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169109629"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-28",
+        "id": "744000169185500",
+        "location": "Ho Chi Minh, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[COR] Social Media Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185500"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-28",
+        "id": "744000169185699",
+        "location": "Ho Chi Minh, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[QMM] Admin Intern (Power BI)",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185699"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-28",
+        "id": "744000169185739",
+        "location": "An Phuoc Commune, , Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[Bosch HcP – Internship] Logistics Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185739"
       }
     ],
     "since": "2026-12-17"

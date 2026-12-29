@@ -8,7 +8,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1461 open internships** from 77 organizations · 38 remote · 53 new this week · updated Dec 28, 2026
+**1461 open internships** from 77 organizations · 38 remote · 54 new this week · updated Dec 28, 2026
 
 [Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (146) · [Finance & trading](#finance--trading) (134) · [Space, hardware & robotics](#space-hardware--robotics) (846) · [Transportation](#transportation) (115) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (35) · [Games & media](#games--media) (32)
 
@@ -1063,7 +1063,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch HcP - Internship&#93; AI Deployment &amp; Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Digitization and Quality Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167796589) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; General Affairs Intern](https://jobs.smartrecruiters.com/BoschGroup/744000161409674) | An Phuoc Commune, , Vietnam |
-| Bosch | [&#91;Bosch HcP - Internship&#93; Preventive Maintenance Planning Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160528589) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Problem Solving Admin Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164946129) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Production Engineering Intern (Toolshop &amp; Fineblanking)](https://jobs.smartrecruiters.com/BoschGroup/744000145439579) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP - Internship&#93; Production Maintenance Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163808919) | An Phuoc Commune, Dong Nai, Vietnam |
@@ -1076,6 +1075,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch HcP – Internship&#93; Civil Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000157952619) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Facility Management Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165899390) | An Phuoc Commune, Dong Nai, Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Health – Safety – Environment Intern](https://jobs.smartrecruiters.com/BoschGroup/744000158218399) | An Phuoc Commune, Dong Nai, Vietnam |
+| Bosch | [&#91;Bosch HcP – Internship&#93; Logistics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000169185739) **New** | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Production Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159777230) | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Production Intern](https://jobs.smartrecruiters.com/BoschGroup/744000169084239) **New** | An Phuoc Commune, , Vietnam |
 | Bosch | [&#91;Bosch HcP – Internship&#93; Production Process Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000163957035) | An Phuoc Commune, , Vietnam |
@@ -1084,7 +1084,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Mechanical Design Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167816541) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Technical Documentation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148380925) | Ho Chi Minh City, , Vietnam |
-| Bosch | [&#91;COR&#93; Social Media Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168970669) **New** | Ho Chi Minh, , Vietnam |
+| Bosch | [&#91;COR&#93; Social Media Intern](https://jobs.smartrecruiters.com/BoschGroup/744000169185500) **New** | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;EDA&#93; Intern for Embedded Software](https://jobs.smartrecruiters.com/BoschGroup/744000143758952) | Hanoi, , Vietnam |
 | Bosch | [&#91;EET&#93; Digital Marketing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000136452010) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;EMN&#93; Hardware Internship for High-Performance Computing Platform (3–6 Months)](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) | Ho Chi Minh, , Vietnam |
@@ -1103,7 +1103,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Internship&#93; Project Management Intern (Japanese speaking)](https://jobs.smartrecruiters.com/BoschGroup/744000158716380) | Thu Duc City, , Vietnam |
 | Bosch | [&#91;Internship&#93; Sales Intern](https://jobs.smartrecruiters.com/BoschGroup/744000149764269) | Hà Nội, , Vietnam |
 | Bosch | [&#91;Internship&#93; Sales Planning Support Intern (Japanese speaking)](https://jobs.smartrecruiters.com/BoschGroup/744000159340712) | Thu Duc City, , Vietnam |
-| Bosch | [&#91;QMM&#93; Quality Assurance Admin Intern (Power BI)](https://jobs.smartrecruiters.com/BoschGroup/744000168963039) **New** | Ho Chi Minh, , Vietnam |
+| Bosch | [&#91;QMM&#93; Admin Intern (Power BI)](https://jobs.smartrecruiters.com/BoschGroup/744000169185699) **New** | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;SO&#93; Intern Software Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000129654279) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
 | Bosch | [&#91;SO&#93; Product Legal Analysis Intern](https://jobs.smartrecruiters.com/BoschGroup/744000152062849) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
 | Bosch | [&#91;SO&#93; Project Management Intern (EN)](https://jobs.smartrecruiters.com/BoschGroup/744000163810359) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |
