@@ -4641,16 +4641,6 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "7987020003",
-        "location": "Middle River, MD",
-        "organization": "Rocket Lab",
-        "remote": false,
-        "title": "Manufacturing Engineering Intern Spring 2027",
-        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "7987208003",
         "location": "Long Beach, CA",
         "organization": "Rocket Lab",
@@ -7159,7 +7149,8 @@
         "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/veeva": {
     "jobs": [
@@ -9972,16 +9963,6 @@
         "remote": false,
         "title": "Praktikum im Bereich Elektrische Entwicklung",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159169680"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000159287159",
-        "location": "Bayan Lepas, Pulau Pinang, Malaysia",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship in Foreign Worker Management",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159287159"
       },
       {
         "field": "Space, hardware & robotics",
@@ -14642,6 +14623,16 @@
         "remote": false,
         "title": "Support & Sales Operations Internship",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169228759"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-29",
+        "id": "744000169352509",
+        "location": "Bayan Lepas, Pulau Pinang, Malaysia",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Internship in International Mobility - Digitalization & Analytics",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169352509"
       }
     ],
     "since": "2026-12-17"
