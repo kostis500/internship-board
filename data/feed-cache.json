@@ -4922,18 +4922,7 @@
     "since": "2026-12-17"
   },
   "greenhouse/samsara": {
-    "jobs": [
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
-        "id": "8082093",
-        "location": "London - UK2",
-        "organization": "Samsara",
-        "remote": false,
-        "title": "Software Engineering Internship - London",
-        "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093"
-      }
-    ],
+    "jobs": [],
     "since": "2026-12-17"
   },
   "greenhouse/scaleai": {
@@ -7149,8 +7138,7 @@
         "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/veeva": {
     "jobs": [
@@ -7215,7 +7203,8 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17"
+    "since": "2026-12-17",
+    "unavailable": true
   },
   "lever/zoox": {
     "jobs": [
@@ -14633,6 +14622,26 @@
         "remote": false,
         "title": "Internship in International Mobility - Digitalization & Analytics",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169352509"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-29",
+        "id": "744000169357939",
+        "location": "Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "[SX/EIT-MM] Data & AI / AI Agent Engineer Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169357939"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-29",
+        "id": "744000169362975",
+        "location": "South Jakarta, DKI Jakarta, Indonesia",
+        "organization": "Bosch",
+        "remote": false,
+        "title": "Sales Admin Intern",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169362975"
       }
     ],
     "since": "2026-12-17"
