@@ -308,6 +308,16 @@
       },
       {
         "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-30",
+        "id": "8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+        "location": "San Mateo, California, United States",
+        "organization": "Skydio",
+        "remote": true,
+        "title": "Embedded Software Engineer Intern - Fall 2027",
+        "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260"
+      },
+      {
+        "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
         "id": "89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
         "location": "San Mateo, California, United States",
@@ -1238,32 +1248,12 @@
       {
         "field": "Technology & AI",
         "first_seen": "2026-12-17",
-        "id": "8213877003",
-        "location": "Madrid, Spain",
-        "organization": "Celonis",
-        "remote": false,
-        "title": "Intern AI Solutions & Value Engineering (Agentic Customer Journey)",
-        "url": "https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003"
-      },
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
         "id": "8221058003",
         "location": "Madrid, Spain",
         "organization": "Celonis",
         "remote": false,
         "title": "Talent Acquisition Coordinator Graduated Internship (12 months)",
         "url": "https://job-boards.greenhouse.io/celonis/jobs/8221058003?gh_jid=8221058003"
-      },
-      {
-        "field": "Technology & AI",
-        "first_seen": "2026-12-17",
-        "id": "8222490003",
-        "location": "Madrid, Spain",
-        "organization": "Celonis",
-        "remote": false,
-        "title": "Intern AI & Management Consulting (Agentic Customer Journey)",
-        "url": "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003"
       },
       {
         "field": "Technology & AI",
@@ -4451,16 +4441,6 @@
       {
         "field": "Finance & trading",
         "first_seen": "2026-12-17",
-        "id": "8421830",
-        "location": "Menlo Park, CA; New York, NY",
-        "organization": "Robinhood",
-        "remote": false,
-        "title": "Finance and Strategy Intern (Summer 2027)",
-        "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830"
-      },
-      {
-        "field": "Finance & trading",
-        "first_seen": "2026-12-17",
         "id": "8421861",
         "location": "Washington, DC",
         "organization": "Robinhood",
@@ -4880,6 +4860,16 @@
       },
       {
         "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-30",
+        "id": "8237280003",
+        "location": "Albuquerque, NM",
+        "organization": "Rocket Lab",
+        "remote": false,
+        "title": "Information Systems Intern Summer 2027",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003"
+      },
+      {
+        "field": "Space, hardware & robotics",
         "first_seen": "2026-12-23",
         "id": "8241098003",
         "location": "Auckland, NZ",
@@ -4887,6 +4877,16 @@
         "remote": false,
         "title": "Spacecraft Operations Automation Intern",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-30",
+        "id": "8246878003",
+        "location": "Littleton, CO",
+        "organization": "Rocket Lab",
+        "remote": false,
+        "title": "Spacecraft Operations Intern Summer 2027",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003"
       }
     ],
     "since": "2026-12-17"
@@ -6451,7 +6451,7 @@
         "field": "Energy",
         "first_seen": "2026-12-23",
         "id": "51746042-0fec-4a04-844e-0eb575a42e9a",
-        "location": "Milpitas, CA",
+        "location": "Milpitas, CA or Devens, MA",
         "organization": "Commonwealth Fusion Systems",
         "remote": false,
         "title": "Intern - Fusion Technology Commercialization - Summer 2027",

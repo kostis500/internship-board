@@ -8,26 +8,27 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1457 open internships** from 76 organizations · 38 remote · 23 new this week · updated Dec 30, 2026 · 1 employer board could not be reached
+**1457 open internships** from 76 organizations · 39 remote · 26 new this week · updated Dec 30, 2026 · 1 employer board could not be reached
 
-[Remote](#remote) (38) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (145) · [Finance & trading](#finance--trading) (133) · [Space, hardware & robotics](#space-hardware--robotics) (846) · [Transportation](#transportation) (113) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (35) · [Games & media](#games--media) (32)
+[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (143) · [Finance & trading](#finance--trading) (132) · [Space, hardware & robotics](#space-hardware--robotics) (849) · [Transportation](#transportation) (113) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (35) · [Games & media](#games--media) (32)
 
 ## Remote
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Skydio | [Embedded Software Engineer Intern - Fall 2027](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) **New** | San Mateo, California, United States · Remote |
 | Crystal Dynamics | [Production Intern &#91;Summer 2027&#93;](https://job-boards.greenhouse.io/crystaldynamics/jobs/4765932005) | Remote/Flexible - United States |
 | Benchling | [Software Engineer, Intern (Summer 2027)](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099) | San Francisco, CA · Remote |
 | Bosch | [Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich](https://jobs.smartrecruiters.com/BoschGroup/744000165992693) | Lohr am Main, BY, Germany · Remote |
 | Energy Solutions | [Clean Transportation Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote - US |
-| Instacart | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | United States - Remote |
 
-<details><summary>33 more</summary>
+<details><summary>34 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
 | Crystal Dynamics | [Gameplay Engineer Intern &#91;Spring 2027&#93;](https://job-boards.greenhouse.io/crystaldynamics/jobs/4746848005) | Remote/Flexible - United States |
 | Energy Solutions | [Solar Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | Remote - US |
+| Instacart | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | United States - Remote |
 | Instacart | [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | United States - Remote |
 | Instacart | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) | United States - Remote |
 | Notion | [Product Design Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | New York, New York · Remote |
@@ -83,7 +84,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) | Los Angeles, California |
 | Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States |
 
-<details><summary>140 more</summary>
+<details><summary>138 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -103,9 +104,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | BEES | [Product &amp; Transformation Intern](https://job-boards.greenhouse.io/bees/jobs/8963701002) | São Paulo, São Paulo, Brazil |
 | BEES | [Technical Account Intern](https://job-boards.greenhouse.io/bees/jobs/8961903002) | São Paulo, São Paulo, Brazil |
 | Celonis | [Graduated Internship Global Customer Transformation (12 months)](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003) | Madrid, Spain |
-| Celonis | [Intern AI &amp; Management Consulting (Agentic Customer Journey)](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) | Madrid, Spain |
 | Celonis | [Intern AI &amp; Management Consulting (Value Engineering)](https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003) | Paris, France |
-| Celonis | [Intern AI Solutions &amp; Value Engineering (Agentic Customer Journey)](https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003) | Madrid, Spain |
 | Celonis | [Intern Demo Experience &amp; Applied AI](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) | Madrid, Spain |
 | Celonis | [Intern Online Training Translation (Spanish &amp; French speaking)](https://job-boards.greenhouse.io/celonis/jobs/8209111003?gh_jid=8209111003) | Madrid, Spain |
 | Celonis | [Summernaut Program - AI &amp; Management Consulting (Value Engineering) Summer Intern](https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003) | [New York, US, New York](https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003) · [Raleigh, US, North Carolina](https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003) |
@@ -240,7 +239,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Verition Fund Management | [2027 Platform, Non-Investment Internship (APAC)](https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5335196007) | Hong Kong, Singapore |
 | Virtu Financial | [Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) | New York |
 
-<details><summary>128 more</summary>
+<details><summary>127 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -316,7 +315,6 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Robinhood | [Enterprise Risk Management Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) | Washington, DC |
 | Robinhood | [Enterprise Security Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) | Menlo Park, CA |
 | Robinhood | [External Affairs Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292) | New York, NY; Washington, DC |
-| Robinhood | [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) | Menlo Park, CA; New York, NY |
 | Robinhood | [Financial Analyst Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) | New York, NY |
 | Robinhood | [Financial Reporting Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) | Menlo Park, CA |
 | Robinhood | [Government Affairs Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) | Washington, DC |
@@ -380,12 +378,12 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Company | Internship | Location |
 | --- | --- | --- |
 | Bosch | [Praktikum in der Logistikplanung](https://jobs.smartrecruiters.com/BoschGroup/744000169393519) **New** | Ludwigsburg, BW, Germany |
+| Rocket Lab | [Information Systems Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) **New** | Albuquerque, NM |
+| Skydio | [Embedded Software Engineer Intern - Fall 2027](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) **New** | San Mateo, California, United States · Remote |
 | Formlabs | [Social Media Producer Intern (Summer 2027)](https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789) **New** | Somerville, MA |
-| Rocket Lab | [Spacecraft Operations Automation Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) | Auckland, NZ |
 | Astranis | [Avionics Intern (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706026006) | San Francisco |
-| Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | San Francisco, CA |
 
-<details><summary>841 more</summary>
+<details><summary>844 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1159,6 +1157,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Planet | [Intern, Edge AI](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA |
 | Planet | [Intern, Electrical Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | San Francisco, CA |
 | Planet | [Intern, Employee Experience](https://job-boards.greenhouse.io/planetlabs/jobs/8458605) | San Francisco, CA |
+| Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | San Francisco, CA |
 | Planet | [Intern, Finance &amp; Accounting](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) | [San Francisco, CA](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) · [San Francisco, CA](https://job-boards.greenhouse.io/planetlabs/jobs/8458747) |
 | Planet | [Intern, Financial Planning &amp; Analysis](https://job-boards.greenhouse.io/planetlabs/jobs/8460730) | San Francisco, CA |
 | Planet | [Intern, GTM Business Systems &amp; Automation](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) | San Francisco, CA |
@@ -1188,6 +1187,8 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Rocket Lab | [People &amp; Culture Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990245003) | Long Beach, CA |
 | Rocket Lab | [Propulsion Analyst Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) | Long Beach, CA |
 | Rocket Lab | [Quality Engineering Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) | Long Beach, CA |
+| Rocket Lab | [Spacecraft Operations Automation Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) | Auckland, NZ |
+| Rocket Lab | [Spacecraft Operations Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8246878003) **New** | Littleton, CO |
 | Rocket Lab | [Supply Chain Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) | [Middle River, MD](https://job-boards.greenhouse.io/rocketlab/jobs/7990069003) · [Tucson, AZ](https://job-boards.greenhouse.io/rocketlab/jobs/7990378003) |
 | Rocket Lab | [Supply Chain Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003) | [Long Beach, CA](https://job-boards.greenhouse.io/rocketlab/jobs/7984568003) · [Middle River, MD](https://job-boards.greenhouse.io/rocketlab/jobs/7990063003) · [Silver Spring, MD](https://job-boards.greenhouse.io/rocketlab/jobs/7999237003) |
 | Rocket Lab | [Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) | [Chantilly, VA](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) · [Pasadena, CA](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) · [Tucson, AZ](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) |
@@ -1534,7 +1535,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Commonwealth Fusion Systems | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - Electrical Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - Electrical Engineer, RF Heating Systems - Spring 2027](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) | Devens, MA |
-| Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) | Milpitas, CA |
+| Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) | Milpitas, CA or Devens, MA |
 | Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) | Devens, MA |
 | Commonwealth Fusion Systems | [Intern - R&amp;D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) | Somerville, MA |
 | Energy Solutions | [Solar Intern - Remote, US](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | Remote - US |
