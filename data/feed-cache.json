@@ -4881,6 +4881,16 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-30",
+        "id": "8246867003",
+        "location": "Long Beach, CA",
+        "organization": "Rocket Lab",
+        "remote": false,
+        "title": "Spacecraft Operations Intern Summer 2027",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246867003"
+      },
+      {
+        "field": "Space, hardware & robotics",
+        "first_seen": "2026-12-30",
         "id": "8246878003",
         "location": "Littleton, CO",
         "organization": "Rocket Lab",
@@ -7173,8 +7183,7 @@
         "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/zoox": {
     "jobs": [
@@ -11182,16 +11191,6 @@
         "remote": false,
         "title": "[SO] Supply Chain Intern (Japanese N2)",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163608739"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "744000163608839",
-        "location": "Batu Kawan, Penang, Malaysia",
-        "organization": "Bosch",
-        "remote": false,
-        "title": "Internship in Logistics Information Technology",
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163608839"
       },
       {
         "field": "Space, hardware & robotics",
