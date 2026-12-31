@@ -8,9 +8,9 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 <!-- internships:start -->
 
-**1456 open internships** from 76 organizations · 39 remote · 26 new this week · updated Dec 30, 2026
+**1458 open internships** from 77 organizations · 39 remote · 28 new this week · updated Dec 30, 2026
 
-[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (143) · [Finance & trading](#finance--trading) (132) · [Space, hardware & robotics](#space-hardware--robotics) (848) · [Transportation](#transportation) (113) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (35) · [Games & media](#games--media) (32)
+[Remote](#remote) (39) · [Deadlines](#deadlines) (6) · [Technology & AI](#technology--ai) (144) · [Finance & trading](#finance--trading) (132) · [Space, hardware & robotics](#space-hardware--robotics) (849) · [Transportation](#transportation) (113) · [Health & biotech](#health--biotech) (147) · [Energy](#energy) (35) · [Games & media](#games--media) (32)
 
 ## Remote
 
@@ -78,13 +78,13 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 
 | Company | Internship | Location |
 | --- | --- | --- |
+| Samsara | [Software Engineering Internship - London](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) **New** | London - UK2 |
 | Snowflake | [Software Engineer Intern - Warsaw Security](https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52) **New** | PL-Warsaw-Lixa C |
 | MongoDB | [2027 - Sales Intern, Toronto](https://www.mongodb.com/careers/job/?gh_jid=8446170) | Toronto |
 | Airbnb | [Data Science Intern, Guest &amp; Host (PhD)](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | San Francisco, CA |
 | Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) | Los Angeles, California |
-| Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States |
 
-<details><summary>138 more</summary>
+<details><summary>139 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -221,6 +221,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Verkada | [Backend Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5210813007) | San Mateo, CA United States |
 | Verkada | [Embedded Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5211595007) | San Mateo, CA United States |
 | Verkada | [Frontend Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5210942007) | San Mateo, CA United States |
+| Verkada | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States |
 | Verkada | [Mobile Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5219131007) | San Mateo, CA United States |
 | Verkada | [Product Design Mechanical Engineer (Summer Co-op)](https://job-boards.greenhouse.io/verkada/jobs/5326620007) | San Mateo, CA United States |
 | Verkada | [Security Software Engineering Intern 2027](https://job-boards.greenhouse.io/verkada/jobs/5213881007) | San Mateo, CA United States |
@@ -383,7 +384,7 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Formlabs | [Social Media Producer Intern (Summer 2027)](https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789) **New** | Somerville, MA |
 | Astranis | [Avionics Intern (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706026006) | San Francisco |
 
-<details><summary>843 more</summary>
+<details><summary>844 more</summary>
 
 | Company | Internship | Location |
 | --- | --- | --- |
@@ -1079,7 +1080,8 @@ Internships across tech, finance, space, health, games and more, pulled daily fr
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Mechanical Design Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167816541) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;Bosch R&amp;D – Internship&#93; Technical Documentation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148380925) | Ho Chi Minh City, , Vietnam |
-| Bosch | [&#91;COR&#93; Social Media Intern](https://jobs.smartrecruiters.com/BoschGroup/744000169185500) **New** | Ho Chi Minh, , Vietnam |
+| Bosch | [&#91;COR&#93; Social Media Intern (Adobe Premiere Pro/After Effects/DaVinci Resolve)](https://jobs.smartrecruiters.com/BoschGroup/744000169490059) **New** | Ho Chi Minh, , Vietnam |
+| Bosch | [&#91;CTG&#93; Logistics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000169494829) **New** | Ho Chi Minh, , Vietnam |
 | Bosch | [&#91;EDA&#93; Intern for Embedded Software](https://jobs.smartrecruiters.com/BoschGroup/744000143758952) | Hanoi, , Vietnam |
 | Bosch | [&#91;EET&#93; Digital Marketing Intern](https://jobs.smartrecruiters.com/BoschGroup/744000136452010) | Ho Chi Minh City, , Vietnam |
 | Bosch | [&#91;EMN&#93; Hardware Internship for High-Performance Computing Platform (3–6 Months)](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) | Ho Chi Minh, , Vietnam |
