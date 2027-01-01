@@ -1139,7 +1139,58 @@
     "since": "2026-12-17"
   },
   "greenhouse/cellsignalingtechnology79": {
-    "jobs": [],
+    "jobs": [
+      {
+        "field": "Health & biotech",
+        "first_seen": "2027-01-01",
+        "id": "4730880006",
+        "location": "DANVERS, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Lab Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2027-01-01",
+        "id": "4731457006",
+        "location": "DANVERS, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Commercial Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731457006"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2027-01-01",
+        "id": "4731459006",
+        "location": "DANVERS, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Data & Information Technology Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731459006"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2027-01-01",
+        "id": "4731461006",
+        "location": "DANVERS, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Business Development Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731461006"
+      },
+      {
+        "field": "Health & biotech",
+        "first_seen": "2027-01-01",
+        "id": "4731463006",
+        "location": "Danvers, MA",
+        "organization": "Cell Signaling Technology",
+        "remote": false,
+        "title": "Environmental & Social Responsibility / Sustainability Internship",
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006"
+      }
+    ],
     "since": "2026-12-17"
   },
   "greenhouse/celonis": {
@@ -6908,8 +6959,7 @@
         "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/veeva": {
     "jobs": [
