@@ -4581,32 +4581,12 @@
       {
         "field": "Space, hardware & robotics",
         "first_seen": "2026-12-17",
-        "id": "7984943003",
-        "location": "Long Beach, CA",
-        "organization": "Rocket Lab",
-        "remote": false,
-        "title": "Manufacturing Engineering Intern Spring 2027",
-        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
         "id": "7986820003",
         "location": "Long Beach, CA",
         "organization": "Rocket Lab",
         "remote": false,
         "title": "Propulsion Analyst Intern Summer 2027",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986820003"
-      },
-      {
-        "field": "Space, hardware & robotics",
-        "first_seen": "2026-12-17",
-        "id": "7987208003",
-        "location": "Long Beach, CA",
-        "organization": "Rocket Lab",
-        "remote": false,
-        "title": "Turbomachinery Intern Summer 2027",
-        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987208003"
       },
       {
         "field": "Space, hardware & robotics",
@@ -7129,8 +7109,7 @@
         "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e"
       }
     ],
-    "since": "2026-12-17",
-    "unavailable": true
+    "since": "2026-12-17"
   },
   "lever/veeva": {
     "jobs": [
